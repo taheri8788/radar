@@ -1,0 +1,35 @@
+name: gold
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "1 = send test report and sample chart"
+        default: "0"
+permissions:
+  contents: write
+concurrency:
+  group: gold
+  cancel-in-progress: false
+jobs:
+  gold:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests numpy matplotlib
+      - run: python gold.py
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEST: ${{ github.event.inputs.test }}
+      - name: save state
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add gold_state.json
+          git diff --cached --quiet || (git commit -m "gold state" && git pull --rebase && git push)

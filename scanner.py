@@ -16,6 +16,7 @@ CFG = {
     "MAX_MCAP": 500_000_000,
     "MIN_VOL24": 300_000,
     "MIN_TURNOVER": 0.15,
+    "MAX_TURNOVER": 3.0,
     "MAX_CH1H": 6,
     "MAX_CH24H": 20,
     "MAX_CH7D": 40,
@@ -28,9 +29,17 @@ CFG = {
     "TIME_BUDGET": 240,
 }
 
-DEX_WORDS = ("uniswap", "pancakeswap", "raydium", "sushi", "orca", "jupiter", "meteora",
-             "curve", "balancer", "quickswap", "aerodrome", "camelot", "velodrome",
-             "traderjoe", "trader_joe", "swap", "dex", "pool")
+KNOWN_CEX = {
+    "binance", "gdax", "kraken", "okex", "bybit_spot", "kucoin", "gate", "mxc", "bitget",
+    "huobi", "crypto_com", "bitfinex", "bitstamp", "upbit", "bithumb", "bingx", "lbank",
+    "whitebit", "bitmart", "coinex", "ascendex", "bitrue", "phemex", "poloniex", "hitbtc",
+    "digifinex", "toobit", "gemini", "bitflyer", "coinone", "korbit", "indodax", "btse",
+    "bitvavo", "bitkub", "bkex", "xt", "azbit", "tapbit", "weex", "ourbit", "bitunix",
+    "btcc", "bitdelta", "bitopro", "probit", "bitmex", "deepcoin", "pionex", "blofin",
+}
+
+EXCLUDE_WORDS = ("tokenized", "robinhood", "wrapped", "bridged", "staked", "stock",
+                 "etf", "synthetic", "xstock")
 
 
 def get(url, retries=3):
@@ -77,14 +86,14 @@ def load_state():
         s = {}
     s.setdefault("sent", {})
     s.setdefault("vol", {})
-    s.setdefault("ex", {})
+    s.setdefault("ex2", {})
     return s
 
 
 def save_state(state):
     now = time.time()
     state["sent"] = {k: v for k, v in state["sent"].items() if v > now - 3 * 86400}
-    state["ex"] = {k: v for k, v in state["ex"].items() if v["t"] > now - 7 * 86400}
+    state["ex2"] = {k: v for k, v in state["ex2"].items() if v["t"] > now - 7 * 86400}
     with open(STATE_FILE, "w") as f:
         json.dump(state, f)
 
@@ -112,7 +121,7 @@ def count_exchanges(coin_id):
         if t.get("is_stale") or t.get("is_anomaly"):
             continue
         ident = ((t.get("market") or {}).get("identifier") or "").lower()
-        if not ident or any(w in ident for w in DEX_WORDS):
+        if ident not in KNOWN_CEX:
             continue
         vol = (t.get("converted_volume") or {}).get("usd") or 0
         if vol >= CFG["MIN_EX_VOL"] and ident not in names:
@@ -125,13 +134,19 @@ def score_coin(c, state, now):
     vol = c.get("total_volume") or 0
     if not (CFG["MIN_MCAP"] <= mcap <= CFG["MAX_MCAP"]) or vol < CFG["MIN_VOL24"]:
         return None
+    label = f"{c.get('id','')} {c.get('name','')}".lower()
+    if any(w in label for w in EXCLUDE_WORDS):
+        return None
+    price = c.get("current_price") or 0
+    if 0.97 <= price <= 1.03 and abs(c.get("price_change_percentage_7d_in_currency") or 0) < 1:
+        return None
     ch1 = c.get("price_change_percentage_1h_in_currency") or 0
     ch24 = c.get("price_change_percentage_24h_in_currency") or 0
     ch7 = c.get("price_change_percentage_7d_in_currency") or 0
     if abs(ch1) > CFG["MAX_CH1H"] or ch24 > CFG["MAX_CH24H"] or ch7 > CFG["MAX_CH7D"]:
         return None
     turnover = vol / mcap
-    if turnover < CFG["MIN_TURNOVER"]:
+    if turnover < CFG["MIN_TURNOVER"] or turnover > CFG["MAX_TURNOVER"]:
         return None
 
     score = 50 if turnover >= 0.5 else 40 if turnover >= 0.3 else 30
@@ -201,7 +216,7 @@ def main():
     for score, c, d in cands:
         if alerts >= CFG["MAX_ALERTS"] or time.time() - START > CFG["TIME_BUDGET"]:
             break
-        cached = state["ex"].get(c["id"])
+        cached = state["ex2"].get(c["id"])
         if cached:
             names = cached["names"]
         else:
@@ -212,7 +227,7 @@ def main():
             time.sleep(5)
             if names is None:
                 continue
-            state["ex"][c["id"]] = {"t": now, "names": names}
+            state["ex2"][c["id"]] = {"t": now, "names": names}
         if len(names) < CFG["MIN_EXCHANGES"]:
             continue
 

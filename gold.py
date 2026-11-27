@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
 import numpy as np
 import requests
 
@@ -20,6 +21,8 @@ TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
 STATE_FILE = "gold_state.json"
 CHART_FILE = "gold_chart.png"
+CARD_FILE = "gold_card.png"
+GOLD = "#FFD700"
 
 CFG = {
     "MIN_AGREE": 12,
@@ -62,14 +65,34 @@ def send(text):
 def send_photo(path, caption):
     if not TOKEN or not CHAT:
         print("photo saved:", path, caption)
-        return
+        return True
     try:
         with open(path, "rb") as f:
-            requests.post(f"https://api.telegram.org/bot{TOKEN}/sendPhoto",
-                          data={"chat_id": CHAT, "caption": caption[:1000]},
-                          files={"photo": f}, timeout=60)
+            r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendPhoto",
+                              data={"chat_id": CHAT, "caption": caption[:1000]},
+                              files={"photo": f}, timeout=60)
+        return r.ok
     except Exception as e:
         print("photo failed", e)
+        return False
+
+
+def make_card(path, title, subtitle, rows):
+    fig = plt.figure(figsize=(8, 5.2), dpi=120, facecolor="#0b0b0b")
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, 1)
+    ax.set_ylim(0, 1)
+    ax.axis("off")
+    ax.add_patch(Rectangle((0.02, 0.03), 0.96, 0.94, fill=False, edgecolor=GOLD, linewidth=3))
+    ax.text(0.5, 0.86, title, color=GOLD, fontsize=34, fontweight="bold", ha="center", va="center")
+    ax.text(0.5, 0.74, subtitle, color="#FFE680", fontsize=20, fontweight="bold", ha="center", va="center")
+    ax.plot([0.08, 0.92], [0.67, 0.67], color=GOLD, linewidth=1.5)
+    for i, (lab, val) in enumerate(rows):
+        y = 0.58 - i * 0.085
+        ax.text(0.09, y, lab, color="#E6C200", fontsize=20, fontweight="bold", ha="left", va="center")
+        ax.text(0.91, y, val, color=GOLD, fontsize=22, fontweight="bold", ha="right", va="center")
+    fig.savefig(path, facecolor=fig.get_facecolor())
+    plt.close(fig)
 
 
 def get_prices():
@@ -405,6 +428,11 @@ def main():
         send("✅ تست رادار طلا\n" + summary +
              f"\n\nشرط سیگنال: حداقل {need} از ۱۵ در هر دو گروه هم‌عقیده باشن.\n"
              "عکس زیر فقط نمونه‌ی ظاهر نمودار است و سیگنال واقعی نیست.")
+        make_card(CARD_FILE, "GOLD TEST", "gold alert card sample",
+                  [("Price", f"{price:,.1f}"), ("Leverage", f"{plan['lev']}x"),
+                   ("Entry", f"{plan['entry']:,.1f}"), ("Stop Loss", f"{plan['sl']:,.1f}"),
+                   ("TP1", f"{plan['tp1']:,.1f}"), ("TP3", f"{plan['tp3']:,.1f}")])
+        send_photo(CARD_FILE, "نمونه کارت آلارم (رنگ طلایی)")
         send_photo(CHART_FILE, f"نمونه نمودار ({lead})")
 
     if direction:
@@ -423,7 +451,13 @@ def main():
                 f"اگه حدضرر بخوره با اهرم {plan['lev']}x حدود {plan['loss_margin']:.1f}٪ از سرمایه‌ی همین معامله از دست می‌ره.\n"
                 "⚠️ این تحلیل خودکار و تضمین سود نیست؛ حتماً حدضرر بذار و بیش از توان ریسک‌پذیری‌ات وارد نشو."
             )
-            send(msg)
+            make_card(CARD_FILE, "GOLD SIGNAL",
+                      "▲ BUY / LONG" if direction == "BUY" else "▼ SELL / SHORT",
+                      [("Leverage", f"{plan['lev']}x"), ("Entry", f"{plan['entry']:,.1f}"),
+                       ("Stop Loss", f"{plan['sl']:,.1f}"), ("TP1", f"{plan['tp1']:,.1f}"),
+                       ("TP2", f"{plan['tp2']:,.1f}"), ("TP3", f"{plan['tp3']:,.1f}")])
+            if not send_photo(CARD_FILE, msg):
+                send(msg)
             send_photo(CHART_FILE, f"GOLD {direction} | Entry {plan['entry']:,.1f} | SL {plan['sl']:,.1f}")
             state["last"] = {"dir": direction, "t": now}
     elif CFG["DAILY_REPORT"] and not test:

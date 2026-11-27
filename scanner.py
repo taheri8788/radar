@@ -4,36 +4,50 @@ import time
 
 import requests
 
-API = "https://api.dexscreener.com"
+CG = "https://api.coingecko.com/api/v3"
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
+CG_KEY = os.environ.get("COINGECKO_KEY", "")
 STATE_FILE = "state.json"
+START = time.time()
 
 CFG = {
-    "MIN_LIQ": 15_000,
-    "MAX_LIQ": 3_000_000,
-    "MAX_MCAP": 100_000_000,
-    "MIN_AGE_H": 3,
-    "MAX_AGE_D": 90,
-    "MAX_CH1H": 8,
-    "MAX_CH6H": 25,
-    "MAX_CH24H": 60,
-    "MIN_TX_H1": 40,
-    "MIN_SCORE": 70,
-    "COOLDOWN_H": 12,
+    "MIN_MCAP": 2_000_000,
+    "MAX_MCAP": 500_000_000,
+    "MIN_VOL24": 300_000,
+    "MIN_TURNOVER": 0.15,
+    "MAX_CH1H": 6,
+    "MAX_CH24H": 20,
+    "MAX_CH7D": 40,
+    "MIN_EXCHANGES": 4,
+    "MIN_EX_VOL": 5_000,
+    "MIN_SCORE": 55,
+    "COOLDOWN_H": 24,
+    "MAX_ALERTS": 5,
+    "PAGES": 5,
+    "TIME_BUDGET": 240,
 }
 
-SEARCH_TERMS = ["pump", "meme", "ai", "pepe", "dog", "cat", "trump", "sol", "base", "bnb", "inu", "moon"]
+DEX_WORDS = ("uniswap", "pancakeswap", "raydium", "sushi", "orca", "jupiter", "meteora",
+             "curve", "balancer", "quickswap", "aerodrome", "camelot", "velodrome",
+             "traderjoe", "trader_joe", "swap", "dex", "pool")
 
 
 def get(url, retries=3):
+    headers = {"Accept": "application/json"}
+    if CG_KEY:
+        headers["x-cg-demo-api-key"] = CG_KEY
     for i in range(retries):
+        if time.time() - START > CFG["TIME_BUDGET"]:
+            return None
         try:
-            r = requests.get(url, timeout=15, headers={"Accept": "application/json"})
+            r = requests.get(url, timeout=20, headers=headers)
             if r.status_code == 200:
                 return r.json()
             if r.status_code == 429:
-                time.sleep(3 * (i + 1))
+                time.sleep(20 * (i + 1))
+            else:
+                time.sleep(2)
         except Exception:
             time.sleep(2)
     return None
@@ -53,106 +67,105 @@ def send(text):
         print("send failed", e)
 
 
-def collect_pairs():
-    by_chain = {}
-    pairs = {}
-
-    def add_tokens(items):
-        for it in items or []:
-            if isinstance(it, dict) and it.get("chainId") and it.get("tokenAddress"):
-                by_chain.setdefault(it["chainId"], set()).add(it["tokenAddress"])
-
-    add_tokens(get(f"{API}/token-profiles/latest/v1"))
-    add_tokens(get(f"{API}/token-boosts/latest/v1"))
-    add_tokens(get(f"{API}/token-boosts/top/v1"))
-
-    for q in SEARCH_TERMS:
-        data = get(f"{API}/latest/dex/search?q={q}")
-        for p in (data or {}).get("pairs", []) or []:
-            pairs[p.get("pairAddress")] = p
-        time.sleep(0.25)
-
-    for chain, addrs in by_chain.items():
-        addrs = list(addrs)
-        for i in range(0, len(addrs), 30):
-            batch = ",".join(addrs[i:i + 30])
-            data = get(f"{API}/tokens/v1/{chain}/{batch}")
-            for p in data or []:
-                pairs[p.get("pairAddress")] = p
-            time.sleep(0.25)
-
-    best = {}
-    for p in pairs.values():
-        if not p:
-            continue
-        key = (p.get("chainId"), (p.get("baseToken") or {}).get("address"))
-        liq = (p.get("liquidity") or {}).get("usd") or 0
-        if key not in best or liq > ((best[key].get("liquidity") or {}).get("usd") or 0):
-            best[key] = p
-    return list(best.values())
-
-
-def analyze(p):
-    liq = (p.get("liquidity") or {}).get("usd") or 0
-    mcap = p.get("marketCap") or p.get("fdv") or 0
-    vol = p.get("volume") or {}
-    pc = p.get("priceChange") or {}
-    tx = (p.get("txns") or {}).get("h1") or {}
-    created = p.get("pairCreatedAt")
-    if not created:
-        return None
-
-    age_h = (time.time() * 1000 - created) / 3_600_000
-    if age_h < CFG["MIN_AGE_H"] or age_h > CFG["MAX_AGE_D"] * 24:
-        return None
-    if not (CFG["MIN_LIQ"] <= liq <= CFG["MAX_LIQ"]):
-        return None
-    if mcap and mcap > CFG["MAX_MCAP"]:
-        return None
-
-    ch1, ch6, ch24 = pc.get("h1") or 0, pc.get("h6") or 0, pc.get("h24") or 0
-    if abs(ch1) > CFG["MAX_CH1H"] or ch6 > CFG["MAX_CH6H"] or ch24 > CFG["MAX_CH24H"]:
-        return None
-
-    buys, sells = tx.get("buys", 0), tx.get("sells", 0)
-    n = buys + sells
-    if n < CFG["MIN_TX_H1"]:
-        return None
-    buy_ratio = buys / n
-
-    v1, v24 = vol.get("h1") or 0, vol.get("h24") or 0
-    hours_base = max(min(age_h, 24) - 1, 1)
-    baseline = max((v24 - v1) / hours_base, 1)
-    spike = v1 / baseline
-
-    score = 0
-    score += 50 if spike >= 10 else 40 if spike >= 5 else 30 if spike >= 3 else 0
-    score += 25 if abs(ch1) <= 3 else 15
-    score += 25 if buy_ratio >= 0.65 else 15 if buy_ratio >= 0.58 else 0
-
-    return score, {
-        "spike": spike, "buy_ratio": buy_ratio, "ch1": ch1, "ch6": ch6, "ch24": ch24,
-        "liq": liq, "mcap": mcap, "v1": v1, "age_h": age_h, "tx": n,
-    }
-
-
 def load_state():
     try:
         with open(STATE_FILE) as f:
-            return json.load(f)
+            s = json.load(f)
     except Exception:
-        return {}
+        s = {}
+    if not isinstance(s, dict) or "sent" not in s:
+        s = {}
+    s.setdefault("sent", {})
+    s.setdefault("vol", {})
+    s.setdefault("ex", {})
+    return s
 
 
 def save_state(state):
-    cutoff = time.time() - 3 * 86400
-    state = {k: v for k, v in state.items() if v > cutoff}
+    now = time.time()
+    state["sent"] = {k: v for k, v in state["sent"].items() if v > now - 3 * 86400}
+    state["ex"] = {k: v for k, v in state["ex"].items() if v["t"] > now - 7 * 86400}
     with open(STATE_FILE, "w") as f:
         json.dump(state, f)
 
 
+def get_markets():
+    coins = []
+    for page in range(1, CFG["PAGES"] + 1):
+        data = get(
+            f"{CG}/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250"
+            f"&page={page}&price_change_percentage=1h,24h,7d"
+        )
+        if not data:
+            break
+        coins.extend(data)
+        time.sleep(4)
+    return coins
+
+
+def count_exchanges(coin_id):
+    data = get(f"{CG}/coins/{coin_id}/tickers?order=volume_desc&depth=false&include_exchange_logo=false")
+    if data is None:
+        return None
+    names = []
+    for t in data.get("tickers", []) or []:
+        if t.get("is_stale") or t.get("is_anomaly"):
+            continue
+        ident = ((t.get("market") or {}).get("identifier") or "").lower()
+        if not ident or any(w in ident for w in DEX_WORDS):
+            continue
+        vol = (t.get("converted_volume") or {}).get("usd") or 0
+        if vol >= CFG["MIN_EX_VOL"] and ident not in names:
+            names.append(ident)
+    return names
+
+
+def score_coin(c, state, now):
+    mcap = c.get("market_cap") or 0
+    vol = c.get("total_volume") or 0
+    if not (CFG["MIN_MCAP"] <= mcap <= CFG["MAX_MCAP"]) or vol < CFG["MIN_VOL24"]:
+        return None
+    ch1 = c.get("price_change_percentage_1h_in_currency") or 0
+    ch24 = c.get("price_change_percentage_24h_in_currency") or 0
+    ch7 = c.get("price_change_percentage_7d_in_currency") or 0
+    if abs(ch1) > CFG["MAX_CH1H"] or ch24 > CFG["MAX_CH24H"] or ch7 > CFG["MAX_CH7D"]:
+        return None
+    turnover = vol / mcap
+    if turnover < CFG["MIN_TURNOVER"]:
+        return None
+
+    score = 50 if turnover >= 0.5 else 40 if turnover >= 0.3 else 30
+    score += 20 if (abs(ch1) <= 2 and abs(ch24) <= 8) else 10
+
+    growth = None
+    snap = state["vol"].get(c["id"])
+    if snap and now - snap["t"] >= 3600 and snap["v"] > 0:
+        growth = vol / snap["v"]
+        score += 30 if growth >= 1.3 else 20 if growth >= 1.15 else 10 if growth >= 1.07 else 0
+
+    return score, {"turnover": turnover, "growth": growth, "ch1": ch1, "ch24": ch24,
+                   "ch7": ch7, "mcap": mcap, "vol": vol}
+
+
+def update_snapshots(state, coins, now):
+    keep = {}
+    for c in coins:
+        mcap = c.get("market_cap") or 0
+        vol = c.get("total_volume") or 0
+        if not (CFG["MIN_MCAP"] <= mcap <= CFG["MAX_MCAP"]) or vol < CFG["MIN_VOL24"]:
+            continue
+        snap = state["vol"].get(c["id"])
+        if snap and now - snap["t"] < 3 * 3600:
+            keep[c["id"]] = snap
+        else:
+            keep[c["id"]] = {"t": now, "v": vol}
+    state["vol"] = keep
+
+
 def fmt(n):
     n = float(n or 0)
+    if n >= 1e9:
+        return f"{n/1e9:.2f}B"
     if n >= 1e6:
         return f"{n/1e6:.2f}M"
     if n >= 1e3:
@@ -162,43 +175,67 @@ def fmt(n):
 
 def main():
     if os.environ.get("TEST") == "1":
-        send("✅ رادار شت‌کوین وصل شد و کار می‌کنه. آلارم‌ها از این به بعد همین‌جا میان.")
+        send("✅ رادار وصل شد و کار می‌کنه.")
 
+    now = time.time()
     state = load_state()
-    pairs = collect_pairs()
-    print(f"scanned {len(pairs)} tokens")
-    hits = []
-    for p in pairs:
-        res = analyze(p)
-        if not res:
-            continue
-        score, d = res
-        if score < CFG["MIN_SCORE"]:
-            continue
-        key = f"{p.get('chainId')}:{(p.get('baseToken') or {}).get('address')}"
-        if time.time() - state.get(key, 0) < CFG["COOLDOWN_H"] * 3600:
-            continue
-        hits.append((score, key, p, d))
+    coins = get_markets()
+    print(f"scanned {len(coins)} coins")
+    if not coins:
+        save_state(state)
+        return
 
-    hits.sort(key=lambda x: -x[0])
-    for score, key, p, d in hits[:8]:
-        b = p.get("baseToken") or {}
+    cands = []
+    for c in coins:
+        res = score_coin(c, state, now)
+        if not res or res[0] < CFG["MIN_SCORE"]:
+            continue
+        if now - state["sent"].get(c["id"], 0) < CFG["COOLDOWN_H"] * 3600:
+            continue
+        cands.append((res[0], c, res[1]))
+    cands.sort(key=lambda x: -x[0])
+    print(f"candidates before exchange check: {len(cands)}")
+
+    alerts = 0
+    checked = 0
+    for score, c, d in cands:
+        if alerts >= CFG["MAX_ALERTS"] or time.time() - START > CFG["TIME_BUDGET"]:
+            break
+        cached = state["ex"].get(c["id"])
+        if cached:
+            names = cached["names"]
+        else:
+            if checked >= 8:
+                continue
+            checked += 1
+            names = count_exchanges(c["id"])
+            time.sleep(5)
+            if names is None:
+                continue
+            state["ex"][c["id"]] = {"t": now, "names": names}
+        if len(names) < CFG["MIN_EXCHANGES"]:
+            continue
+
+        g = f"{d['growth']:.2f}x" if d["growth"] else "نامشخص"
         msg = (
-            f"🚨 تحرک مشکوک: {b.get('symbol')} ({b.get('name')})\n"
-            f"شبکه: {p.get('chainId')} | امتیاز: {score}/100\n"
-            f"حجم ۱ ساعت اخیر: {d['spike']:.1f} برابر حالت عادی (${fmt(d['v1'])})\n"
-            f"خرید از کل تراکنش‌ها: {d['buy_ratio']*100:.0f}٪ ({d['tx']} تراکنش)\n"
-            f"تغییر قیمت: ۱ساعت {d['ch1']:+.1f}٪ | ۶ساعت {d['ch6']:+.1f}٪ | ۲۴ساعت {d['ch24']:+.1f}٪\n"
-            f"نقدینگی: ${fmt(d['liq'])} | مارکت‌کپ: ${fmt(d['mcap'])} | سن: {d['age_h']/24:.1f} روز\n"
-            f"{p.get('url')}\n"
-            f"⚠️ قبل از هر خرید، خودت بررسی کن (راگ‌پول/هانی‌پات ممکنه)."
+            f"🚨 تحرک مشکوک: {c.get('symbol','').upper()} ({c.get('name')})\n"
+            f"امتیاز: {score}/100 | رتبه مارکت‌کپ: {c.get('market_cap_rank')}\n"
+            f"حجم ۲۴ساعته: ${fmt(d['vol'])} ({d['turnover']*100:.0f}٪ مارکت‌کپ)\n"
+            f"رشد حجم نسبت به چند ساعت پیش: {g}\n"
+            f"تغییر قیمت: ۱ساعت {d['ch1']:+.1f}٪ | ۲۴ساعت {d['ch24']:+.1f}٪ | ۷روز {d['ch7']:+.1f}٪\n"
+            f"مارکت‌کپ: ${fmt(d['mcap'])}\n"
+            f"صرافی‌ها ({len(names)}): {', '.join(names[:6])}\n"
+            f"https://www.coingecko.com/en/coins/{c['id']}\n"
+            f"⚠️ قبل از هر خرید خودت بررسی کن."
         )
         send(msg)
-        state[key] = time.time()
+        state["sent"][c["id"]] = now
+        alerts += 1
         time.sleep(1)
 
+    update_snapshots(state, coins, now)
     save_state(state)
-    print(f"alerts sent: {min(len(hits), 8)}")
+    print(f"alerts sent: {alerts}")
 
 
 if __name__ == "__main__":

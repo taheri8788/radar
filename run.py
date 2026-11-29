@@ -21,7 +21,7 @@ HOURLY_BUY_MULT = 9.0            # خرید ۱ ساعت اخیر باید حدا
 MIN_PREV_HOUR_BUY_USD = 200.0    # خرید ساعت قبل حداقل این مقدار باشد (جلوگیری از تقسیم بر تقریباً صفر)
 NEWS_INTERVAL_MIN = 10
 NEWS_MAX_PER_CYCLE = 5
-NEWS_MIN_SCORE = 3
+NEWS_MIN_SCORE = 4
 NEWS_MAX_AGE_MIN = 120
 TRANSLATE_BUDGET = 3000          # حداکثر تعداد حرف ترجمه در روز (سرویس رایگان محدود است)
 

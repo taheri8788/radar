@@ -20,6 +20,13 @@
    "name": "Shiba Inu",
    "price": 3.63e-06,
    "ts": 1796207700.1787438
+  },
+  {
+   "sym": "MIRA",
+   "id": "mira-3",
+   "name": "Mira",
+   "price": 0.03114,
+   "ts": 1796209500.121388
   }
  ],
  "last_report": "2026-12-02"

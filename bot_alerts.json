@@ -6,6 +6,13 @@
    "name": "Sophon",
    "price": 0.0009,
    "ts": 1796195691.3108196
+  },
+  {
+   "sym": "ICP",
+   "id": "internet-computer",
+   "name": "Internet Computer",
+   "price": 1.945,
+   "ts": 1796205900.0010557
   }
  ],
  "last_report": "2026-12-02"

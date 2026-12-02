@@ -7,7 +7,7 @@ spec = importlib.util.spec_from_file_location("run_mod", os.path.join(here, "run
 m = importlib.util.module_from_spec(spec)
 sys.modules["run_mod"] = m
 spec.loader.exec_module(m)
-for name in ("ai", "extra"):
+for name in ("ai", "more", "extra"):
     try:
         mod = __import__(name)
         mod.install(m.__dict__)

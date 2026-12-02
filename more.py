@@ -203,3 +203,216 @@ def md_loop():
         except Exception:
             traceback.print_exc()
         time.sleep(30)
+
+
+# ===================== تحلیل ۳ ساعته با متن ساده =====================
+MD_TF = {"15m": "۱۵ دقیقه", "1h": "۱ ساعت", "4h": "۴ ساعت"}
+
+
+def md_fg_word(v):
+    if v < 25:
+        return "ترس شدید"
+    if v < 45:
+        return "ترس"
+    if v < 56:
+        return "خنثی"
+    if v < 75:
+        return "طمع"
+    return "طمع شدید"
+
+
+def md_market_text(markets, glob, fg, btc_day):
+    coins = [c for c in markets if is_real_coin(c)]
+    ch24 = [pc(c, "24h") for c in coins if pc(c, "24h") is not None]
+    up = sum(1 for x in ch24 if x > 0)
+    med = float(np.median(ch24)) if ch24 else 0.0
+    gd = (glob or {}).get("data") or {}
+    mcap_chg = gd.get("market_cap_change_percentage_24h_usd")
+    mcap = (gd.get("total_market_cap") or {}).get("usd")
+    dom = gd.get("market_cap_percentage") or {}
+    parts = []
+    if ch24:
+        parts.append(float(np.clip(med / 3, -1, 1)))
+        parts.append((up / len(ch24) - 0.5) * 2)
+    if mcap_chg is not None:
+        parts.append(float(np.clip(mcap_chg / 3, -1, 1)))
+    if btc_day is not None:
+        parts.append(float(np.clip(btc_day / 3, -1, 1)))
+    score = sum(parts) / len(parts) if parts else 0.0
+    if score >= 0.25:
+        label = "📈 صعودی"
+        why = "بیشتر ارزها در ۲۴ ساعت گذشته بالا رفته‌اند."
+    elif score <= -0.25:
+        label = "📉 نزولی"
+        why = "بیشتر ارزها در ۲۴ ساعت گذشته پایین رفته‌اند."
+    else:
+        label = "↔️ بدون جهت مشخص"
+        why = "بازار نه واضح بالا رفته و نه واضح پایین آمده؛ بیشتر در یک محدوده می‌چرخد."
+    srt = sorted([c for c in coins if pc(c, "24h") is not None], key=lambda c: pc(c, "24h"))
+    best = "، ".join((c["symbol"].upper() + " " + pct(pc(c, "24h"))) for c in srt[::-1][:3])
+    worst = "، ".join((c["symbol"].upper() + " " + pct(pc(c, "24h"))) for c in srt[:3])
+    L = ["🌍 وضعیت کلی بازار امروز: " + label, "یعنی: " + why, ""]
+    if mcap:
+        L.append("• ارزش کل بازار: " + money(mcap) + " (تغییر ۲۴ ساعت: " + pct(mcap_chg) + ")")
+    if dom.get("btc"):
+        L.append("• سهم بیت‌کوین از کل بازار: " + format(dom.get("btc"), ".0f") + "٪")
+    if ch24:
+        L.append("• از " + str(len(ch24)) + " ارز برتر: " + str(up) + " تا بالا رفته، " + str(len(ch24) - up) + " تا پایین آمده")
+    if btc_day is not None:
+        L.append("• بیت‌کوین از ابتدای امروز: " + ("🟩 " if btc_day >= 0 else "🟥 ") + pct(btc_day))
+    if fg:
+        L.append("• ترس و طمع: " + str(fg[0]) + " از ۱۰۰ → «" + md_fg_word(fg[0]) + "» (۰ = ترس شدید، ۱۰۰ = طمع شدید)")
+    if best:
+        L.append("• بهترین‌های ۲۴ ساعت: " + best)
+        L.append("• بدترین‌های ۲۴ ساعت: " + worst)
+    return "\n".join(L), score
+
+
+def md_verdict(t):
+    if t >= 0.5:
+        return "📈 احتمال افزایش (قوی)"
+    if t >= 0.25:
+        return "📈 احتمال افزایش (متوسط)"
+    if t <= -0.5:
+        return "📉 احتمال کاهش (قوی)"
+    if t <= -0.25:
+        return "📉 احتمال کاهش (متوسط)"
+    return "↔️ بدون جهت مشخص (احتمالاً در همین محدوده)"
+
+
+def md_coin_block(i, r):
+    head = str(i) + ") " + r["sym"] + " (" + str(r["name"]) + ")"
+    if not r["ok"]:
+        return (head + "\n💵 قیمت: " + price_s(r["price"]) + " | ۲۴ ساعت: " + pct(r["c24"]) +
+                "\n⚠️ کندل این ارز از صرافی‌ها دریافت نشد، پس پیش‌بینی ندارد.")
+    L = [head,
+         "💵 قیمت: " + price_s(r["price"]) + " | ۳ ساعت اخیر: " + pct(r["chg3"]) + " | ۲۴ ساعت: " + pct(r["c24"]),
+         "🔮 ۳ ساعت آینده: " + md_verdict(r["total"]),
+         "📌 دلایل:"]
+    n_ind = r["tp"] + r["tn"] + r["tz"]
+    L.append("  • از " + str(n_ind) + " شاخص تکنیکال: " + str(r["tp"]) + " مثبت، " + str(r["tn"]) + " منفی، " +
+             str(r["tz"]) + " خنثی")
+    if r["tv"]:
+        L.append("  • TradingView: " + "، ".join(MD_TF.get(tf, tf) + " «" + TV_FA.get(rec, rec) + "»" for tf, rec in r["tv"]))
+    pos, neg, neu = r["news"]
+    if pos + neg + neu:
+        L.append("  • اخبار ۲۰ سایت: " + str(pos) + " مثبت، " + str(neg) + " منفی، " + str(neu) + " خنثی")
+    else:
+        L.append("  • اخبار ۲۰ سایت: خبر مهمی درباره‌ی این ارز نبود")
+    rsi_v = r["rsi"]
+    if rsi_v < 30:
+        L.append("  • RSI " + format(rsi_v, ".0f") + ": زیاد فروخته شده و ممکن است برگردد")
+    elif rsi_v > 70:
+        L.append("  • RSI " + format(rsi_v, ".0f") + ": زیاد خریده شده و ممکن است اصلاح شود")
+    vr = r["vol_ratio"]
+    if vr is not None and vr >= 1.5:
+        L.append("  • حجم معاملات ۳ ساعت اخیر " + format(vr, ".1f") + " برابر معمول است")
+    elif vr is not None and vr <= 0.6:
+        L.append("  • حجم معاملات کمتر از معمول است (حرکت‌ها کم‌اعتبارترند)")
+    if r["pattern"] and "الگوی خاصی نیست" not in r["pattern"]:
+        L.append("  • الگوی کندلی: " + r["pattern"])
+    L.append("🎯 محدوده‌ی محتمل قیمت: " + price_s(r["lo"]) + " تا " + price_s(r["hi"]))
+    L.append("🛡 کف نزدیک: " + price_s(r["sup"]) + " | سقف نزدیک: " + price_s(r["res"]))
+    L.append("🕯 ۱۲ ساعت اخیر: " + r["e1h"])
+    return "\n".join(L)
+
+
+def md_analysis_run():
+    send("⏳ در حال تهیه‌ی تحلیل ۳ ساعته‌ی ۱۵ ارز برتر + FLOKI … (حدود ۲ تا ۳ دقیقه)")
+    markets = get_markets(per_page=100)
+    if not markets:
+        send("⚠️ دریافت لیست ارزها از CoinGecko ناموفق بود (محدودیت درخواست). چند دقیقه بعد دوباره تلاش کنید.")
+        return
+    top = [c for c in markets if is_real_coin(c)][:ANALYSIS_TOP_N]
+    have = {c["id"] for c in top}
+    extra_ids = [x for x in ANALYSIS_EXTRA_IDS if x not in have]
+    if extra_ids:
+        top += get_markets(ids=extra_ids, per_page=len(extra_ids))
+    st, glob = cg("/global")
+    fg = fear_greed()
+    btc_rows, _ = get_klines("BTC", "1d", 3, MAJOR_ORDER)
+    btc_day = (btc_rows[-1][4] / btc_rows[-1][1] - 1) * 100 if btc_rows else None
+    mtxt, mscore = md_market_text(markets, glob if st == 200 else None, fg, btc_day)
+    feeds, n_sites = analysis_feeds()
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        results = list(ex.map(lambda c: guarded_value(short_analysis, c, feeds, mscore), top))
+    results = [r for r in results if r]
+    now = datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
+    send("📊 تحلیل ۳ ساعته‌ی بازار کریپتو\n🕘 " + now + " (تهران) | اخبار " + str(len(feeds)) + " از " + str(n_sites) +
+         " سایت خوانده شد\n\n" + mtxt)
+    try:
+        if make_grid_chart(results, "/tmp/analysis_grid.png"):
+            send_photo("/tmp/analysis_grid.png", "نمودار کندل‌استیک ساعتی (۴۸ ساعت اخیر) + خط زرد = میانگین ۲۰ ساعته")
+    except Exception:
+        traceback.print_exc()
+    blocks = [md_coin_block(i, r) for i, r in enumerate(results, 1)]
+    for i in range(0, len(blocks), 3):
+        send("\n\n━━━━━━━━━━\n\n".join(blocks[i:i + 3]))
+    ok = [r for r in results if r["ok"]]
+    ups = [r["sym"] for r in ok if r["total"] >= 0.25]
+    downs = [r["sym"] for r in ok if r["total"] <= -0.25]
+    flat = [r["sym"] for r in ok if -0.25 < r["total"] < 0.25]
+    strongest = max(ok, key=lambda r: abs(r["total"])) if ok else None
+    S = ["📌 خلاصه‌ی ۳ ساعت آینده",
+         "📈 احتمال افزایش: " + ("، ".join(ups) or "—"),
+         "📉 احتمال کاهش: " + ("، ".join(downs) or "—"),
+         "↔️ بدون جهت مشخص: " + ("، ".join(flat) or "—")]
+    if strongest:
+        S.append("⭐ واضح‌ترین سیگنال: " + strongest["sym"] + " (" + md_verdict(strongest["total"]) + ")")
+    S += ["",
+          "📖 راهنمای کلمه‌ها:",
+          "• شاخص تکنیکال: محاسبه‌ی ریاضی روی قیمت و حجم گذشته",
+          "• RSI: عدد ۰ تا ۱۰۰؛ زیر ۳۰ یعنی زیاد فروخته شده، بالای ۷۰ یعنی زیاد خریده شده",
+          "• کف و سقف نزدیک: قیمت‌هایی که ۱۲ ساعت اخیر چند بار به آن خورده",
+          "• TradingView: نظر خودکار یک سایت معروف تحلیل (خرید، فروش یا خنثی)",
+          "",
+          "⚠️ این‌ها احتمال‌اند، نه قطعی؛ توصیه‌ی مالی نیستند."]
+    send("\n".join(S))
+
+
+# ===================== دریافت دستور /alerts =====================
+def md_handle_update(u):
+    m = u.get("message") or {}
+    text = (m.get("text") or "").strip().lower().split("@")[0]
+    if text != "/alerts":
+        return
+    cid = str(m.get("chat", {}).get("id", ""))
+    allowed = CHAT_ID or str((state or {}).get("chat_id") or "")
+    if allowed and cid != str(allowed):
+        return
+    if time.time() - m.get("date", 0) > 180:
+        return
+    MD_POOL.submit(guarded, md_report, time.time(), True)
+
+
+def install(g):
+    send0 = g["send"]
+
+    def send_md(text):
+        try:
+            if text.startswith("🚨 هشدار حجم غیرعادی"):
+                md_record(text)
+        except Exception:
+            traceback.print_exc()
+        return send0(text)
+
+    g["send"] = send_md
+    tg0 = g["tg"]
+
+    def tg_md(method, **kw):
+        r = tg0(method, **kw)
+        if method == "getUpdates":
+            try:
+                if r and r.get("ok"):
+                    for u in r.get("result", []):
+                        md_handle_update(u)
+            except Exception:
+                traceback.print_exc()
+        return r
+
+    g["tg"] = tg_md
+    g["_analysis_run"] = md_analysis_run
+    globals().update({k: v for k, v in g.items() if not k.startswith("__") and not k.startswith("md_")})
+    threading.Thread(target=md_load, daemon=True).start()
+    threading.Thread(target=md_loop, daemon=True).start()
+    g["log"]("افزونه‌ی گزارش صبحگاهی و متن ساده‌ی تحلیل فعال شد")

@@ -13,6 +13,13 @@
    "name": "Internet Computer",
    "price": 1.945,
    "ts": 1796205900.0010557
+  },
+  {
+   "sym": "SHIB",
+   "id": "shiba-inu",
+   "name": "Shiba Inu",
+   "price": 3.63e-06,
+   "ts": 1796207700.1787438
   }
  ],
  "last_report": "2026-12-02"

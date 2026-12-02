@@ -41,6 +41,13 @@
    "name": "Filecoin",
    "price": 0.5413,
    "ts": 1796219420.1508725
+  },
+  {
+   "sym": "ALGO",
+   "id": "algorand",
+   "name": "Algorand",
+   "price": 0.0811,
+   "ts": 1796231418.5346763
   }
  ],
  "last_report": "2026-12-02"

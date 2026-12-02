@@ -1,4 +1,12 @@
 {
- "alerts": [],
+ "alerts": [
+  {
+   "sym": "SOPH",
+   "id": "sophon",
+   "name": "Sophon",
+   "price": 0.0009,
+   "ts": 1796195691.3108196
+  }
+ ],
  "last_report": "2026-12-02"
 }

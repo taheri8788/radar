@@ -34,6 +34,13 @@
    "name": "Filecoin",
    "price": 0.5268,
    "ts": 1796218219.5636103
+  },
+  {
+   "sym": "FIL",
+   "id": "filecoin",
+   "name": "Filecoin",
+   "price": 0.5413,
+   "ts": 1796219420.1508725
   }
  ],
  "last_report": "2026-12-02"

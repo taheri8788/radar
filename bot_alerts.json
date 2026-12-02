@@ -27,6 +27,13 @@
    "name": "Mira",
    "price": 0.03114,
    "ts": 1796209500.121388
+  },
+  {
+   "sym": "FIL",
+   "id": "filecoin",
+   "name": "Filecoin",
+   "price": 0.5268,
+   "ts": 1796218219.5636103
   }
  ],
  "last_report": "2026-12-02"

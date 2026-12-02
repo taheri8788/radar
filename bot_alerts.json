@@ -48,6 +48,13 @@
    "name": "Algorand",
    "price": 0.0811,
    "ts": 1796231418.5346763
+  },
+  {
+   "sym": "ALGO",
+   "id": "algorand",
+   "name": "Algorand",
+   "price": 0.08,
+   "ts": 1796233159.408315
   }
  ],
  "last_report": "2026-12-02"

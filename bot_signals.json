@@ -29,6 +29,20 @@
    "fill_t": null,
    "result": null,
    "r": null
+  },
+  {
+   "sym": "FILE",
+   "dir": "short",
+   "grade": "B",
+   "ts": 1796339722.1088848,
+   "price0": 1e-05,
+   "entry": 1e-05,
+   "stop": 1e-05,
+   "t1": 1e-05,
+   "t2": 1e-05,
+   "fill_t": null,
+   "result": null,
+   "r": null
   }
  ]
 }

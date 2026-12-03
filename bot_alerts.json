@@ -69,6 +69,13 @@
    "name": "The Graph",
    "price": 0.01498,
    "ts": 1796293592.7764335
+  },
+  {
+   "sym": "ENJ",
+   "id": "enjincoin",
+   "name": "Enjin Coin",
+   "price": 0.01717,
+   "ts": 1796300506.2923698
   }
  ],
  "last_report": "2026-12-03"

@@ -83,6 +83,13 @@
    "name": "Sleepless AI",
    "price": 0.0113,
    "ts": 1796301109.3568218
+  },
+  {
+   "sym": "AI",
+   "id": "artificial-inu-3",
+   "name": "Artificial Inu",
+   "price": 0.0113,
+   "ts": 1796301109.7567725
   }
  ],
  "last_report": "2026-12-03"

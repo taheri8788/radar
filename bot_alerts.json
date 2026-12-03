@@ -55,6 +55,13 @@
    "name": "Algorand",
    "price": 0.08,
    "ts": 1796233159.408315
+  },
+  {
+   "sym": "SEI",
+   "id": "sei-network",
+   "name": "Sei",
+   "price": 0.03355,
+   "ts": 1796291793.0413823
   }
  ],
  "last_report": "2026-12-03"

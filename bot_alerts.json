@@ -62,6 +62,13 @@
    "name": "Sei",
    "price": 0.03355,
    "ts": 1796291793.0413823
+  },
+  {
+   "sym": "GRT",
+   "id": "the-graph",
+   "name": "The Graph",
+   "price": 0.01498,
+   "ts": 1796293592.7764335
   }
  ],
  "last_report": "2026-12-03"

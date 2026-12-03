@@ -76,6 +76,13 @@
    "name": "Enjin Coin",
    "price": 0.01717,
    "ts": 1796300506.2923698
+  },
+  {
+   "sym": "AI",
+   "id": "sleepless-ai",
+   "name": "Sleepless AI",
+   "price": 0.0113,
+   "ts": 1796301109.3568218
   }
  ],
  "last_report": "2026-12-03"

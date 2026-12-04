@@ -109,7 +109,7 @@
    "r24": null,
    "r48": null,
    "max_gain": 0.020304568527918843,
-   "max_dd": -0.0634517766497461,
+   "max_dd": -0.06598984771573602,
    "final": false
   },
   {
@@ -133,11 +133,11 @@
    "sent": true,
    "t_hit": null,
    "s_hit": 2.8681192698081333,
-   "r6": null,
+   "r6": -0.05494505494505497,
    "r24": null,
    "r48": null,
    "max_gain": 0.0022477522477521994,
-   "max_dd": -0.05844155844155852,
+   "max_dd": -0.058691308691308675,
    "final": false
   },
   {
@@ -220,8 +220,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0055172413793103114,
+   "max_dd": -0.013103448275862073,
    "final": false
   },
   {
@@ -243,13 +243,13 @@
     "liq": true
    },
    "sent": true,
-   "t_hit": null,
+   "t_hit": 1.2749952173895307,
    "s_hit": null,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.09459459459459452,
+   "max_dd": 0.0,
    "final": false
   }
  ],

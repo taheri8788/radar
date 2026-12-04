@@ -132,6 +132,13 @@
    "name": "OpenEden",
    "price": 0.04004,
    "ts": 1796400474.7723942
+  },
+  {
+   "sym": "ORDI",
+   "id": "ordinals",
+   "name": "ORDI",
+   "price": 2.39,
+   "ts": 1796408659.880681
   }
  ],
  "last_report": "2026-12-04"

@@ -153,6 +153,13 @@
    "name": "Open Campus",
    "price": 0.0296,
    "ts": 1796417010.0180604
+  },
+  {
+   "sym": "AXL",
+   "id": "axelar",
+   "name": "Axelar",
+   "price": 0.0216,
+   "ts": 1796427547.2552845
   }
  ],
  "last_report": "2026-12-04"

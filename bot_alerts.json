@@ -118,6 +118,13 @@
    "name": "Coin98",
    "price": 0.00846,
    "ts": 1796387328.7966692
+  },
+  {
+   "sym": "ROSE",
+   "id": "oasis-network",
+   "name": "Oasis",
+   "price": 0.00394,
+   "ts": 1796387331.4835815
   }
  ],
  "last_report": "2026-12-04"

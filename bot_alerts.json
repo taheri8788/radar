@@ -139,6 +139,13 @@
    "name": "ORDI",
    "price": 2.39,
    "ts": 1796408659.880681
+  },
+  {
+   "sym": "FLOKI",
+   "id": "floki",
+   "name": "FLOKI",
+   "price": 1.45e-05,
+   "ts": 1796417007.4613485
   }
  ],
  "last_report": "2026-12-04"

@@ -146,6 +146,13 @@
    "name": "FLOKI",
    "price": 1.45e-05,
    "ts": 1796417007.4613485
+  },
+  {
+   "sym": "EDU",
+   "id": "edu-coin",
+   "name": "Open Campus",
+   "price": 0.0296,
+   "ts": 1796417010.0180604
   }
  ],
  "last_report": "2026-12-04"

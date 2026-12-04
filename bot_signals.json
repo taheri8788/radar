@@ -70,8 +70,8 @@
    "t1": 45830.852857142854,
    "t2": 40104.82857142857,
    "fill_t": null,
-   "result": null,
-   "r": null
+   "result": "unfilled",
+   "r": 0.0
   },
   {
    "sym": "ETH",

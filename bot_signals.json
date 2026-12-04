@@ -195,6 +195,34 @@
    "max_gain": 0.0,
    "max_dd": -0.07792207792207795,
    "final": false
+  },
+  {
+   "sym": "FLOKI",
+   "id": "floki",
+   "name": "FLOKI",
+   "price": 1.45e-05,
+   "ts": 1796417007.4593308,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 1.4255999999999999e-05,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

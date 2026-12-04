@@ -307,6 +307,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "AXL",
+   "id": "axelar",
+   "name": "Axelar",
+   "price": 0.0216,
+   "ts": 1796427547.2536507,
+   "grade": "B",
+   "score": 0.5454545454545454,
+   "inv": 0.020889,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": false,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

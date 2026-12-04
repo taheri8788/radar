@@ -104,6 +104,13 @@
    "name": "Plasma",
    "price": 0.04555,
    "ts": 1796351829.0734744
+  },
+  {
+   "sym": "METIS",
+   "id": "metis-token",
+   "name": "Metis",
+   "price": 2.07,
+   "ts": 1796353631.5371807
   }
  ],
  "last_report": "2026-12-03"

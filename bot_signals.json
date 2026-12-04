@@ -279,6 +279,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "BAT",
+   "id": "basic-attention-token",
+   "name": "Basic Attention",
+   "price": 0.0574,
+   "ts": 1796426945.4569936,
+   "grade": "C",
+   "score": 0.45454545454545453,
+   "inv": 0.056331,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": false,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

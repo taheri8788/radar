@@ -251,6 +251,34 @@
    "max_gain": 0.09797297297297303,
    "max_dd": -0.03716216216216217,
    "final": false
+  },
+  {
+   "sym": "THE",
+   "id": "thena",
+   "name": "Thena",
+   "price": 0.019,
+   "ts": 1796425120.5788298,
+   "grade": "C",
+   "score": 0.2727272727272727,
+   "inv": 0.018612,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": false,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

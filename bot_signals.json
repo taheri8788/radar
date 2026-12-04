@@ -40,9 +40,9 @@
    "stop": 1e-05,
    "t1": 1e-05,
    "t2": 1e-05,
-   "fill_t": null,
-   "result": null,
-   "r": null
+   "fill_t": 1.7438586431079441,
+   "result": "stop",
+   "r": -1.0
   }
  ]
 }

@@ -56,8 +56,8 @@
    "t1": 1594.2807142857137,
    "t2": 1559.0021428571422,
    "fill_t": null,
-   "result": null,
-   "r": null
+   "result": "missed",
+   "r": 0.0
   },
   {
    "sym": "FILE",

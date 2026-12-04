@@ -125,6 +125,13 @@
    "name": "Oasis",
    "price": 0.00394,
    "ts": 1796387331.4835815
+  },
+  {
+   "sym": "EDEN",
+   "id": "openeden",
+   "name": "OpenEden",
+   "price": 0.04004,
+   "ts": 1796400474.7723942
   }
  ],
  "last_report": "2026-12-04"

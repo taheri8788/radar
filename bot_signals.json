@@ -503,6 +503,34 @@
    "max_gain": 0.0029880478087649376,
    "max_dd": -0.0677290836653387,
    "final": false
+  },
+  {
+   "sym": "W",
+   "id": "wormhole",
+   "name": "Wormhole",
+   "price": 0.00699,
+   "ts": 1796509098.1058114,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 0.0068607,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

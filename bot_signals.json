@@ -419,6 +419,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "ALICE",
+   "id": "my-neighbor-alice",
+   "name": "My Neighbor Alice",
+   "price": 0.0765,
+   "ts": 1796468847.86232,
+   "grade": "C",
+   "score": 0.36363636363636365,
+   "inv": 0.075834,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": false,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

@@ -160,6 +160,13 @@
    "name": "Axelar",
    "price": 0.0216,
    "ts": 1796427547.2552845
+  },
+  {
+   "sym": "MEME",
+   "id": "memecoin-2",
+   "name": "Memecoin",
+   "price": 0.000378,
+   "ts": 1796456662.4390974
   }
  ],
  "last_report": "2026-12-05"

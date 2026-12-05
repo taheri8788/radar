@@ -363,6 +363,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "CATI",
+   "id": "catizen",
+   "name": "Catizen",
+   "price": 0.03113,
+   "ts": 1796459662.383318,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 0.029699999999999997,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

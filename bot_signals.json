@@ -161,7 +161,7 @@
    "sent": true,
    "t_hit": 4.594478073385027,
    "s_hit": 2.5944780733850266,
-   "r6": -0.1292887029288704,
+   "r6": -0.13389121338912147,
    "r24": null,
    "r48": null,
    "max_gain": 0.12552301255230125,
@@ -304,8 +304,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.03135888501742157,
+   "max_dd": 0.0,
    "final": false
   },
   {
@@ -332,8 +332,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.004629629629629539,
+   "max_dd": -0.02314814814814814,
    "final": false
   }
  ],

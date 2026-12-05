@@ -335,6 +335,34 @@
    "max_gain": 0.02777777777777768,
    "max_dd": -0.05092592592592593,
    "final": false
+  },
+  {
+   "sym": "MEME",
+   "id": "memecoin-2",
+   "name": "Memecoin",
+   "price": 0.000378,
+   "ts": 1796456662.4373045,
+   "grade": "A",
+   "score": 0.8181818181818182,
+   "inv": 0.00034947,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

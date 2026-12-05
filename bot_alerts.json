@@ -188,6 +188,13 @@
    "name": "Usual",
    "price": 0.01004,
    "ts": 1796469429.1117957
+  },
+  {
+   "sym": "W",
+   "id": "wormhole",
+   "name": "Wormhole",
+   "price": 0.00699,
+   "ts": 1796509098.1076374
   }
  ],
  "last_report": "2026-12-05"

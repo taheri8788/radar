@@ -244,6 +244,13 @@
    "name": "Sushi",
    "price": 0.1212,
    "ts": 1796570060.7419899
+  },
+  {
+   "sym": "AI",
+   "id": "artificial-inu-3",
+   "name": "Artificial Inu",
+   "price": 0.0117,
+   "ts": 1796581447.5160587
   }
  ],
  "last_report": "2026-12-06"

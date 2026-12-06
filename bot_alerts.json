@@ -237,6 +237,13 @@
    "name": "VeThor",
    "price": 0.000337,
    "ts": 1796548124.9949293
+  },
+  {
+   "sym": "SUSHI",
+   "id": "sushi",
+   "name": "Sushi",
+   "price": 0.1212,
+   "ts": 1796570060.7419899
   }
  ],
  "last_report": "2026-12-06"

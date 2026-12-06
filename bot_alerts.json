@@ -223,6 +223,13 @@
    "name": "Usual",
    "price": 0.00978,
    "ts": 1796541802.1822894
+  },
+  {
+   "sym": "TNSR",
+   "id": "tensor",
+   "name": "Tensor",
+   "price": 0.0139,
+   "ts": 1796542401.820234
   }
  ],
  "last_report": "2026-12-06"

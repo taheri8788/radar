@@ -699,6 +699,34 @@
    "max_gain": 0.026706231454005858,
    "max_dd": -0.014836795252225587,
    "final": false
+  },
+  {
+   "sym": "SUSHI",
+   "id": "sushi",
+   "name": "Sushi",
+   "price": 0.1212,
+   "ts": 1796570060.740858,
+   "grade": "B",
+   "score": 0.6363636363636364,
+   "inv": 0.11969099999999999,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

@@ -643,6 +643,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "TNSR",
+   "id": "tensor",
+   "name": "Tensor",
+   "price": 0.0139,
+   "ts": 1796542401.8182456,
+   "grade": "A",
+   "score": 0.8888888888888888,
+   "inv": 0.013661999999999999,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

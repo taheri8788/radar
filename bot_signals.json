@@ -531,6 +531,34 @@
    "max_gain": 0.015736766809728353,
    "max_dd": -0.011444921316165813,
    "final": false
+  },
+  {
+   "sym": "BIGTIME",
+   "id": "big-time",
+   "name": "Big Time",
+   "price": 0.00443,
+   "ts": 1796516286.238666,
+   "grade": "A",
+   "score": 0.8181818181818182,
+   "inv": 0.0042669,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

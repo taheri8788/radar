@@ -230,6 +230,13 @@
    "name": "Tensor",
    "price": 0.0139,
    "ts": 1796542401.820234
+  },
+  {
+   "sym": "VTHO",
+   "id": "vethor-token",
+   "name": "VeThor",
+   "price": 0.000337,
+   "ts": 1796548124.9949293
   }
  ],
  "last_report": "2026-12-06"

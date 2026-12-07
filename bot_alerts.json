@@ -272,6 +272,13 @@
    "name": "ORDI",
    "price": 2.289,
    "ts": 1796609112.7396846
+  },
+  {
+   "sym": "ACT",
+   "id": "act-i-the-ai-prophecy",
+   "name": "Act I The AI Prophecy",
+   "price": 0.00988,
+   "ts": 1796613921.3701878
   }
  ],
  "last_report": "2026-12-06"

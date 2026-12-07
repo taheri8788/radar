@@ -446,7 +446,7 @@
    "r48": null,
    "max_gain": 0.0980392156862746,
    "max_dd": -0.08496732026143783,
-   "final": false
+   "final": true
   },
   {
    "sym": "PROM",
@@ -474,7 +474,7 @@
    "r48": null,
    "max_gain": 0.2918423010166129,
    "max_dd": -0.05702950657079109,
-   "final": false
+   "final": true
   },
   {
    "sym": "USUAL",
@@ -502,7 +502,7 @@
    "r48": null,
    "max_gain": 0.015936254980079667,
    "max_dd": -0.0677290836653387,
-   "final": false
+   "final": true
   },
   {
    "sym": "W",
@@ -978,7 +978,7 @@
    "r24": null,
    "r48": null,
    "max_gain": 0.04011065006915615,
-   "max_dd": -0.019363762102351356,
+   "max_dd": -0.022130013831258677,
    "final": false
   }
  ],

@@ -279,6 +279,13 @@
    "name": "Act I The AI Prophecy",
    "price": 0.00988,
    "ts": 1796613921.3701878
+  },
+  {
+   "sym": "G",
+   "id": "g-token",
+   "name": "Gravity (by Galxe)",
+   "price": 0.00274,
+   "ts": 1796626832.1536124
   }
  ],
  "last_report": "2026-12-07"

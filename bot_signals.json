@@ -868,6 +868,34 @@
    "max_gain": 0.0,
    "max_dd": -0.03821656050955402,
    "final": false
+  },
+  {
+   "sym": "ORDI",
+   "id": "ordinals",
+   "name": "ORDI",
+   "price": 2.289,
+   "ts": 1796609112.7373104,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 2.25819,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

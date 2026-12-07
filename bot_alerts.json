@@ -265,6 +265,13 @@
    "name": "Big Time",
    "price": 0.00445,
    "ts": 1796602789.9996798
+  },
+  {
+   "sym": "ORDI",
+   "id": "ordinals",
+   "name": "ORDI",
+   "price": 2.289,
+   "ts": 1796609112.7396846
   }
  ],
  "last_report": "2026-12-06"

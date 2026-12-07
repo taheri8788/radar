@@ -809,7 +809,7 @@
    "r24": null,
    "r48": null,
    "max_gain": 0.0353641456582634,
-   "max_dd": -0.01540616246498594,
+   "max_dd": -0.015756302521008347,
    "final": false,
    "rejected": "security"
   },

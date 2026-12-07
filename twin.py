@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 import pandas as pd
 
-TW_COINS = ["BTC", "ETH"]                       # برای اضافه کردن ارز، اسمش را به این لیست اضافه کنید
+TW_COINS = ["BTC", "ETH", "SOL", "XRP"]                       # برای اضافه کردن ارز، اسمش را به این لیست اضافه کنید
 TW_TFS = ["5m", "15m", "1h", "4h", "1d"]
 TW_TF_MS = {"5m": 300000, "15m": 900000, "1h": 3600000, "4h": 14400000, "1d": 86400000}
 TW_TF_FA = {"5m": "۵ دقیقه", "15m": "۱۵ دقیقه", "1h": "۱ ساعته", "4h": "۴ ساعته", "1d": "روزانه"}

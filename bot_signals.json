@@ -530,7 +530,7 @@
    "r48": null,
    "max_gain": 0.1702432045779685,
    "max_dd": -0.011444921316165813,
-   "final": false
+   "final": true
   },
   {
    "sym": "BIGTIME",

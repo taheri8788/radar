@@ -833,12 +833,12 @@
    },
    "sent": true,
    "t_hit": null,
-   "s_hit": null,
+   "s_hit": 1.669444877240393,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0,
+   "max_dd": -0.06966292134831464,
    "final": false
   },
   {
@@ -861,12 +861,12 @@
    },
    "sent": false,
    "t_hit": null,
-   "s_hit": null,
+   "s_hit": 1.668578973478741,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0,
+   "max_dd": -0.03343949044585981,
    "final": false
   }
  ],

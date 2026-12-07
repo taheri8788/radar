@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "SOPH",
-   "id": "sophon",
-   "name": "Sophon",
-   "price": 0.0009,
-   "ts": 1796195691.3108196
-  },
-  {
    "sym": "ICP",
    "id": "internet-computer",
    "name": "Internet Computer",
@@ -286,6 +279,13 @@
    "name": "Gravity (by Galxe)",
    "price": 0.00274,
    "ts": 1796626832.1536124
+  },
+  {
+   "sym": "ARPA",
+   "id": "arpa",
+   "name": "ARPA",
+   "price": 0.00723,
+   "ts": 1796629277.7564387
   }
  ],
  "last_report": "2026-12-07"

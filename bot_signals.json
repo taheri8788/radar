@@ -754,7 +754,7 @@
    "r48": null,
    "max_gain": 0.0,
    "max_dd": -0.1709401709401709,
-   "final": false
+   "final": true
   },
   {
    "sym": "AI",
@@ -782,7 +782,7 @@
    "r48": null,
    "max_gain": 0.0,
    "max_dd": -0.1709401709401709,
-   "final": false
+   "final": true
   },
   {
    "sym": "SAND",

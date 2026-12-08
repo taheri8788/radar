@@ -1170,7 +1170,7 @@
    "sent": true,
    "t_hit": null,
    "s_hit": null,
-   "r6": null,
+   "r6": 0.0277777777777779,
    "r24": null,
    "r48": null,
    "max_gain": 0.04166666666666674,

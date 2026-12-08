@@ -1148,6 +1148,34 @@
    "max_gain": 0.004636785162287493,
    "max_dd": -0.030396702730551395,
    "final": false
+  },
+  {
+   "sym": "WLFI",
+   "id": "world-liberty-financial",
+   "name": "World Liberty Financial",
+   "price": 0.0072,
+   "ts": 1796752058.7179427,
+   "grade": "A",
+   "score": 0.8181818181818182,
+   "inv": 0.0070290000000000005,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

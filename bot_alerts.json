@@ -1,55 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ICP",
-   "id": "internet-computer",
-   "name": "Internet Computer",
-   "price": 1.945,
-   "ts": 1796205900.0010557
-  },
-  {
-   "sym": "SHIB",
-   "id": "shiba-inu",
-   "name": "Shiba Inu",
-   "price": 3.63e-06,
-   "ts": 1796207700.1787438
-  },
-  {
-   "sym": "MIRA",
-   "id": "mira-3",
-   "name": "Mira",
-   "price": 0.03114,
-   "ts": 1796209500.121388
-  },
-  {
-   "sym": "FIL",
-   "id": "filecoin",
-   "name": "Filecoin",
-   "price": 0.5268,
-   "ts": 1796218219.5636103
-  },
-  {
-   "sym": "FIL",
-   "id": "filecoin",
-   "name": "Filecoin",
-   "price": 0.5413,
-   "ts": 1796219420.1508725
-  },
-  {
-   "sym": "ALGO",
-   "id": "algorand",
-   "name": "Algorand",
-   "price": 0.0811,
-   "ts": 1796231418.5346763
-  },
-  {
-   "sym": "ALGO",
-   "id": "algorand",
-   "name": "Algorand",
-   "price": 0.08,
-   "ts": 1796233159.408315
-  },
-  {
    "sym": "SEI",
    "id": "sei-network",
    "name": "Sei",
@@ -286,6 +237,13 @@
    "name": "ARPA",
    "price": 0.00723,
    "ts": 1796629277.7564387
+  },
+  {
+   "sym": "NEO",
+   "id": "neo",
+   "name": "NEO",
+   "price": 1.378,
+   "ts": 1796689274.579903
   }
  ],
  "last_report": "2026-12-07"

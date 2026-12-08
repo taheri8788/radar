@@ -726,7 +726,7 @@
    "r48": null,
    "max_gain": 0.0503300330033003,
    "max_dd": -0.007425742574257432,
-   "final": false
+   "final": true
   },
   {
    "sym": "AI",

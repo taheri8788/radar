@@ -558,7 +558,7 @@
    "r48": null,
    "max_gain": 0.06320541760722342,
    "max_dd": -0.09706546275395034,
-   "final": false
+   "final": true
   },
   {
    "sym": "KAVA",
@@ -1001,12 +1001,12 @@
    },
    "sent": false,
    "t_hit": null,
-   "s_hit": null,
+   "s_hit": 1.7966535482141706,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0,
+   "max_dd": -0.03797468354430389,
    "final": false
   },
   {
@@ -1033,8 +1033,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.007982583454281711,
+   "max_dd": -0.004354136429608024,
    "final": false
   },
   {

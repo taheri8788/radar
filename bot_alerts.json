@@ -251,6 +251,13 @@
    "name": "Radworks",
    "price": 0.145,
    "ts": 1796711906.0240788
+  },
+  {
+   "sym": "SOPH",
+   "id": "sophon",
+   "name": "Sophon",
+   "price": 0.00069,
+   "ts": 1796720307.9836342
   }
  ],
  "last_report": "2026-12-08"

@@ -1,41 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "SEI",
-   "id": "sei-network",
-   "name": "Sei",
-   "price": 0.03355,
-   "ts": 1796291793.0413823
-  },
-  {
-   "sym": "GRT",
-   "id": "the-graph",
-   "name": "The Graph",
-   "price": 0.01498,
-   "ts": 1796293592.7764335
-  },
-  {
-   "sym": "ENJ",
-   "id": "enjincoin",
-   "name": "Enjin Coin",
-   "price": 0.01717,
-   "ts": 1796300506.2923698
-  },
-  {
-   "sym": "AI",
-   "id": "sleepless-ai",
-   "name": "Sleepless AI",
-   "price": 0.0113,
-   "ts": 1796301109.3568218
-  },
-  {
-   "sym": "AI",
-   "id": "artificial-inu-3",
-   "name": "Artificial Inu",
-   "price": 0.0113,
-   "ts": 1796301109.7567725
-  },
-  {
    "sym": "DODO",
    "id": "dodo",
    "name": "DODO",
@@ -258,6 +223,13 @@
    "name": "Sophon",
    "price": 0.00069,
    "ts": 1796720307.9836342
+  },
+  {
+   "sym": "AR",
+   "id": "arweave",
+   "name": "Arweave",
+   "price": 1.941,
+   "ts": 1796733137.0396492
   }
  ],
  "last_report": "2026-12-08"

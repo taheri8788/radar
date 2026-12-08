@@ -244,6 +244,13 @@
    "name": "NEO",
    "price": 1.378,
    "ts": 1796689274.579903
+  },
+  {
+   "sym": "RAD",
+   "id": "radicle",
+   "name": "Radworks",
+   "price": 0.145,
+   "ts": 1796711906.0240788
   }
  ],
  "last_report": "2026-12-08"

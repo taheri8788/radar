@@ -980,6 +980,34 @@
    "max_gain": 0.04011065006915615,
    "max_dd": -0.04426002766251724,
    "final": false
+  },
+  {
+   "sym": "G",
+   "id": "g-token",
+   "name": "Gravity (by Galxe)",
+   "price": 0.00237,
+   "ts": 1796688732.0472264,
+   "grade": "C",
+   "score": 0.45454545454545453,
+   "inv": 0.0023166000000000003,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

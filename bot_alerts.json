@@ -230,6 +230,13 @@
    "name": "Arweave",
    "price": 1.941,
    "ts": 1796733137.0396492
+  },
+  {
+   "sym": "WLFI",
+   "id": "world-liberty-financial",
+   "name": "World Liberty Financial",
+   "price": 0.0072,
+   "ts": 1796752058.719791
   }
  ],
  "last_report": "2026-12-08"

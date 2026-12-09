@@ -1428,6 +1428,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "LUNA",
+   "id": "terra-luna-2",
+   "name": "Terra",
+   "price": 0.0273,
+   "ts": 1796845662.235275,
+   "grade": "C",
+   "score": 0.3333333333333333,
+   "inv": 0.026829,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": false,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

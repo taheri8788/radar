@@ -923,7 +923,7 @@
    "r48": null,
    "max_gain": 0.21963562753036436,
    "max_dd": -0.06578947368421051,
-   "final": false
+   "final": true
   },
   {
    "sym": "G",

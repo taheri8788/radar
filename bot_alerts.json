@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "EDEN",
-   "id": "openeden",
-   "name": "OpenEden",
-   "price": 0.04004,
-   "ts": 1796400474.7723942
-  },
-  {
-   "sym": "ORDI",
-   "id": "ordinals",
-   "name": "ORDI",
-   "price": 2.39,
-   "ts": 1796408659.880681
-  },
-  {
    "sym": "FLOKI",
    "id": "floki",
    "name": "FLOKI",
@@ -251,6 +237,13 @@
    "name": "CoW Protocol",
    "price": 0.0874,
    "ts": 1796830442.0064328
+  },
+  {
+   "sym": "LUNA",
+   "id": "terra-luna-2",
+   "name": "Terra",
+   "price": 0.0268,
+   "ts": 1796845060.386546
   }
  ],
  "last_report": "2026-12-09"

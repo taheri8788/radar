@@ -237,6 +237,13 @@
    "name": "OpenLedger",
    "price": 0.0651,
    "ts": 1796776976.6095183
+  },
+  {
+   "sym": "VET",
+   "id": "vechain",
+   "name": "VeChain",
+   "price": 0.004071,
+   "ts": 1796781177.1497185
   }
  ],
  "last_report": "2026-12-08"

@@ -1397,8 +1397,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0,
+   "max_dd": -0.020594965675057364,
    "final": false
   }
  ],

@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "XPL",
-   "id": "plasma",
-   "name": "Plasma",
-   "price": 0.04555,
-   "ts": 1796351829.0734744
-  },
-  {
-   "sym": "METIS",
-   "id": "metis-token",
-   "name": "Metis",
-   "price": 2.07,
-   "ts": 1796353631.5371807
-  },
-  {
    "sym": "C98",
    "id": "coin98",
    "name": "Coin98",
@@ -244,6 +230,13 @@
    "name": "VeChain",
    "price": 0.004071,
    "ts": 1796781177.1497185
+  },
+  {
+   "sym": "EGLD",
+   "id": "elrond-erd-2",
+   "name": "MultiversX",
+   "price": 1.84,
+   "ts": 1796794156.5312867
   }
  ],
  "last_report": "2026-12-08"

@@ -1372,6 +1372,34 @@
    "max_gain": 0.026132404181184787,
    "max_dd": -0.0017421602787457413,
    "final": false
+  },
+  {
+   "sym": "COW",
+   "id": "cow-protocol",
+   "name": "CoW Protocol",
+   "price": 0.0874,
+   "ts": 1796830442.003686,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 0.084744,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

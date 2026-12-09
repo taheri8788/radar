@@ -1260,6 +1260,34 @@
    "max_gain": 0.0009825595676737908,
    "max_dd": -0.01375583394743296,
    "final": false
+  },
+  {
+   "sym": "EGLD",
+   "id": "elrond-erd-2",
+   "name": "MultiversX",
+   "price": 1.84,
+   "ts": 1796794156.5297165,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 1.81863,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

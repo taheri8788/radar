@@ -237,6 +237,13 @@
    "name": "PHALA",
    "price": 0.0257,
    "ts": 1796819636.189176
+  },
+  {
+   "sym": "BAT",
+   "id": "basic-attention-token",
+   "name": "Basic Attention",
+   "price": 0.0574,
+   "ts": 1796823178.3790238
   }
  ],
  "last_report": "2026-12-09"

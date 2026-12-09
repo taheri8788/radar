@@ -1204,6 +1204,34 @@
    "max_gain": 0.040797824116047154,
    "max_dd": -0.07144152311876695,
    "final": false
+  },
+  {
+   "sym": "OPEN",
+   "id": "openledger-2",
+   "name": "OpenLedger",
+   "price": 0.0651,
+   "ts": 1796776976.6066883,
+   "grade": "B",
+   "score": 0.6363636363636364,
+   "inv": 0.064053,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

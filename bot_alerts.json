@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "FLOKI",
-   "id": "floki",
-   "name": "FLOKI",
-   "price": 1.45e-05,
-   "ts": 1796417007.4613485
-  },
-  {
-   "sym": "EDU",
-   "id": "edu-coin",
-   "name": "Open Campus",
-   "price": 0.0296,
-   "ts": 1796417010.0180604
-  },
-  {
    "sym": "AXL",
    "id": "axelar",
    "name": "Axelar",
@@ -244,6 +230,13 @@
    "name": "Terra",
    "price": 0.0268,
    "ts": 1796845060.386546
+  },
+  {
+   "sym": "PORTAL",
+   "id": "portal-2",
+   "name": "Portal",
+   "price": 0.0183,
+   "ts": 1796852269.1702533
   }
  ],
  "last_report": "2026-12-09"

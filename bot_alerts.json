@@ -244,6 +244,13 @@
    "name": "Basic Attention",
    "price": 0.0574,
    "ts": 1796823178.3790238
+  },
+  {
+   "sym": "COW",
+   "id": "cow-protocol",
+   "name": "CoW Protocol",
+   "price": 0.0874,
+   "ts": 1796830442.0064328
   }
  ],
  "last_report": "2026-12-09"

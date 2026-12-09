@@ -1456,6 +1456,34 @@
    "max_gain": 0.01098901098901095,
    "max_dd": -0.01831501831501836,
    "final": false
+  },
+  {
+   "sym": "PORTAL",
+   "id": "portal-2",
+   "name": "Portal",
+   "price": 0.0183,
+   "ts": 1796852269.1671796,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 0.0178695,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

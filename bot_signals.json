@@ -895,7 +895,7 @@
    "r48": null,
    "max_gain": 0.013543031891655621,
    "max_dd": -0.036260375709917025,
-   "final": false
+   "final": true
   },
   {
    "sym": "ACT",
@@ -1229,7 +1229,7 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": 0.0,
+   "max_gain": 0.006144393241167334,
    "max_dd": -0.02457757296466978,
    "final": false
   },
@@ -1257,8 +1257,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0009825595676737908,
+   "max_dd": -0.010071235568656411,
    "final": false
   }
  ],

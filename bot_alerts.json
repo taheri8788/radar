@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "DODO",
-   "id": "dodo",
-   "name": "DODO",
-   "price": 0.039,
-   "ts": 1796325440.1121893
-  },
-  {
    "sym": "XPL",
    "id": "plasma",
    "name": "Plasma",
@@ -237,6 +230,13 @@
    "name": "World Liberty Financial",
    "price": 0.0072,
    "ts": 1796752058.719791
+  },
+  {
+   "sym": "OPEN",
+   "id": "openledger-2",
+   "name": "OpenLedger",
+   "price": 0.0651,
+   "ts": 1796776976.6095183
   }
  ],
  "last_report": "2026-12-08"

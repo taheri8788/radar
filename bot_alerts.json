@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "C98",
-   "id": "coin98",
-   "name": "Coin98",
-   "price": 0.00846,
-   "ts": 1796387328.7966692
-  },
-  {
-   "sym": "ROSE",
-   "id": "oasis-network",
-   "name": "Oasis",
-   "price": 0.00394,
-   "ts": 1796387331.4835815
-  },
-  {
    "sym": "EDEN",
    "id": "openeden",
    "name": "OpenEden",
@@ -244,6 +230,13 @@
    "name": "WINkLink",
    "price": 5.454e-05,
    "ts": 1796794159.9200826
+  },
+  {
+   "sym": "PHA",
+   "id": "pha",
+   "name": "PHALA",
+   "price": 0.0257,
+   "ts": 1796819636.189176
   }
  ],
  "last_report": "2026-12-09"

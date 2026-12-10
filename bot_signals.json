@@ -1505,12 +1505,12 @@
    },
    "sent": true,
    "t_hit": null,
-   "s_hit": null,
+   "s_hit": 3.266183336443371,
    "r6": null,
    "r24": null,
    "r48": null,
    "max_gain": 0.002722940776038074,
-   "max_dd": -0.05990469707283863,
+   "max_dd": -0.07283866575901976,
    "final": false
   },
   {

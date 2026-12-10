@@ -237,6 +237,13 @@
    "name": "Nervos Network",
    "price": 0.001469,
    "ts": 1796867041.7423732
+  },
+  {
+   "sym": "WOO",
+   "id": "woo-network",
+   "name": "WOO",
+   "price": 0.0096,
+   "ts": 1796874787.635311
   }
  ],
  "last_report": "2026-12-09"

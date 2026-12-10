@@ -1624,6 +1624,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "BEL",
+   "id": "bella-protocol",
+   "name": "Bella Protocol",
+   "price": 0.079,
+   "ts": 1796897313.7245972,
+   "grade": "B",
+   "score": 0.5454545454545454,
+   "inv": 0.07722,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": false,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

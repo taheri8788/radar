@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "MEME",
-   "id": "memecoin-2",
-   "name": "Memecoin",
-   "price": 0.000378,
-   "ts": 1796456662.4390974
-  },
-  {
    "sym": "CATI",
    "id": "catizen",
    "name": "Catizen",
@@ -244,6 +237,13 @@
    "name": "WOO",
    "price": 0.0096,
    "ts": 1796874787.635311
+  },
+  {
+   "sym": "DYDX",
+   "id": "dydx-chain",
+   "name": "dYdX",
+   "price": 0.0542,
+   "ts": 1796888909.407605
   }
  ],
  "last_report": "2026-12-10"

@@ -1484,6 +1484,34 @@
    "max_gain": 0.01967213114754096,
    "max_dd": -0.049726775956284164,
    "final": false
+  },
+  {
+   "sym": "CKB",
+   "id": "nervos-network",
+   "name": "Nervos Network",
+   "price": 0.001469,
+   "ts": 1796867041.7399888,
+   "grade": "A",
+   "score": 0.8888888888888888,
+   "inv": 0.00137115,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

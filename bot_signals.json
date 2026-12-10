@@ -1540,6 +1540,34 @@
    "max_gain": 0.08229166666666665,
    "max_dd": -0.006249999999999978,
    "final": false
+  },
+  {
+   "sym": "DYDX",
+   "id": "dydx-chain",
+   "name": "dYdX",
+   "price": 0.0542,
+   "ts": 1796888909.4055314,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 0.053628300000000004,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

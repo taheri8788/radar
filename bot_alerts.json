@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "CATI",
-   "id": "catizen",
-   "name": "Catizen",
-   "price": 0.03113,
-   "ts": 1796459662.384316
-  },
-  {
    "sym": "PROM",
    "id": "prometeus",
    "name": "Prom",
@@ -251,6 +244,13 @@
    "name": "Ontology Gas",
    "price": 0.05253,
    "ts": 1796889511.243607
+  },
+  {
+   "sym": "CTSI",
+   "id": "cartesi",
+   "name": "Cartesi",
+   "price": 0.01709,
+   "ts": 1796896714.006751
   }
  ],
  "last_report": "2026-12-10"

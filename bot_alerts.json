@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "PROM",
-   "id": "prometeus",
-   "name": "Prom",
-   "price": 4.033,
-   "ts": 1796468850.408473
-  },
-  {
-   "sym": "USUAL",
-   "id": "usual",
-   "name": "Usual",
-   "price": 0.01004,
-   "ts": 1796469429.1117957
-  },
-  {
    "sym": "W",
    "id": "wormhole",
    "name": "Wormhole",
@@ -258,6 +244,13 @@
    "name": "Bella Protocol",
    "price": 0.079,
    "ts": 1796897313.7268007
+  },
+  {
+   "sym": "WAXP",
+   "id": "wax",
+   "name": "WAX",
+   "price": 0.00306,
+   "ts": 1796905448.053033
   }
  ],
  "last_report": "2026-12-10"

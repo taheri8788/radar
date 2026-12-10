@@ -1708,6 +1708,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "APT",
+   "id": "aptos",
+   "name": "Aptos",
+   "price": 0.3543,
+   "ts": 1796918634.9200652,
+   "grade": "A",
+   "score": 0.7777777777777778,
+   "inv": 0.348777,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

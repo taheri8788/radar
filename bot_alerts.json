@@ -244,6 +244,13 @@
    "name": "dYdX",
    "price": 0.0542,
    "ts": 1796888909.407605
+  },
+  {
+   "sym": "ONG",
+   "id": "ong",
+   "name": "Ontology Gas",
+   "price": 0.05253,
+   "ts": 1796889511.243607
   }
  ],
  "last_report": "2026-12-10"

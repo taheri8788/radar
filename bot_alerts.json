@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "AXL",
-   "id": "axelar",
-   "name": "Axelar",
-   "price": 0.0216,
-   "ts": 1796427547.2552845
-  },
-  {
    "sym": "MEME",
    "id": "memecoin-2",
    "name": "Memecoin",
@@ -237,6 +230,13 @@
    "name": "Portal",
    "price": 0.0183,
    "ts": 1796852269.1702533
+  },
+  {
+   "sym": "CKB",
+   "id": "nervos-network",
+   "name": "Nervos Network",
+   "price": 0.001469,
+   "ts": 1796867041.7423732
   }
  ],
  "last_report": "2026-12-09"

@@ -251,6 +251,13 @@
    "name": "Cartesi",
    "price": 0.01709,
    "ts": 1796896714.006751
+  },
+  {
+   "sym": "BEL",
+   "id": "bella-protocol",
+   "name": "Bella Protocol",
+   "price": 0.079,
+   "ts": 1796897313.7268007
   }
  ],
  "last_report": "2026-12-10"

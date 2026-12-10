@@ -1512,6 +1512,34 @@
    "max_gain": 0.002722940776038074,
    "max_dd": -0.05922396187882917,
    "final": false
+  },
+  {
+   "sym": "WOO",
+   "id": "woo-network",
+   "name": "WOO",
+   "price": 0.0096,
+   "ts": 1796874787.6329346,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 0.0094743,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

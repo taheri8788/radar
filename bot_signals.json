@@ -2016,6 +2016,34 @@
    "max_gain": 0.036342659359676954,
    "max_dd": 0.0,
    "final": false
+  },
+  {
+   "sym": "WIN",
+   "id": "wink",
+   "name": "WINkLink",
+   "price": 5.949e-05,
+   "ts": 1797016264.772082,
+   "grade": "A",
+   "score": 0.8888888888888888,
+   "inv": 5.43906e-05,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

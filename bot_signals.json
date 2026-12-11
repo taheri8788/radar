@@ -1932,6 +1932,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "JOE",
+   "id": "joe",
+   "name": "JOE",
+   "price": 0.0176,
+   "ts": 1796976033.6296341,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 0.017225999999999998,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

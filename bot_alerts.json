@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "AI",
-   "id": "artificial-inu-3",
-   "name": "Artificial Inu",
-   "price": 0.0117,
-   "ts": 1796581447.5160587
-  },
-  {
-   "sym": "AI",
-   "id": "sleepless-ai",
-   "name": "Sleepless AI",
-   "price": 0.0117,
-   "ts": 1796581449.5551093
-  },
-  {
    "sym": "BIGTIME",
    "id": "big-time",
    "name": "Big Time",
@@ -272,6 +258,13 @@
    "name": "DODO",
    "price": 0.03467,
    "ts": 1797009114.3294802
+  },
+  {
+   "sym": "WIN",
+   "id": "wink",
+   "name": "WINkLink",
+   "price": 5.949e-05,
+   "ts": 1797016264.776085
   }
  ],
  "last_report": "2026-12-11"

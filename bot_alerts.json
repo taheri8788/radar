@@ -265,6 +265,13 @@
    "name": "WINkLink",
    "price": 5.949e-05,
    "ts": 1797016264.776085
+  },
+  {
+   "sym": "WIN",
+   "id": "wink",
+   "name": "WINkLink",
+   "price": 5.77e-05,
+   "ts": 1797018663.834409
   }
  ],
  "last_report": "2026-12-11"

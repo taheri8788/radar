@@ -258,6 +258,13 @@
    "name": "Portal",
    "price": 0.01903,
    "ts": 1796960694.269525
+  },
+  {
+   "sym": "ONG",
+   "id": "ong",
+   "name": "Ontology Gas",
+   "price": 0.05316,
+   "ts": 1796973021.1834097
   }
  ],
  "last_report": "2026-12-11"

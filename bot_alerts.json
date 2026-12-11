@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "VTHO",
-   "id": "vethor-token",
-   "name": "VeThor",
-   "price": 0.000337,
-   "ts": 1796548124.9949293
-  },
-  {
    "sym": "SUSHI",
    "id": "sushi",
    "name": "Sushi",
@@ -272,6 +265,13 @@
    "name": "JOE",
    "price": 0.0176,
    "ts": 1796976033.632577
+  },
+  {
+   "sym": "SOLV",
+   "id": "solv-protocol",
+   "name": "Solv Protocol",
+   "price": 0.003509,
+   "ts": 1796981423.7569263
   }
  ],
  "last_report": "2026-12-11"

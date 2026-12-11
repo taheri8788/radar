@@ -265,6 +265,13 @@
    "name": "Ontology Gas",
    "price": 0.05316,
    "ts": 1796973021.1834097
+  },
+  {
+   "sym": "MAV",
+   "id": "maverick-protocol",
+   "name": "Maverick Protocol",
+   "price": 0.00584,
+   "ts": 1796973024.281028
   }
  ],
  "last_report": "2026-12-11"

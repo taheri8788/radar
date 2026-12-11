@@ -272,6 +272,13 @@
    "name": "Maverick Protocol",
    "price": 0.00584,
    "ts": 1796973024.281028
+  },
+  {
+   "sym": "TIA",
+   "id": "celestia",
+   "name": "Celestia",
+   "price": 0.2348,
+   "ts": 1796973620.8199391
   }
  ],
  "last_report": "2026-12-11"

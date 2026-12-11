@@ -258,6 +258,13 @@
    "name": "MovieBloc",
    "price": 0.000517,
    "ts": 1796948747.471124
+  },
+  {
+   "sym": "PORTAL",
+   "id": "portal-2",
+   "name": "Portal",
+   "price": 0.01897,
+   "ts": 1796960094.670653
   }
  ],
  "last_report": "2026-12-10"

@@ -4,13 +4,6 @@
    "sym": "KAVA",
    "id": "kava",
    "name": "Kava",
-   "price": 0.02238,
-   "ts": 1796528656.0259404
-  },
-  {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
    "price": 0.02185,
    "ts": 1796529857.516522
   },
@@ -265,6 +258,13 @@
    "name": "Portal",
    "price": 0.01897,
    "ts": 1796960094.670653
+  },
+  {
+   "sym": "PORTAL",
+   "id": "portal-2",
+   "name": "Portal",
+   "price": 0.01903,
+   "ts": 1796960694.269525
   }
  ],
  "last_report": "2026-12-10"

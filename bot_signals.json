@@ -1736,6 +1736,34 @@
    "max_gain": 0.0,
    "max_dd": -0.04346598927462608,
    "final": false
+  },
+  {
+   "sym": "MBL",
+   "id": "moviebloc",
+   "name": "MovieBloc",
+   "price": 0.000517,
+   "ts": 1796948747.4684594,
+   "grade": "A",
+   "score": 0.8888888888888888,
+   "inv": 0.0004979699999999999,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-04",

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "SUSHI",
-   "id": "sushi",
-   "name": "Sushi",
-   "price": 0.1212,
-   "ts": 1796570060.7419899
-  },
-  {
    "sym": "AI",
    "id": "artificial-inu-3",
    "name": "Artificial Inu",
@@ -272,6 +265,13 @@
    "name": "Solv Protocol",
    "price": 0.003509,
    "ts": 1796981423.7569263
+  },
+  {
+   "sym": "DODO",
+   "id": "dodo",
+   "name": "DODO",
+   "price": 0.03467,
+   "ts": 1797009114.3294802
   }
  ],
  "last_report": "2026-12-11"

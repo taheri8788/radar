@@ -272,6 +272,13 @@
    "name": "WINkLink",
    "price": 5.77e-05,
    "ts": 1797018663.834409
+  },
+  {
+   "sym": "AI",
+   "id": "sleepless-ai",
+   "name": "Sleepless AI",
+   "price": 0.0108,
+   "ts": 1797021664.80172
   }
  ],
  "last_report": "2026-12-11"

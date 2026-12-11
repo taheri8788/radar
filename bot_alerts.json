@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "USUAL",
-   "id": "usual",
-   "name": "Usual",
-   "price": 0.00978,
-   "ts": 1796541802.1822894
-  },
-  {
-   "sym": "TNSR",
-   "id": "tensor",
-   "name": "Tensor",
-   "price": 0.0139,
-   "ts": 1796542401.820234
-  },
-  {
    "sym": "VTHO",
    "id": "vethor-token",
    "name": "VeThor",
@@ -279,6 +265,13 @@
    "name": "Celestia",
    "price": 0.2348,
    "ts": 1796973620.8199391
+  },
+  {
+   "sym": "JOE",
+   "id": "joe",
+   "name": "JOE",
+   "price": 0.0176,
+   "ts": 1796976033.632577
   }
  ],
  "last_report": "2026-12-11"

@@ -2013,8 +2013,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.026247476204211084,
+   "max_dd": 0.0,
    "final": false
   }
  ],

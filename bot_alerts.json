@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
-   "price": 0.02185,
-   "ts": 1796529857.516522
-  },
-  {
    "sym": "USUAL",
    "id": "usual",
    "name": "Usual",
@@ -267,5 +260,5 @@
    "ts": 1796960694.269525
   }
  ],
- "last_report": "2026-12-10"
+ "last_report": "2026-12-11"
 }

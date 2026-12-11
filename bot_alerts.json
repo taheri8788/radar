@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "W",
-   "id": "wormhole",
-   "name": "Wormhole",
-   "price": 0.00699,
-   "ts": 1796509098.1076374
-  },
-  {
-   "sym": "BIGTIME",
-   "id": "big-time",
-   "name": "Big Time",
-   "price": 0.00443,
-   "ts": 1796516286.240534
-  },
-  {
    "sym": "KAVA",
    "id": "kava",
    "name": "Kava",
@@ -265,6 +251,13 @@
    "name": "Aptos",
    "price": 0.3543,
    "ts": 1796918634.9221313
+  },
+  {
+   "sym": "MBL",
+   "id": "moviebloc",
+   "name": "MovieBloc",
+   "price": 0.000517,
+   "ts": 1796948747.471124
   }
  ],
  "last_report": "2026-12-10"

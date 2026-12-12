@@ -335,6 +335,13 @@
    "name": "Heima",
    "price": 0.0507,
    "ts": 1797099122.1605628
+  },
+  {
+   "sym": "CFX",
+   "id": "conflux-token",
+   "name": "Conflux",
+   "price": 0.02658,
+   "ts": 1797117437.3472297
   }
  ],
  "last_report": "2026-12-12"

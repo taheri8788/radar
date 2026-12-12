@@ -293,6 +293,13 @@
    "name": "Paris Saint-Germain Fan Token",
    "price": 0.261,
    "ts": 1797074898.2979496
+  },
+  {
+   "sym": "KAVA",
+   "id": "kava",
+   "name": "Kava",
+   "price": 0.02297,
+   "ts": 1797075020.765049
   }
  ],
  "last_report": "2026-12-12"

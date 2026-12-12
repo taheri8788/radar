@@ -314,6 +314,13 @@
    "name": "Cosmos Hub",
    "price": 1.001,
    "ts": 1797077172.8449948
+  },
+  {
+   "sym": "CHZ",
+   "id": "chiliz",
+   "name": "Chiliz",
+   "price": 0.0069,
+   "ts": 1797080174.1752753
   }
  ],
  "last_report": "2026-12-12"

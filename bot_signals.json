@@ -2268,6 +2268,34 @@
    "max_gain": 0.2878787878787876,
    "max_dd": -0.005050505050505194,
    "final": false
+  },
+  {
+   "sym": "PSG",
+   "id": "paris-saint-germain-fan-token",
+   "name": "Paris Saint-Germain Fan Token",
+   "price": 0.261,
+   "ts": 1797074898.294584,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 0.25443,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

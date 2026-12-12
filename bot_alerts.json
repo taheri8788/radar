@@ -300,6 +300,13 @@
    "name": "Kava",
    "price": 0.02297,
    "ts": 1797075020.765049
+  },
+  {
+   "sym": "DYM",
+   "id": "dymension",
+   "name": "Dymension",
+   "price": 0.00879,
+   "ts": 1797075143.024026
   }
  ],
  "last_report": "2026-12-12"

@@ -321,6 +321,13 @@
    "name": "Chiliz",
    "price": 0.0069,
    "ts": 1797080174.1752753
+  },
+  {
+   "sym": "TNSR",
+   "id": "tensor",
+   "name": "Tensor",
+   "price": 0.0152,
+   "ts": 1797086013.453459
   }
  ],
  "last_report": "2026-12-12"

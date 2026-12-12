@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "G",
-   "id": "g-token",
-   "name": "Gravity (by Galxe)",
-   "price": 0.00274,
-   "ts": 1796626832.1536124
-  },
-  {
-   "sym": "ARPA",
-   "id": "arpa",
-   "name": "ARPA",
-   "price": 0.00723,
-   "ts": 1796629277.7564387
-  },
-  {
    "sym": "NEO",
    "id": "neo",
    "name": "NEO",
@@ -293,6 +279,13 @@
    "name": "Heima",
    "price": 0.0457,
    "ts": 1797056458.0461154
+  },
+  {
+   "sym": "JOE",
+   "id": "joe",
+   "name": "JOE",
+   "price": 0.0198,
+   "ts": 1797062457.847008
   }
  ],
  "last_report": "2026-12-12"

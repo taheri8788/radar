@@ -279,6 +279,13 @@
    "name": "Arbitrum",
    "price": 0.101,
    "ts": 1797055859.4984937
+  },
+  {
+   "sym": "HIVE",
+   "id": "hive",
+   "name": "Hive",
+   "price": 0.0285,
+   "ts": 1797055862.192407
   }
  ],
  "last_report": "2026-12-12"

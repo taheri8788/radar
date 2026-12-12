@@ -307,6 +307,13 @@
    "name": "Dymension",
    "price": 0.00879,
    "ts": 1797075143.024026
+  },
+  {
+   "sym": "ATOM",
+   "id": "cosmos",
+   "name": "Cosmos Hub",
+   "price": 1.001,
+   "ts": 1797077172.8449948
   }
  ],
  "last_report": "2026-12-12"

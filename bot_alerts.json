@@ -272,6 +272,13 @@
    "name": "Celestia",
    "price": 0.2381,
    "ts": 1797055258.4718363
+  },
+  {
+   "sym": "ARB",
+   "id": "arbitrum",
+   "name": "Arbitrum",
+   "price": 0.101,
+   "ts": 1797055859.4984937
   }
  ],
  "last_report": "2026-12-12"

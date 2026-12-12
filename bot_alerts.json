@@ -286,6 +286,13 @@
    "name": "JOE",
    "price": 0.0198,
    "ts": 1797062457.847008
+  },
+  {
+   "sym": "PSG",
+   "id": "paris-saint-germain-fan-token",
+   "name": "Paris Saint-Germain Fan Token",
+   "price": 0.261,
+   "ts": 1797074898.2979496
   }
  ],
  "last_report": "2026-12-12"

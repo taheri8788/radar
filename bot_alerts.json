@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "AR",
-   "id": "arweave",
-   "name": "Arweave",
-   "price": 1.941,
-   "ts": 1796733137.0396492
-  },
-  {
    "sym": "WLFI",
    "id": "world-liberty-financial",
    "name": "World Liberty Financial",
@@ -384,6 +377,13 @@
    "name": "Tensor",
    "price": 0.0167,
    "ts": 1797161765.238797
+  },
+  {
+   "sym": "APT",
+   "id": "aptos",
+   "name": "Aptos",
+   "price": 0.334,
+   "ts": 1797179616.176896
   }
  ],
  "last_report": "2026-12-13"

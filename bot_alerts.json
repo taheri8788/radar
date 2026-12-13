@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "SOPH",
-   "id": "sophon",
-   "name": "Sophon",
-   "price": 0.00069,
-   "ts": 1796720307.9836342
-  },
-  {
    "sym": "AR",
    "id": "arweave",
    "name": "Arweave",
@@ -377,6 +370,13 @@
    "name": "Saga",
    "price": 0.01286,
    "ts": 1797148600.24136
+  },
+  {
+   "sym": "EUL",
+   "id": "euler",
+   "name": "Euler",
+   "price": 0.757,
+   "ts": 1797157020.3525088
   }
  ],
  "last_report": "2026-12-13"

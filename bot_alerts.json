@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "RAD",
-   "id": "radicle",
-   "name": "Radworks",
-   "price": 0.145,
-   "ts": 1796711906.0240788
-  },
-  {
    "sym": "SOPH",
    "id": "sophon",
    "name": "Sophon",
@@ -363,6 +356,13 @@
    "name": "Arbitrum",
    "price": 0.1018,
    "ts": 1797140558.2872448
+  },
+  {
+   "sym": "ACE",
+   "id": "endurance",
+   "name": "Fusionist",
+   "price": 0.0742,
+   "ts": 1797145962.5618734
   }
  ],
  "last_report": "2026-12-13"

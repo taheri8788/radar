@@ -356,6 +356,13 @@
    "name": "Arbitrum",
    "price": 0.1013,
    "ts": 1797139957.914812
+  },
+  {
+   "sym": "ARB",
+   "id": "arbitrum",
+   "name": "Arbitrum",
+   "price": 0.1018,
+   "ts": 1797140558.2872448
   }
  ],
  "last_report": "2026-12-13"

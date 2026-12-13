@@ -377,6 +377,13 @@
    "name": "Euler",
    "price": 0.757,
    "ts": 1797157020.3525088
+  },
+  {
+   "sym": "TNSR",
+   "id": "tensor",
+   "name": "Tensor",
+   "price": 0.0167,
+   "ts": 1797161765.238797
   }
  ],
  "last_report": "2026-12-13"

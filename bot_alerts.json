@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "WLFI",
-   "id": "world-liberty-financial",
-   "name": "World Liberty Financial",
-   "price": 0.0072,
-   "ts": 1796752058.719791
-  },
-  {
    "sym": "OPEN",
    "id": "openledger-2",
    "name": "OpenLedger",
@@ -384,6 +377,13 @@
    "name": "Aptos",
    "price": 0.334,
    "ts": 1797179616.176896
+  },
+  {
+   "sym": "DOT",
+   "id": "polkadot",
+   "name": "Polkadot",
+   "price": 0.556,
+   "ts": 1797194375.4769602
   }
  ],
  "last_report": "2026-12-13"

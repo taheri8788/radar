@@ -391,6 +391,13 @@
    "name": "Worldcoin",
    "price": 0.2067,
    "ts": 1797203325.5517669
+  },
+  {
+   "sym": "FLOKI",
+   "id": "floki",
+   "name": "FLOKI",
+   "price": 1.45e-05,
+   "ts": 1797203925.447175
   }
  ],
  "last_report": "2026-12-13"

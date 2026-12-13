@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "NEO",
-   "id": "neo",
-   "name": "NEO",
-   "price": 1.378,
-   "ts": 1796689274.579903
-  },
-  {
    "sym": "RAD",
    "id": "radicle",
    "name": "Radworks",
@@ -349,6 +342,13 @@
    "name": "Dogs",
    "price": 2.067e-05,
    "ts": 1797120436.3599517
+  },
+  {
+   "sym": "TNSR",
+   "id": "tensor",
+   "name": "Tensor",
+   "price": 0.0208,
+   "ts": 1797125235.2348835
   }
  ],
  "last_report": "2026-12-12"

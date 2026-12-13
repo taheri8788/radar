@@ -349,6 +349,13 @@
    "name": "Tensor",
    "price": 0.0208,
    "ts": 1797125235.2348835
+  },
+  {
+   "sym": "ARB",
+   "id": "arbitrum",
+   "name": "Arbitrum",
+   "price": 0.1013,
+   "ts": 1797139957.914812
   }
  ],
  "last_report": "2026-12-13"

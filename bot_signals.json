@@ -2800,6 +2800,34 @@
    "max_gain": 0.007194244604316502,
    "max_dd": -0.007194244604316502,
    "final": false
+  },
+  {
+   "sym": "WLD",
+   "id": "worldcoin-wld",
+   "name": "Worldcoin",
+   "price": 0.2067,
+   "ts": 1797203325.5483499,
+   "grade": "A",
+   "score": 0.8181818181818182,
+   "inv": 0.203544,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

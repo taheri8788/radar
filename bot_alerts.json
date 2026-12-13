@@ -363,6 +363,13 @@
    "name": "Fusionist",
    "price": 0.0742,
    "ts": 1797145962.5618734
+  },
+  {
+   "sym": "EUL",
+   "id": "euler",
+   "name": "Euler",
+   "price": 0.782,
+   "ts": 1797146558.604612
   }
  ],
  "last_report": "2026-12-13"

@@ -384,6 +384,13 @@
    "name": "Polkadot",
    "price": 0.556,
    "ts": 1797194375.4769602
+  },
+  {
+   "sym": "WLD",
+   "id": "worldcoin-wld",
+   "name": "Worldcoin",
+   "price": 0.2067,
+   "ts": 1797203325.5517669
   }
  ],
  "last_report": "2026-12-13"

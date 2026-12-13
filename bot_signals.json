@@ -2632,6 +2632,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "EUL",
+   "id": "euler",
+   "name": "Euler",
+   "price": 0.782,
+   "ts": 1797146558.6002865,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 0.73755,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

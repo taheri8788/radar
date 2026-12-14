@@ -391,6 +391,13 @@
    "name": "Pudgy Penguins",
    "price": 0.003248,
    "ts": 1797216241.4187312
+  },
+  {
+   "sym": "TIA",
+   "id": "celestia",
+   "name": "Celestia",
+   "price": 0.2405,
+   "ts": 1797233914.9893172
   }
  ],
  "last_report": "2026-12-14"

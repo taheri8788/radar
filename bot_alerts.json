@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "OPEN",
-   "id": "openledger-2",
-   "name": "OpenLedger",
-   "price": 0.0651,
-   "ts": 1796776976.6095183
-  },
-  {
-   "sym": "VET",
-   "id": "vechain",
-   "name": "VeChain",
-   "price": 0.004071,
-   "ts": 1796781177.1497185
-  },
-  {
    "sym": "EGLD",
    "id": "elrond-erd-2",
    "name": "MultiversX",
@@ -412,6 +398,13 @@
    "name": "Treehouse",
    "price": 0.0218,
    "ts": 1797208125.0688572
+  },
+  {
+   "sym": "PENGU",
+   "id": "pudgy-penguins",
+   "name": "Pudgy Penguins",
+   "price": 0.003248,
+   "ts": 1797216241.4187312
   }
  ],
  "last_report": "2026-12-13"

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "COW",
-   "id": "cow-protocol",
-   "name": "CoW Protocol",
-   "price": 0.0874,
-   "ts": 1796830442.0064328
-  },
-  {
    "sym": "LUNA",
    "id": "terra-luna-2",
    "name": "Terra",
@@ -419,6 +412,13 @@
    "name": "Towns",
    "price": 0.000688,
    "ts": 1797261818.189163
+  },
+  {
+   "sym": "0G",
+   "id": "zero-gravity",
+   "name": "0G",
+   "price": 0.0809,
+   "ts": 1797263017.676971
   }
  ],
  "last_report": "2026-12-14"

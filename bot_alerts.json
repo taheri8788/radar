@@ -426,6 +426,13 @@
    "name": "Sleepless AI",
    "price": 0.0107,
    "ts": 1797263619.0879145
+  },
+  {
+   "sym": "AXL",
+   "id": "axelar",
+   "name": "Axelar",
+   "price": 0.0253,
+   "ts": 1797264817.2932298
   }
  ],
  "last_report": "2026-12-14"

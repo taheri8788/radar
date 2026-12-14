@@ -2379,7 +2379,7 @@
    "r48": null,
    "max_gain": 0.012987012987013102,
    "max_dd": -0.028971028971028878,
-   "final": false
+   "final": true
   },
   {
    "sym": "CHZ",
@@ -2962,7 +2962,7 @@
    "sent": true,
    "t_hit": null,
    "s_hit": null,
-   "r6": null,
+   "r6": 0.0058212058212059326,
    "r24": null,
    "r48": null,
    "max_gain": 0.018711018711018657,

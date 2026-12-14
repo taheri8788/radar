@@ -433,6 +433,13 @@
    "name": "Axelar",
    "price": 0.0253,
    "ts": 1797264817.2932298
+  },
+  {
+   "sym": "ALGO",
+   "id": "algorand",
+   "name": "Algorand",
+   "price": 0.0923,
+   "ts": 1797265416.6854258
   }
  ],
  "last_report": "2026-12-14"

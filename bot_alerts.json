@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "EGLD",
-   "id": "elrond-erd-2",
-   "name": "MultiversX",
-   "price": 1.84,
-   "ts": 1796794156.5312867
-  },
-  {
-   "sym": "WIN",
-   "id": "wink",
-   "name": "WINkLink",
-   "price": 5.454e-05,
-   "ts": 1796794159.9200826
-  },
-  {
    "sym": "PHA",
    "id": "pha",
    "name": "PHALA",
@@ -407,5 +393,5 @@
    "ts": 1797216241.4187312
   }
  ],
- "last_report": "2026-12-13"
+ "last_report": "2026-12-14"
 }

@@ -405,6 +405,13 @@
    "name": "Tellor Tributes",
    "price": 12.12,
    "ts": 1797238698.3353071
+  },
+  {
+   "sym": "ORCA",
+   "id": "orca",
+   "name": "Orca",
+   "price": 0.987,
+   "ts": 1797243498.050938
   }
  ],
  "last_report": "2026-12-14"

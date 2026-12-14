@@ -398,6 +398,13 @@
    "name": "Celestia",
    "price": 0.2405,
    "ts": 1797233914.9893172
+  },
+  {
+   "sym": "TRB",
+   "id": "tellor",
+   "name": "Tellor Tributes",
+   "price": 12.12,
+   "ts": 1797238698.3353071
   }
  ],
  "last_report": "2026-12-14"

@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "PHA",
-   "id": "pha",
-   "name": "PHALA",
-   "price": 0.0257,
-   "ts": 1796819636.189176
-  },
-  {
-   "sym": "BAT",
-   "id": "basic-attention-token",
-   "name": "Basic Attention",
-   "price": 0.0574,
-   "ts": 1796823178.3790238
-  },
-  {
    "sym": "COW",
    "id": "cow-protocol",
    "name": "CoW Protocol",
@@ -419,6 +405,13 @@
    "name": "World Liberty Financial",
    "price": 0.0068,
    "ts": 1797244701.4012816
+  },
+  {
+   "sym": "USUAL",
+   "id": "usual",
+   "name": "Usual",
+   "price": 0.00948,
+   "ts": 1797260018.1313741
   }
  ],
  "last_report": "2026-12-14"

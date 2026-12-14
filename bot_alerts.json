@@ -398,6 +398,13 @@
    "name": "FLOKI",
    "price": 1.45e-05,
    "ts": 1797203925.447175
+  },
+  {
+   "sym": "OPEN",
+   "id": "openledger-2",
+   "name": "OpenLedger",
+   "price": 0.0683,
+   "ts": 1797207526.2331586
   }
  ],
  "last_report": "2026-12-13"

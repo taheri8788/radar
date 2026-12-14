@@ -2940,6 +2940,34 @@
    "max_gain": 0.007081280788177269,
    "max_dd": -0.009236453201970418,
    "final": false
+  },
+  {
+   "sym": "TIA",
+   "id": "celestia",
+   "name": "Celestia",
+   "price": 0.2405,
+   "ts": 1797233914.9862518,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 0.235323,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

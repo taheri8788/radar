@@ -405,6 +405,13 @@
    "name": "OpenLedger",
    "price": 0.0683,
    "ts": 1797207526.2331586
+  },
+  {
+   "sym": "TREE",
+   "id": "treehouse",
+   "name": "Treehouse",
+   "price": 0.0218,
+   "ts": 1797208125.0688572
   }
  ],
  "last_report": "2026-12-13"

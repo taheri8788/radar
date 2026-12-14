@@ -2912,6 +2912,34 @@
    "max_gain": 0.004587155963302614,
    "max_dd": -0.03669724770642191,
    "final": false
+  },
+  {
+   "sym": "PENGU",
+   "id": "pudgy-penguins",
+   "name": "Pudgy Penguins",
+   "price": 0.003248,
+   "ts": 1797216241.4155495,
+   "grade": "B",
+   "score": 0.5454545454545454,
+   "inv": 0.00320562,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

@@ -3052,6 +3052,34 @@
    "max_gain": 0.044117647058823595,
    "max_dd": -0.02941176470588236,
    "final": false
+  },
+  {
+   "sym": "USUAL",
+   "id": "usual",
+   "name": "Usual",
+   "price": 0.00948,
+   "ts": 1797260018.126693,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 0.0092961,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

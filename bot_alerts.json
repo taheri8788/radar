@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "LUNA",
-   "id": "terra-luna-2",
-   "name": "Terra",
-   "price": 0.0268,
-   "ts": 1796845060.386546
-  },
-  {
-   "sym": "PORTAL",
-   "id": "portal-2",
-   "name": "Portal",
-   "price": 0.0183,
-   "ts": 1796852269.1702533
-  },
-  {
    "sym": "CKB",
    "id": "nervos-network",
    "name": "Nervos Network",
@@ -440,6 +426,13 @@
    "name": "Algorand",
    "price": 0.0923,
    "ts": 1797265416.6854258
+  },
+  {
+   "sym": "GPS",
+   "id": "goplus-security",
+   "name": "GoPlus Security",
+   "price": 0.00678,
+   "ts": 1797297918.6350708
   }
  ],
  "last_report": "2026-12-14"

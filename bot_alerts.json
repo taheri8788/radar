@@ -419,6 +419,13 @@
    "name": "DODO",
    "price": 0.03534,
    "ts": 1797330536.1425352
+  },
+  {
+   "sym": "LUNC",
+   "id": "terra-luna",
+   "name": "Terra Luna Classic",
+   "price": 3.582e-05,
+   "ts": 1797331137.4017236
   }
  ],
  "last_report": "2026-12-15"

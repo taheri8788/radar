@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "WOO",
-   "id": "woo-network",
-   "name": "WOO",
-   "price": 0.0096,
-   "ts": 1796874787.635311
-  },
-  {
    "sym": "DYDX",
    "id": "dydx-chain",
    "name": "dYdX",
@@ -433,6 +426,13 @@
    "name": "Celestia",
    "price": 0.2262,
    "ts": 1797304460.6836076
+  },
+  {
+   "sym": "BONK",
+   "id": "bonk",
+   "name": "Bonk",
+   "price": 1.79e-06,
+   "ts": 1797310525.2262986
   }
  ],
  "last_report": "2026-12-14"

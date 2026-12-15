@@ -447,6 +447,13 @@
    "name": "Sei",
    "price": 0.02932,
    "ts": 1797338348.936925
+  },
+  {
+   "sym": "GLMR",
+   "id": "moonbeam",
+   "name": "Moonbeam",
+   "price": 0.002428,
+   "ts": 1797339542.1449845
   }
  ],
  "last_report": "2026-12-15"

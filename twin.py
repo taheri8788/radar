@@ -3,7 +3,14 @@
 twin.py : هشدار دوقلوی کف و سقف (Tweezer) روی کندل ۵ دقیقه، ۱۵ دقیقه، ۱ ساعته، ۴ ساعته و روزانه
 برای ارزهای فهرست TW_COINS. هر هشدار پوزیشن، ورود، حد ضرر، اهداف و اندازه‌ی معامله دارد
 و اگر با /levels خوشه ثبت کرده باشید، پلن با خوشه‌ها اصلاح می‌شود.
-دستور /tw : نشان می‌دهد الان روی هر تایم‌فریم الگو چقدر به کامل شدن نزدیک است و چرا هشدار نیامده.
+
+شرط‌های سخت‌گیرانه (برای کم شدن پیام‌ها):
+۱) اندازه‌ی هر دو کندل دوقلو (از بالاترین تا پایین‌ترین نقطه، با سایه) حداقل ۳ برابر کندلِ قبل از آن‌ها باشد.
+۲) هر یک از ۳ کندل قبلی (هم بدنه و هم سایه) حداکثر نصف هر کندل دوقلو را بپوشاند.
+۳) کف/سقف مشترک تقریباً برابر باشد و پایین‌ترین/بالاترین نقطه‌ی ۳۰ کندل قبل باشد.
+۴) کندل‌ها نسبت به ATR بزرگ باشند (نه کندل ریز).
+۵) روی ۵ و ۱۵ دقیقه فقط درجه‌ی B یا بالاتر ارسال می‌شود؛ زمان انتظار (cooldown) و سقف ساعتی هم دارد.
+دستور /tw : نشان می‌دهد الان روی هر تایم‌فریم کدام شرط‌ها رد شده‌اند.
 """
 import re, threading, time, traceback
 from datetime import datetime
@@ -17,6 +24,16 @@ TW_TFS = ["5m", "15m", "1h", "4h", "1d"]
 TW_TF_MS = {"5m": 300000, "15m": 900000, "1h": 3600000, "4h": 14400000, "1d": 86400000}
 TW_TF_FA = {"5m": "۵ دقیقه", "15m": "۱۵ دقیقه", "1h": "۱ ساعته", "4h": "۴ ساعته", "1d": "روزانه"}
 TW_BASE_SCORE = {"5m": 1, "15m": 1, "1h": 2, "4h": 3, "1d": 3}
+TW_RANK = {"A": 3, "B": 2, "C": 1}
+TW_MIN_GRADE = {"5m": "B", "15m": "B", "1h": "C", "4h": "C", "1d": "C"}   # حداقل درجه برای ارسال هر تایم‌فریم
+TW_MIN_MULT = 3.0          # اندازه‌ی هر کندل دوقلو حداقل چند برابر کندل قبل از آن‌ها باشد
+TW_MAX_COVER = 0.5         # هر کندل قبلی حداکثر چه کسری از هر کندل دوقلو را بپوشاند
+TW_PREV_N = 3              # تعداد کندل‌های قبلی که بررسی می‌شود
+TW_TOL_ATR = 0.15          # اختلاف مجاز دو کف/سقف (به‌صورت ضریبی از ATR)
+TW_LOOKBACK = 30           # کف/سقف مشترک باید پایین‌ترین/بالاترین نقطه‌ی چند کندل قبل باشد
+TW_MIN_RANGE_ATR = 0.9     # اندازه‌ی هر کندل دوقلو حداقل چند برابر ATR باشد
+TW_COOLDOWN_CANDLES = 6    # بعد از هر هشدار، تا چند کندل همان تایم‌فریم و جهت هشدار نده
+TW_MAX_LOW_PER_HOUR = 3    # حداکثر هشدار ۵ و ۱۵ دقیقه‌ای در هر ساعت (روی کل ارزها)
 TW_OKX = {"5m": "5m", "15m": "15m", "1h": "1H", "4h": "4H", "1d": "1D"}
 TW_KU = {"5m": "5min", "15m": "15min", "1h": "1hour", "4h": "4hour", "1d": "1day"}
 TW_BN = {"5m": "5m", "15m": "15m", "1h": "1h", "4h": "4h", "1d": "1d"}
@@ -24,6 +41,7 @@ TW_MX = {"5m": "5m", "15m": "15m", "1h": "60m", "4h": "4h", "1d": "1d"}
 TW_POOL = ThreadPoolExecutor(max_workers=2)
 TW_LAST = {}          # (نماد، تایم‌فریم) -> زمان باز شدن آخرین کندل بررسی‌شده
 TW_SENT = {}          # (نماد، تایم‌فریم، جهت) -> زمان آخرین هشدار
+TW_LOW_LOG = []       # زمان هشدارهای ۵ و ۱۵ دقیقه‌ای
 TW_MODS = {}
 
 
@@ -84,32 +102,109 @@ def tw_fetch(sym, tf, limit=120):
                 return df, last_price
     return None, None
 
-# ===================== ساخت پیام و پلن =====================
-def tw_build(sym, tf, kind, df):
+# ===================== تشخیص با شرط‌های سخت‌گیرانه =====================
+def tw_eval(df):
+    """نتیجه: kind (bottom/top یا None)، hint (نوع نزدیک)، fails (دلیل‌های رد شدن) و جزئیات کیفیت."""
+    ev = {"kind": None, "hint": None, "fails": []}
+    if len(df) < TW_LOOKBACK + 10:
+        ev["fails"].append("تاریخچه‌ی کندل کم است")
+        return ev
     a, b = df.iloc[-2], df.iloc[-1]
+    prev = [df.iloc[-3 - i] for i in range(TW_PREV_N)]
     at = float(atr(df).iloc[-1])
     if not at or np.isnan(at) or at <= 0:
-        at = float((df.h - df.l).tail(14).mean())
-    price = float(b.c)
-    long = kind == "bottom"
-    if long:
+        ev["fails"].append("ATR نامشخص")
+        return ev
+    ra, rb = float(a.h - a.l), float(b.h - b.l)
+    rp = max(float(prev[0].h - prev[0].l), 1e-12)
+    if a.c < a.o and b.c > b.o:
+        kind = "bottom"
+    elif a.c > a.o and b.c < b.o:
+        kind = "top"
+    else:
+        col = lambda c: "سبز" if c.c > c.o else "قرمز" if c.c < c.o else "بدون بدنه"
+        ev["fails"].append("رنگ دو کندل آخر مناسب نیست (" + col(a) + "، " + col(b) + ")")
+        return ev
+    ev["hint"] = kind
+    fails = ev["fails"]
+    if kind == "bottom":
+        d = abs(float(a.l) - float(b.l)) / at
         common = float(min(a.l, b.l))
+        ref = float(df.l.iloc[-(TW_LOOKBACK + 2):-2].min())
+        if d > TW_TOL_ATR:
+            fails.append("اختلاف دو کف " + format(d, ".2f") + " برابر ATR است (باید ≤ " + format(TW_TOL_ATR, ".2f") + " باشد)")
+        if common > ref:
+            fails.append("کف مشترک پایین‌ترین کف " + str(TW_LOOKBACK) + " کندل قبل نیست")
+    else:
+        d = abs(float(a.h) - float(b.h)) / at
+        common = float(max(a.h, b.h))
+        ref = float(df.h.iloc[-(TW_LOOKBACK + 2):-2].max())
+        if d > TW_TOL_ATR:
+            fails.append("اختلاف دو سقف " + format(d, ".2f") + " برابر ATR است (باید ≤ " + format(TW_TOL_ATR, ".2f") + " باشد)")
+        if common < ref:
+            fails.append("سقف مشترک بالاترین سقف " + str(TW_LOOKBACK) + " کندل قبل نیست")
+    ratio_a, ratio_b = ra / rp, rb / rp
+    if min(ratio_a, ratio_b) < TW_MIN_MULT:
+        fails.append("اندازه‌ی دو کندل دوقلو " + format(ratio_a, ".1f") + " و " + format(ratio_b, ".1f") +
+                     " برابر کندل قبل از آن‌هاست (هر دو باید ≥ " + format(TW_MIN_MULT, ".0f") + " باشد)")
+    if min(ra, rb) < TW_MIN_RANGE_ATR * at:
+        fails.append("کندل‌های دوقلو نسبت به ATR کوچک‌اند (" + format(min(ra, rb) / at, ".2f") + " برابر ATR)")
+    worst, wdesc = 0.0, None
+    for i, X in enumerate(prev, 1):
+        for nm, C, rc in (("اول", a, ra), ("دوم", b, rb)):
+            if rc <= 0:
+                continue
+            full = max(0.0, min(float(X.h), float(C.h)) - max(float(X.l), float(C.l))) / rc
+            body = max(0.0, min(max(float(X.o), float(X.c)), float(C.h)) - max(min(float(X.o), float(X.c)), float(C.l))) / rc
+            mv = max(full, body)
+            if mv > worst:
+                worst, wdesc = mv, (i, nm)
+    if worst > TW_MAX_COVER:
+        fails.append("کندل قبلیِ شماره‌ی " + str(wdesc[0]) + " " + format(worst * 100, ".0f") + "٪ از کندل " + wdesc[1] +
+                     " دوقلو را می‌پوشاند (حداکثر مجاز " + format(TW_MAX_COVER * 100, ".0f") + "٪)")
+    avg_v = float(df.v.iloc[-22:-2].mean())
+    vol_b = float(b.v) / avg_v if avg_v > 0 else 0.0
+    ev.update({"common": common, "a": a, "b": b, "at": at, "ratio_a": ratio_a, "ratio_b": ratio_b,
+               "cover": worst, "vol_b": vol_b, "ra": ra, "rb": rb})
+    if not fails:
+        ev["kind"] = kind
+    return ev
+
+
+def tw_finish(ev, tf):
+    """امتیاز و درجه را حساب می‌کند (فقط وقتی الگو کامل است)."""
+    score = TW_BASE_SCORE[tf]
+    if ev["vol_b"] >= 1.3:
+        score += 1
+    if min(ev["ratio_a"], ev["ratio_b"]) >= 5:
+        score += 1
+    if min(ev["ra"], ev["rb"]) >= 1.5 * ev["at"]:
+        score += 1
+    ev["score"] = score
+    ev["grade"] = "A" if score >= 5 else "B" if score >= 3 else "C"
+    return ev
+
+
+# ===================== ساخت پیام و پلن =====================
+def tw_build(sym, tf, ev, df):
+    a, b = ev["a"], ev["b"]
+    at = ev["at"]
+    price = float(b.c)
+    long = ev["kind"] == "bottom"
+    common = ev["common"]
+    if long:
         entry = price
         stop = min(common - 0.3 * at, entry - 0.6 * at)
         R = entry - stop
         t1, t2 = entry + 1.5 * R, entry + 2.5 * R
     else:
-        common = float(max(a.h, b.h))
         entry = price
         stop = max(common + 0.3 * at, entry + 0.6 * at)
         R = stop - entry
         t1, t2 = entry - 1.5 * R, entry - 2.5 * R
-    vol_ok = bool(b.v >= 1.3 * float(df.v.iloc[-22:-2].mean()))
-    score = TW_BASE_SCORE[tf] + (1 if vol_ok else 0)
-    grade = "A" if score >= 4 else "B" if score == 3 else "C"
     risk_pct = R / entry * 100 if entry else 0
     sig = {"dir": "long" if long else "short", "price": price, "entry": entry, "stop": stop, "t1": t1, "t2": t2,
-           "grade": grade, "risk_pct": risk_pct, "size_pct": min(100.0, 100.0 / risk_pct) if risk_pct > 0 else 0}
+           "grade": ev["grade"], "risk_pct": risk_pct, "size_pct": min(100.0, 100.0 / risk_pct) if risk_pct > 0 else 0}
     lv_lines, notes = [], []
     lv = TW_MODS.get("levels")
     if lv is not None:
@@ -130,11 +225,13 @@ def tw_build(sym, tf, kind, df):
     L.append(("⬇️ کف مشترک: " if long else "⬆️ سقف مشترک: ") + price_s(common) + " (" +
              (price_s(float(a.l)) + " و " + price_s(float(b.l)) if long else price_s(float(a.h)) + " و " + price_s(float(b.h))) + ")")
     L.append("💵 قیمت الان: " + price_s(price))
-    L.append("🏅 درجه‌ی اعتماد: " + sig["grade"] + (" (تایم‌فریم کوتاه نویز زیاد دارد)" if tf in ("5m", "15m") else "") +
-             (" | حجم کندل دوم بالاتر از معمول است" if vol_ok else ""))
+    L.append("🏅 درجه‌ی اعتماد: " + ev["grade"] + (" (تایم‌فریم کوتاه نویز زیاد دارد)" if tf in ("5m", "15m") else ""))
+    L.append("✔️ شرط‌ها: اندازه‌ی دو کندل " + format(ev["ratio_a"], ".1f") + " و " + format(ev["ratio_b"], ".1f") +
+             " برابر کندل قبل | کندل‌های قبلی حداکثر " + format(ev["cover"] * 100, ".0f") +
+             "٪ از آن‌ها را پوشانده‌اند | حجم کندل دوم " + format(ev["vol_b"], ".1f") + " برابر معمول")
     L.append("")
-    L.append("یعنی چه؟ " + ("دو کندل پشت‌سرهم به یک کف رسیدند و برگشتند؛ احتمال برگشت صعودی هست."
-                          if long else "دو کندل پشت‌سرهم به یک سقف رسیدند و برگشتند؛ احتمال برگشت نزولی هست."))
+    L.append("یعنی چه؟ " + ("دو کندل بزرگ پشت‌سرهم به یک کف رسیدند و برگشتند؛ احتمال برگشت صعودی هست."
+                          if long else "دو کندل بزرگ پشت‌سرهم به یک سقف رسیدند و برگشتند؛ احتمال برگشت نزولی هست."))
     L.append(("📈 پوزیشن پیشنهادی: خرید (Long)" if long else "📉 پوزیشن پیشنهادی: فروش (Short)"))
     if not long:
         L.append("(اگر معامله‌ی آتی/مارجین ندارید، یعنی وارد خرید نشوید یا بخشی از دارایی را بفروشید.)")
@@ -152,42 +249,21 @@ def tw_build(sym, tf, kind, df):
     L.append("\n⚠️ الگو تضمین نیست؛ بهتر است با کندل بعدی تأیید شود. توصیه‌ی مالی نیست.")
     return "\n".join(L), sig
 
-
 def tw_diag(df):
-    a, b = df.iloc[-2], df.iloc[-1]
-    at = float(atr(df).iloc[-1])
-    if not at or np.isnan(at) or at <= 0:
-        return "ATR نامشخص"
-    prior = df.iloc[-12:-2]
-    red_a, green_a = a.c < a.o, a.c > a.o
-    red_b, green_b = b.c < b.o, b.c > b.o
-    if red_a and green_b:
-        miss = []
-        d = abs(a.l - b.l) / at
-        if d > 0.15:
-            miss.append("اختلاف دو کف " + format(d, ".2f") + " برابر ATR است (باید ≤ ۰٫۱۵ باشد)")
-        if min(a.l, b.l) > prior.l.min():
-            miss.append("کف مشترک پایین‌ترین کف ۱۰ کندل قبل نیست")
-        if not (df.c.iloc[-3] < df.c.iloc[-8]):
-            miss.append("قبل از آن ریزش مشخصی نبوده")
-        return "✅ دوقلوی کف کامل است" if not miss else "⚠️ نزدیک به دوقلوی کف، ولی: " + "؛ ".join(miss)
-    if green_a and red_b:
-        miss = []
-        d = abs(a.h - b.h) / at
-        if d > 0.15:
-            miss.append("اختلاف دو سقف " + format(d, ".2f") + " برابر ATR است (باید ≤ ۰٫۱۵ باشد)")
-        if max(a.h, b.h) < prior.h.max():
-            miss.append("سقف مشترک بالاترین سقف ۱۰ کندل قبل نیست")
-        if not (df.c.iloc[-3] > df.c.iloc[-8]):
-            miss.append("قبل از آن صعود مشخصی نبوده")
-        return "✅ دوقلوی سقف کامل است" if not miss else "⚠️ نزدیک به دوقلوی سقف، ولی: " + "؛ ".join(miss)
-    col = lambda c: "سبز" if c.c > c.o else "قرمز" if c.c < c.o else "بدون بدنه"
-    return "❌ رنگ دو کندل آخر مناسب نیست (" + col(a) + "، " + col(b) + ")"
+    ev = tw_eval(df)
+    if ev["fails"]:
+        if ev["hint"]:
+            nm = "کف" if ev["hint"] == "bottom" else "سقف"
+            return "⚠️ شبیه دوقلوی " + nm + " ولی رد شد: " + "؛ ".join(ev["fails"])
+        return "❌ " + "؛ ".join(ev["fails"])
+    nm = "کف" if ev["kind"] == "bottom" else "سقف"
+    return ("✅ دوقلوی " + nm + " کامل است (اندازه‌ی کندل‌ها " + format(ev["ratio_a"], ".1f") + " و " +
+            format(ev["ratio_b"], ".1f") + " برابر کندل قبل)")
 
 
 # ===================== حلقه‌ی اصلی =====================
 def tw_check(sym, tf, now_ms=None):
-    """یک بار بررسی؛ اگر الگوی تازه باشد متن پیام را برمی‌گرداند."""
+    """یک بار بررسی؛ اگر الگوی تازه و معتبر باشد متن پیام را برمی‌گرداند."""
     now_ms = now_ms or int(time.time() * 1000)
     ms = TW_TF_MS[tf]
     open_ts = (now_ms // ms) * ms - ms
@@ -209,15 +285,24 @@ def tw_check(sym, tf, now_ms=None):
     TW_LAST[key] = open_ts
     if age > 8 * 60 * 1000:
         return None                     # الگوی قدیمی (مثلاً بعد از ری‌استارت)
-    kind = tweezer(df)
-    if not kind:
+    ev = tw_eval(df)
+    if ev["fails"] or not ev["kind"]:
         return None
-    d = "long" if kind == "bottom" else "short"
+    ev = tw_finish(ev, tf)
+    if TW_RANK[ev["grade"]] < TW_RANK[TW_MIN_GRADE[tf]]:
+        return None
+    d = "long" if ev["kind"] == "bottom" else "short"
     last = TW_SENT.get((sym, tf, d), 0)
-    if time.time() - last < 3 * ms / 1000.0:
+    if time.time() - last < TW_COOLDOWN_CANDLES * ms / 1000.0:
         return None
+    if tf in ("5m", "15m"):
+        cut = time.time() - 3600
+        TW_LOW_LOG[:] = [t for t in TW_LOW_LOG if t >= cut]
+        if len(TW_LOW_LOG) >= TW_MAX_LOW_PER_HOUR:
+            return None
+        TW_LOW_LOG.append(time.time())
     TW_SENT[(sym, tf, d)] = time.time()
-    text, sig = tw_build(sym, tf, kind, df)
+    text, sig = tw_build(sym, tf, ev, df)
     return text
 
 

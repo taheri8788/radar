@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "WAXP",
-   "id": "wax",
-   "name": "WAX",
-   "price": 0.00306,
-   "ts": 1796905448.053033
-  },
-  {
    "sym": "APT",
    "id": "aptos",
    "name": "Aptos",
@@ -433,6 +426,13 @@
    "name": "eCash",
    "price": 4.48e-06,
    "ts": 1797333001.9114163
+  },
+  {
+   "sym": "TRB",
+   "id": "tellor",
+   "name": "Tellor Tributes",
+   "price": 11.9,
+   "ts": 1797338343.7128625
   }
  ],
  "last_report": "2026-12-15"

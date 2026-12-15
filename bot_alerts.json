@@ -426,6 +426,13 @@
    "name": "Terra Luna Classic",
    "price": 3.582e-05,
    "ts": 1797331137.4017236
+  },
+  {
+   "sym": "XEC",
+   "id": "ecash",
+   "name": "eCash",
+   "price": 4.48e-06,
+   "ts": 1797333001.9114163
   }
  ],
  "last_report": "2026-12-15"

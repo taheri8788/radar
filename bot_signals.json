@@ -3837,8 +3837,8 @@
    "t1": 1300.8669642857144,
    "t2": 1235.6394642857144,
    "fill_t": null,
-   "result": null,
-   "r": null
+   "result": "unfilled",
+   "r": 0.0
   },
   {
    "sym": "BTC",

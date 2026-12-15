@@ -433,6 +433,13 @@
    "name": "Tellor Tributes",
    "price": 11.9,
    "ts": 1797338343.7128625
+  },
+  {
+   "sym": "GAS",
+   "id": "gas",
+   "name": "Gas",
+   "price": 0.818,
+   "ts": 1797338346.2551482
   }
  ],
  "last_report": "2026-12-15"

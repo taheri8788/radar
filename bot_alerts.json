@@ -1,34 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "DYDX",
-   "id": "dydx-chain",
-   "name": "dYdX",
-   "price": 0.0542,
-   "ts": 1796888909.407605
-  },
-  {
-   "sym": "ONG",
-   "id": "ong",
-   "name": "Ontology Gas",
-   "price": 0.05253,
-   "ts": 1796889511.243607
-  },
-  {
-   "sym": "CTSI",
-   "id": "cartesi",
-   "name": "Cartesi",
-   "price": 0.01709,
-   "ts": 1796896714.006751
-  },
-  {
-   "sym": "BEL",
-   "id": "bella-protocol",
-   "name": "Bella Protocol",
-   "price": 0.079,
-   "ts": 1796897313.7268007
-  },
-  {
    "sym": "WAXP",
    "id": "wax",
    "name": "WAX",
@@ -433,6 +405,13 @@
    "name": "Bonk",
    "price": 1.79e-06,
    "ts": 1797310525.2262986
+  },
+  {
+   "sym": "AR",
+   "id": "arweave",
+   "name": "Arweave",
+   "price": 1.825,
+   "ts": 1797329333.7262602
   }
  ],
  "last_report": "2026-12-15"

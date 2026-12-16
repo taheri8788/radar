@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "PORTAL",
-   "id": "portal-2",
-   "name": "Portal",
-   "price": 0.01897,
-   "ts": 1796960094.670653
-  },
-  {
-   "sym": "PORTAL",
-   "id": "portal-2",
-   "name": "Portal",
-   "price": 0.01903,
-   "ts": 1796960694.269525
-  },
-  {
    "sym": "ONG",
    "id": "ong",
    "name": "Ontology Gas",
@@ -440,6 +426,13 @@
    "name": "VeThor",
    "price": 0.000321,
    "ts": 1797380967.74946
+  },
+  {
+   "sym": "ACT",
+   "id": "act-i-the-ai-prophecy",
+   "name": "Act I The AI Prophecy",
+   "price": 0.00775,
+   "ts": 1797395344.466843
   }
  ],
  "last_report": "2026-12-15"

@@ -419,6 +419,13 @@
    "name": "OpenLedger",
    "price": 0.0645,
    "ts": 1797425622.3700604
+  },
+  {
+   "sym": "PORTO",
+   "id": "fc-porto",
+   "name": "FC Porto",
+   "price": 0.307,
+   "ts": 1797428022.2550447
   }
  ],
  "last_report": "2026-12-16"

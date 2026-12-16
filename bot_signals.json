@@ -3752,6 +3752,34 @@
    "max_gain": 0.0,
    "max_dd": -0.04409672830725453,
    "final": false
+  },
+  {
+   "sym": "S",
+   "id": "sonic-3",
+   "name": "Sonic",
+   "price": 0.02364,
+   "ts": 1797450555.8763535,
+   "grade": "A",
+   "score": 0.7777777777777778,
+   "inv": 0.0232452,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

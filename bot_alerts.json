@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ONG",
-   "id": "ong",
-   "name": "Ontology Gas",
-   "price": 0.05316,
-   "ts": 1796973021.1834097
-  },
-  {
-   "sym": "MAV",
-   "id": "maverick-protocol",
-   "name": "Maverick Protocol",
-   "price": 0.00584,
-   "ts": 1796973024.281028
-  },
-  {
-   "sym": "TIA",
-   "id": "celestia",
-   "name": "Celestia",
-   "price": 0.2348,
-   "ts": 1796973620.8199391
-  },
-  {
    "sym": "JOE",
    "id": "joe",
    "name": "JOE",
@@ -433,6 +412,13 @@
    "name": "Act I The AI Prophecy",
    "price": 0.00775,
    "ts": 1797395344.466843
+  },
+  {
+   "sym": "BARD",
+   "id": "lombard-protocol",
+   "name": "Lombard",
+   "price": 0.0718,
+   "ts": 1797407298.6445158
   }
  ],
  "last_report": "2026-12-16"

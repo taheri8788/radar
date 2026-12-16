@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "DODO",
-   "id": "dodo",
-   "name": "DODO",
-   "price": 0.03467,
-   "ts": 1797009114.3294802
-  },
-  {
    "sym": "WIN",
    "id": "wink",
    "name": "WINkLink",
@@ -426,6 +419,13 @@
    "name": "FC Porto",
    "price": 0.307,
    "ts": 1797428022.2550447
+  },
+  {
+   "sym": "ATM",
+   "id": "atletico-madrid",
+   "name": "Atletico Madrid Fan Token",
+   "price": 0.703,
+   "ts": 1797443357.8455124
   }
  ],
  "last_report": "2026-12-16"

@@ -3584,6 +3584,34 @@
    "max_gain": 0.041290322580645356,
    "max_dd": -0.01935483870967747,
    "final": false
+  },
+  {
+   "sym": "BARD",
+   "id": "lombard-protocol",
+   "name": "Lombard",
+   "price": 0.0718,
+   "ts": 1797407298.639694,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 0.069102,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

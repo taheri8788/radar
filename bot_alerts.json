@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "JOE",
-   "id": "joe",
-   "name": "JOE",
-   "price": 0.0176,
-   "ts": 1796976033.632577
-  },
-  {
-   "sym": "SOLV",
-   "id": "solv-protocol",
-   "name": "Solv Protocol",
-   "price": 0.003509,
-   "ts": 1796981423.7569263
-  },
-  {
    "sym": "DODO",
    "id": "dodo",
    "name": "DODO",
@@ -426,6 +412,13 @@
    "name": "Lombard",
    "price": 0.0718,
    "ts": 1797407901.299978
+  },
+  {
+   "sym": "OPEN",
+   "id": "openledger-2",
+   "name": "OpenLedger",
+   "price": 0.0645,
+   "ts": 1797425622.3700604
   }
  ],
  "last_report": "2026-12-16"

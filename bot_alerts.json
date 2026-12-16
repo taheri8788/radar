@@ -419,6 +419,13 @@
    "name": "Lombard",
    "price": 0.0718,
    "ts": 1797407298.6445158
+  },
+  {
+   "sym": "BARD",
+   "id": "lombard-protocol",
+   "name": "Lombard",
+   "price": 0.0718,
+   "ts": 1797407901.299978
   }
  ],
  "last_report": "2026-12-16"

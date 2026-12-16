@@ -4,13 +4,6 @@
    "sym": "WIN",
    "id": "wink",
    "name": "WINkLink",
-   "price": 5.949e-05,
-   "ts": 1797016264.776085
-  },
-  {
-   "sym": "WIN",
-   "id": "wink",
-   "name": "WINkLink",
    "price": 5.77e-05,
    "ts": 1797018663.834409
   },
@@ -426,6 +419,13 @@
    "name": "Atletico Madrid Fan Token",
    "price": 0.703,
    "ts": 1797443357.8455124
+  },
+  {
+   "sym": "S",
+   "id": "sonic-3",
+   "name": "Sonic",
+   "price": 0.02364,
+   "ts": 1797450555.8809485
   }
  ],
  "last_report": "2026-12-16"

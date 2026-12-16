@@ -3724,6 +3724,34 @@
    "max_gain": 0.022857142857142687,
    "max_dd": -0.0742857142857144,
    "final": false
+  },
+  {
+   "sym": "ATM",
+   "id": "atletico-madrid",
+   "name": "Atletico Madrid Fan Token",
+   "price": 0.703,
+   "ts": 1797443357.8401577,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 0.68409,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

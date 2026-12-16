@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "APT",
-   "id": "aptos",
-   "name": "Aptos",
-   "price": 0.3532,
-   "ts": 1796918035.018641
-  },
-  {
-   "sym": "APT",
-   "id": "aptos",
-   "name": "Aptos",
-   "price": 0.3543,
-   "ts": 1796918634.9221313
-  },
-  {
-   "sym": "MBL",
-   "id": "moviebloc",
-   "name": "MovieBloc",
-   "price": 0.000517,
-   "ts": 1796948747.471124
-  },
-  {
    "sym": "PORTAL",
    "id": "portal-2",
    "name": "Portal",
@@ -454,6 +433,13 @@
    "name": "Moonbeam",
    "price": 0.002428,
    "ts": 1797339542.1449845
+  },
+  {
+   "sym": "VTHO",
+   "id": "vethor-token",
+   "name": "VeThor",
+   "price": 0.000321,
+   "ts": 1797380967.74946
   }
  ],
  "last_report": "2026-12-15"

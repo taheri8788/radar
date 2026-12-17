@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "HEI",
-   "id": "heima",
-   "name": "Heima",
-   "price": 0.0507,
-   "ts": 1797099122.1605628
-  },
-  {
    "sym": "CFX",
    "id": "conflux-token",
    "name": "Conflux",
@@ -398,6 +391,13 @@
    "name": "Coin98",
    "price": 0.00703,
    "ts": 1797526904.2813928
+  },
+  {
+   "sym": "MANTRA",
+   "id": "mantra",
+   "name": "MANTRA",
+   "price": 0.00127,
+   "ts": 1797535245.4913733
   }
  ],
  "last_report": "2026-12-17"

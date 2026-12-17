@@ -3892,6 +3892,34 @@
    "max_gain": 0.002527379949452513,
    "max_dd": -0.02148272957034536,
    "final": false
+  },
+  {
+   "sym": "BIO",
+   "id": "bio-protocol",
+   "name": "Bio Protocol",
+   "price": 0.01203,
+   "ts": 1797509723.6783388,
+   "grade": "B",
+   "score": 0.6363636363636364,
+   "inv": 0.0118899,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

@@ -412,6 +412,13 @@
    "name": "Siacoin",
    "price": 0.000506,
    "ts": 1797468870.6253452
+  },
+  {
+   "sym": "PEOPLE",
+   "id": "constitutiondao",
+   "name": "ConstitutionDAO",
+   "price": 0.004,
+   "ts": 1797483012.1455874
   }
  ],
  "last_report": "2026-12-16"

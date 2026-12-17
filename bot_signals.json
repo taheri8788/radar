@@ -3802,7 +3802,7 @@
    "sent": true,
    "t_hit": null,
    "s_hit": 1.0914940426747004,
-   "r6": null,
+   "r6": -0.035573122529644396,
    "r24": null,
    "r48": null,
    "max_gain": 0.0,
@@ -3833,8 +3833,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.012499999999999956,
+   "max_dd": -0.0025000000000001688,
    "final": false
   },
   {

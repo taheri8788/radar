@@ -3780,6 +3780,34 @@
    "max_gain": 0.013959390862944288,
    "max_dd": -0.004230118443316555,
    "final": false
+  },
+  {
+   "sym": "SC",
+   "id": "siacoin",
+   "name": "Siacoin",
+   "price": 0.000506,
+   "ts": 1797468870.6214464,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 0.00049104,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

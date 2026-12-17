@@ -1,69 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "TIA",
-   "id": "celestia",
-   "name": "Celestia",
-   "price": 0.2381,
-   "ts": 1797055258.4718363
-  },
-  {
-   "sym": "ARB",
-   "id": "arbitrum",
-   "name": "Arbitrum",
-   "price": 0.101,
-   "ts": 1797055859.4984937
-  },
-  {
-   "sym": "HIVE",
-   "id": "hive",
-   "name": "Hive",
-   "price": 0.0285,
-   "ts": 1797055862.192407
-  },
-  {
-   "sym": "HEI",
-   "id": "heima",
-   "name": "Heima",
-   "price": 0.0457,
-   "ts": 1797056458.0461154
-  },
-  {
-   "sym": "JOE",
-   "id": "joe",
-   "name": "JOE",
-   "price": 0.0198,
-   "ts": 1797062457.847008
-  },
-  {
-   "sym": "PSG",
-   "id": "paris-saint-germain-fan-token",
-   "name": "Paris Saint-Germain Fan Token",
-   "price": 0.261,
-   "ts": 1797074898.2979496
-  },
-  {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
-   "price": 0.02297,
-   "ts": 1797075020.765049
-  },
-  {
-   "sym": "DYM",
-   "id": "dymension",
-   "name": "Dymension",
-   "price": 0.00879,
-   "ts": 1797075143.024026
-  },
-  {
-   "sym": "ATOM",
-   "id": "cosmos",
-   "name": "Cosmos Hub",
-   "price": 1.001,
-   "ts": 1797077172.8449948
-  },
-  {
    "sym": "CHZ",
    "id": "chiliz",
    "name": "Chiliz",
@@ -426,6 +363,13 @@
    "name": "Horizen",
    "price": 3.208,
    "ts": 1797484796.7403636
+  },
+  {
+   "sym": "BIO",
+   "id": "bio-protocol",
+   "name": "Bio Protocol",
+   "price": 0.01203,
+   "ts": 1797509723.6846726
   }
  ],
  "last_report": "2026-12-17"

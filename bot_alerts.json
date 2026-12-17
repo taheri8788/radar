@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "CHZ",
-   "id": "chiliz",
-   "name": "Chiliz",
-   "price": 0.0069,
-   "ts": 1797080174.1752753
-  },
-  {
-   "sym": "TNSR",
-   "id": "tensor",
-   "name": "Tensor",
-   "price": 0.0152,
-   "ts": 1797086013.453459
-  },
-  {
    "sym": "HEI",
    "id": "heima",
    "name": "Heima",
@@ -384,6 +370,13 @@
    "name": "Bio Protocol",
    "price": 0.01231,
    "ts": 1797510325.3948016
+  },
+  {
+   "sym": "TRB",
+   "id": "tellor",
+   "name": "Tellor Tributes",
+   "price": 11.9,
+   "ts": 1797520228.6714733
   }
  ],
  "last_report": "2026-12-17"

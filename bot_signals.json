@@ -3443,7 +3443,7 @@
    "r48": -0.008403361344537785,
    "max_gain": 0.0,
    "max_dd": -0.06386554621848739,
-   "final": false
+   "final": true
   },
   {
    "sym": "GAS",
@@ -3471,7 +3471,7 @@
    "r48": 0.04523227383863082,
    "max_gain": 0.050122249388753204,
    "max_dd": -0.03178484107579449,
-   "final": false
+   "final": true
   },
   {
    "sym": "SEI",
@@ -3499,7 +3499,7 @@
    "r48": 0.03615279672578442,
    "max_gain": 0.0405866302864939,
    "max_dd": -0.049113233287858105,
-   "final": false
+   "final": true
   },
   {
    "sym": "GLMR",
@@ -3917,8 +3917,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0024937655860348684,
+   "max_dd": -0.00831255195344982,
    "final": false
   },
   {
@@ -3941,12 +3941,12 @@
    },
    "sent": true,
    "t_hit": null,
-   "s_hit": null,
+   "s_hit": 1.5772161325481202,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0,
+   "max_dd": -0.028609447771124397,
    "final": false
   },
   {
@@ -3973,8 +3973,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0,
+   "max_dd": -0.03086921202274573,
    "final": false
   }
  ],

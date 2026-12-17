@@ -419,6 +419,13 @@
    "name": "ConstitutionDAO",
    "price": 0.004,
    "ts": 1797483012.1455874
+  },
+  {
+   "sym": "ZEN",
+   "id": "zencash",
+   "name": "Horizen",
+   "price": 3.208,
+   "ts": 1797484796.7403636
   }
  ],
  "last_report": "2026-12-16"

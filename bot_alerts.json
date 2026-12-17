@@ -384,6 +384,13 @@
    "name": "Hemi",
    "price": 0.00199,
    "ts": 1797522035.7051501
+  },
+  {
+   "sym": "LAT",
+   "id": "platon-network",
+   "name": "PlatON Network",
+   "price": 0.0001598,
+   "ts": 1797525639.610616
   }
  ],
  "last_report": "2026-12-17"

@@ -377,6 +377,13 @@
    "name": "FLOKI",
    "price": 1.503e-05,
    "ts": 1797510322.0282617
+  },
+  {
+   "sym": "BIO",
+   "id": "bio-protocol",
+   "name": "Bio Protocol",
+   "price": 0.01231,
+   "ts": 1797510325.3948016
   }
  ],
  "last_report": "2026-12-17"

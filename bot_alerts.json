@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "WIN",
-   "id": "wink",
-   "name": "WINkLink",
-   "price": 5.77e-05,
-   "ts": 1797018663.834409
-  },
-  {
-   "sym": "AI",
-   "id": "sleepless-ai",
-   "name": "Sleepless AI",
-   "price": 0.0108,
-   "ts": 1797021664.80172
-  },
-  {
-   "sym": "AI",
-   "id": "artificial-inu-3",
-   "name": "Artificial Inu",
-   "price": 0.0108,
-   "ts": 1797021667.7768655
-  },
-  {
    "sym": "TIA",
    "id": "celestia",
    "name": "Celestia",
@@ -426,6 +405,13 @@
    "name": "Sonic",
    "price": 0.02364,
    "ts": 1797450555.8809485
+  },
+  {
+   "sym": "SC",
+   "id": "siacoin",
+   "name": "Siacoin",
+   "price": 0.000506,
+   "ts": 1797468870.6253452
   }
  ],
  "last_report": "2026-12-16"

@@ -4200,6 +4200,34 @@
    "max_gain": 0.02171860245514634,
    "max_dd": -0.013220018885741425,
    "final": false
+  },
+  {
+   "sym": "WCT",
+   "id": "connect-token-wct",
+   "name": "WalletConnect Token",
+   "price": 0.02229,
+   "ts": 1797593324.5016787,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 0.0218394,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

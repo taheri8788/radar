@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "DOT",
-   "id": "polkadot",
-   "name": "Polkadot",
-   "price": 0.556,
-   "ts": 1797194375.4769602
-  },
-  {
    "sym": "WLD",
    "id": "worldcoin-wld",
    "name": "Worldcoin",
@@ -356,6 +349,13 @@
    "name": "Ravencoin",
    "price": 0.000599,
    "ts": 1797616354.6192977
+  },
+  {
+   "sym": "ARKM",
+   "id": "arkham",
+   "name": "Arkham",
+   "price": 0.06,
+   "ts": 1797631732.3660433
   }
  ],
  "last_report": "2026-12-18"

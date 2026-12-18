@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "TNSR",
-   "id": "tensor",
-   "name": "Tensor",
-   "price": 0.0167,
-   "ts": 1797161765.238797
-  },
-  {
-   "sym": "APT",
-   "id": "aptos",
-   "name": "Aptos",
-   "price": 0.334,
-   "ts": 1797179616.176896
-  },
-  {
    "sym": "DOT",
    "id": "polkadot",
    "name": "Polkadot",
@@ -356,6 +342,13 @@
    "name": "WalletConnect Token",
    "price": 0.02229,
    "ts": 1797593324.506454
+  },
+  {
+   "sym": "LINEA",
+   "id": "linea",
+   "name": "Linea",
+   "price": 0.001706,
+   "ts": 1797615152.1459703
   }
  ],
  "last_report": "2026-12-18"

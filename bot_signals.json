@@ -4116,6 +4116,34 @@
    "max_gain": 0.007874015748031482,
    "max_dd": -0.023622047244094557,
    "final": false
+  },
+  {
+   "sym": "TFUEL",
+   "id": "theta-fuel",
+   "name": "Theta Fuel",
+   "price": 0.00589,
+   "ts": 1797552362.3407655,
+   "grade": "C",
+   "score": 0.2222222222222222,
+   "inv": 0.005742,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": false
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-11",

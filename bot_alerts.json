@@ -1,48 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ARB",
-   "id": "arbitrum",
-   "name": "Arbitrum",
-   "price": 0.1013,
-   "ts": 1797139957.914812
-  },
-  {
-   "sym": "ARB",
-   "id": "arbitrum",
-   "name": "Arbitrum",
-   "price": 0.1018,
-   "ts": 1797140558.2872448
-  },
-  {
-   "sym": "ACE",
-   "id": "endurance",
-   "name": "Fusionist",
-   "price": 0.0742,
-   "ts": 1797145962.5618734
-  },
-  {
-   "sym": "EUL",
-   "id": "euler",
-   "name": "Euler",
-   "price": 0.782,
-   "ts": 1797146558.604612
-  },
-  {
-   "sym": "SAGA",
-   "id": "saga-2",
-   "name": "Saga",
-   "price": 0.01286,
-   "ts": 1797148600.24136
-  },
-  {
-   "sym": "EUL",
-   "id": "euler",
-   "name": "Euler",
-   "price": 0.757,
-   "ts": 1797157020.3525088
-  },
-  {
    "sym": "TNSR",
    "id": "tensor",
    "name": "Tensor",
@@ -391,6 +349,13 @@
    "name": "Gunz",
    "price": 0.001059,
    "ts": 1797557161.6194787
+  },
+  {
+   "sym": "WCT",
+   "id": "connect-token-wct",
+   "name": "WalletConnect Token",
+   "price": 0.02229,
+   "ts": 1797593324.506454
   }
  ],
  "last_report": "2026-12-18"

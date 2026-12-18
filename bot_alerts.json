@@ -349,6 +349,13 @@
    "name": "Linea",
    "price": 0.001706,
    "ts": 1797615152.1459703
+  },
+  {
+   "sym": "RVN",
+   "id": "ravencoin",
+   "name": "Ravencoin",
+   "price": 0.000599,
+   "ts": 1797616354.6192977
   }
  ],
  "last_report": "2026-12-18"

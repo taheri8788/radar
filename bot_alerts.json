@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "CFX",
-   "id": "conflux-token",
-   "name": "Conflux",
-   "price": 0.02658,
-   "ts": 1797117437.3472297
-  },
-  {
-   "sym": "DOGS",
-   "id": "dogs-2",
-   "name": "Dogs",
-   "price": 2.067e-05,
-   "ts": 1797120436.3599517
-  },
-  {
    "sym": "TNSR",
    "id": "tensor",
    "name": "Tensor",
@@ -398,6 +384,13 @@
    "name": "MANTRA",
    "price": 0.00127,
    "ts": 1797535245.4913733
+  },
+  {
+   "sym": "KAVA",
+   "id": "kava",
+   "name": "Kava",
+   "price": 0.02362,
+   "ts": 1797554161.8297985
   }
  ],
  "last_report": "2026-12-17"

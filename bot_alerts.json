@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "TRB",
-   "id": "tellor",
-   "name": "Tellor Tributes",
-   "price": 12.12,
-   "ts": 1797238698.3353071
-  },
-  {
    "sym": "ORCA",
    "id": "orca",
    "name": "Orca",
@@ -321,6 +314,13 @@
    "name": "Nillion",
    "price": 0.0361,
    "ts": 1797665934.9144886
+  },
+  {
+   "sym": "BANANA",
+   "id": "banana-gun",
+   "name": "Banana Gun",
+   "price": 2.485,
+   "ts": 1797671345.914282
   }
  ],
  "last_report": "2026-12-19"

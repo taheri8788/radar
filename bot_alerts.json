@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "TIA",
-   "id": "celestia",
-   "name": "Celestia",
-   "price": 0.2405,
-   "ts": 1797233914.9893172
-  },
-  {
    "sym": "TRB",
    "id": "tellor",
    "name": "Tellor Tributes",
@@ -321,6 +314,13 @@
    "name": "Arkham",
    "price": 0.06,
    "ts": 1797631732.3660433
+  },
+  {
+   "sym": "NIL",
+   "id": "nillion",
+   "name": "Nillion",
+   "price": 0.0361,
+   "ts": 1797665934.9144886
   }
  ],
  "last_report": "2026-12-19"

@@ -3919,7 +3919,7 @@
    "r48": null,
    "max_gain": 0.16791354945968395,
    "max_dd": -0.00831255195344982,
-   "final": false
+   "final": true
   },
   {
    "sym": "FLOKI",
@@ -3947,7 +3947,7 @@
    "r48": null,
    "max_gain": 0.302727877578177,
    "max_dd": -0.028609447771124397,
-   "final": false
+   "final": true
   },
   {
    "sym": "BIO",
@@ -3975,7 +3975,7 @@
    "r48": null,
    "max_gain": 0.1413484971567831,
    "max_dd": -0.03086921202274573,
-   "final": false
+   "final": true
   },
   {
    "sym": "TRB",
@@ -4334,7 +4334,7 @@
    "sent": true,
    "t_hit": null,
    "s_hit": null,
-   "r6": -0.00027700831024934924,
+   "r6": -0.0041551246537395725,
    "r24": null,
    "r48": null,
    "max_gain": 0.020221606648199497,

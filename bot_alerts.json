@@ -1,62 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ORCA",
-   "id": "orca",
-   "name": "Orca",
-   "price": 0.987,
-   "ts": 1797243498.050938
-  },
-  {
-   "sym": "WLFI",
-   "id": "world-liberty-financial",
-   "name": "World Liberty Financial",
-   "price": 0.0068,
-   "ts": 1797244701.4012816
-  },
-  {
-   "sym": "USUAL",
-   "id": "usual",
-   "name": "Usual",
-   "price": 0.00948,
-   "ts": 1797260018.1313741
-  },
-  {
-   "sym": "TOWNS",
-   "id": "towns",
-   "name": "Towns",
-   "price": 0.000688,
-   "ts": 1797261818.189163
-  },
-  {
-   "sym": "0G",
-   "id": "zero-gravity",
-   "name": "0G",
-   "price": 0.0809,
-   "ts": 1797263017.676971
-  },
-  {
-   "sym": "AI",
-   "id": "sleepless-ai",
-   "name": "Sleepless AI",
-   "price": 0.0107,
-   "ts": 1797263619.0879145
-  },
-  {
-   "sym": "AXL",
-   "id": "axelar",
-   "name": "Axelar",
-   "price": 0.0253,
-   "ts": 1797264817.2932298
-  },
-  {
-   "sym": "ALGO",
-   "id": "algorand",
-   "name": "Algorand",
-   "price": 0.0923,
-   "ts": 1797265416.6854258
-  },
-  {
    "sym": "GPS",
    "id": "goplus-security",
    "name": "GoPlus Security",
@@ -321,6 +265,13 @@
    "name": "Banana Gun",
    "price": 2.485,
    "ts": 1797671345.914282
+  },
+  {
+   "sym": "DODO",
+   "id": "dodo",
+   "name": "DODO",
+   "price": 0.04251,
+   "ts": 1797702276.9793162
   }
  ],
  "last_report": "2026-12-19"

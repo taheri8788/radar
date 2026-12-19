@@ -1,41 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "WLD",
-   "id": "worldcoin-wld",
-   "name": "Worldcoin",
-   "price": 0.2067,
-   "ts": 1797203325.5517669
-  },
-  {
-   "sym": "FLOKI",
-   "id": "floki",
-   "name": "FLOKI",
-   "price": 1.45e-05,
-   "ts": 1797203925.447175
-  },
-  {
-   "sym": "OPEN",
-   "id": "openledger-2",
-   "name": "OpenLedger",
-   "price": 0.0683,
-   "ts": 1797207526.2331586
-  },
-  {
-   "sym": "TREE",
-   "id": "treehouse",
-   "name": "Treehouse",
-   "price": 0.0218,
-   "ts": 1797208125.0688572
-  },
-  {
-   "sym": "PENGU",
-   "id": "pudgy-penguins",
-   "name": "Pudgy Penguins",
-   "price": 0.003248,
-   "ts": 1797216241.4187312
-  },
-  {
    "sym": "TIA",
    "id": "celestia",
    "name": "Celestia",
@@ -358,5 +323,5 @@
    "ts": 1797631732.3660433
   }
  ],
- "last_report": "2026-12-18"
+ "last_report": "2026-12-19"
 }

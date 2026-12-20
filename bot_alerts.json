@@ -258,6 +258,13 @@
    "name": "Kava",
    "price": 0.02735,
    "ts": 1797748327.787044
+  },
+  {
+   "sym": "RUNE",
+   "id": "thorchain",
+   "name": "THORChain",
+   "price": 0.465,
+   "ts": 1797754296.7908194
   }
  ],
  "last_report": "2026-12-20"

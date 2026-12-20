@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "GPS",
-   "id": "goplus-security",
-   "name": "GoPlus Security",
-   "price": 0.00678,
-   "ts": 1797297918.6350708
-  },
-  {
-   "sym": "TIA",
-   "id": "celestia",
-   "name": "Celestia",
-   "price": 0.2262,
-   "ts": 1797304460.6836076
-  },
-  {
-   "sym": "BONK",
-   "id": "bonk",
-   "name": "Bonk",
-   "price": 1.79e-06,
-   "ts": 1797310525.2262986
-  },
-  {
    "sym": "AR",
    "id": "arweave",
    "name": "Arweave",
@@ -274,5 +253,5 @@
    "ts": 1797702276.9793162
   }
  ],
- "last_report": "2026-12-19"
+ "last_report": "2026-12-20"
 }

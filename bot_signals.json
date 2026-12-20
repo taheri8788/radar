@@ -4199,7 +4199,7 @@
    "r48": null,
    "max_gain": 0.05193578847969782,
    "max_dd": -0.013220018885741425,
-   "final": false
+   "final": true
   },
   {
    "sym": "WCT",

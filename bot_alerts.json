@@ -258,6 +258,13 @@
    "name": "Big Time",
    "price": 0.00415,
    "ts": 1797773800.7955465
+  },
+  {
+   "sym": "TIA",
+   "id": "celestia",
+   "name": "Celestia",
+   "price": 0.2544,
+   "ts": 1797774398.7825763
   }
  ],
  "last_report": "2026-12-20"

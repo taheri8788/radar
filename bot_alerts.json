@@ -279,6 +279,13 @@
    "name": "TerraClassicUSD",
    "price": 0.0032,
    "ts": 1797775002.968599
+  },
+  {
+   "sym": "LUNA",
+   "id": "terra-luna-2",
+   "name": "Terra",
+   "price": 0.02903,
+   "ts": 1797782802.460775
   }
  ],
  "last_report": "2026-12-20"

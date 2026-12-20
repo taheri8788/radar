@@ -244,6 +244,13 @@
    "name": "Internet Computer",
    "price": 1.531,
    "ts": 1797773200.3206623
+  },
+  {
+   "sym": "FIL",
+   "id": "filecoin",
+   "name": "Filecoin",
+   "price": 0.466,
+   "ts": 1797773797.70847
   }
  ],
  "last_report": "2026-12-20"

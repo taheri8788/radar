@@ -272,6 +272,13 @@
    "name": "Frax (prev. FXS)",
    "price": 0.3127,
    "ts": 1797774999.8786821
+  },
+  {
+   "sym": "USTC",
+   "id": "terrausd",
+   "name": "TerraClassicUSD",
+   "price": 0.0032,
+   "ts": 1797775002.968599
   }
  ],
  "last_report": "2026-12-20"

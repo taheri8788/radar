@@ -1,34 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "AR",
-   "id": "arweave",
-   "name": "Arweave",
-   "price": 1.825,
-   "ts": 1797329333.7262602
-  },
-  {
-   "sym": "DODO",
-   "id": "dodo",
-   "name": "DODO",
-   "price": 0.03534,
-   "ts": 1797330536.1425352
-  },
-  {
-   "sym": "LUNC",
-   "id": "terra-luna",
-   "name": "Terra Luna Classic",
-   "price": 3.582e-05,
-   "ts": 1797331137.4017236
-  },
-  {
-   "sym": "XEC",
-   "id": "ecash",
-   "name": "eCash",
-   "price": 4.48e-06,
-   "ts": 1797333001.9114163
-  },
-  {
    "sym": "TRB",
    "id": "tellor",
    "name": "Tellor Tributes",
@@ -279,6 +251,13 @@
    "name": "Four",
    "price": 0.1315,
    "ts": 1797757281.0903802
+  },
+  {
+   "sym": "CATI",
+   "id": "catizen",
+   "name": "Catizen",
+   "price": 0.03301,
+   "ts": 1797767808.2252514
   }
  ],
  "last_report": "2026-12-20"

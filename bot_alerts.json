@@ -265,6 +265,13 @@
    "name": "THORChain",
    "price": 0.465,
    "ts": 1797754296.7908194
+  },
+  {
+   "sym": "PROM",
+   "id": "prometeus",
+   "name": "Prom",
+   "price": 4.029,
+   "ts": 1797756101.4467373
   }
  ],
  "last_report": "2026-12-20"

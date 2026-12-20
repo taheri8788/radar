@@ -1,34 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "TRB",
-   "id": "tellor",
-   "name": "Tellor Tributes",
-   "price": 11.9,
-   "ts": 1797338343.7128625
-  },
-  {
-   "sym": "GAS",
-   "id": "gas",
-   "name": "Gas",
-   "price": 0.818,
-   "ts": 1797338346.2551482
-  },
-  {
-   "sym": "SEI",
-   "id": "sei-network",
-   "name": "Sei",
-   "price": 0.02932,
-   "ts": 1797338348.936925
-  },
-  {
-   "sym": "GLMR",
-   "id": "moonbeam",
-   "name": "Moonbeam",
-   "price": 0.002428,
-   "ts": 1797339542.1449845
-  },
-  {
    "sym": "VTHO",
    "id": "vethor-token",
    "name": "VeThor",
@@ -258,6 +230,13 @@
    "name": "Catizen",
    "price": 0.03301,
    "ts": 1797767808.2252514
+  },
+  {
+   "sym": "FIL",
+   "id": "filecoin",
+   "name": "Filecoin",
+   "price": 0.4617,
+   "ts": 1797773197.2816088
   }
  ],
  "last_report": "2026-12-20"

@@ -4564,6 +4564,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "ICP",
+   "id": "internet-computer",
+   "name": "Internet Computer",
+   "price": 1.531,
+   "ts": 1797773199.4137232,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 1.51074,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

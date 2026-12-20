@@ -4536,6 +4536,34 @@
    "max_gain": 0.06119357770372624,
    "max_dd": 0.0,
    "final": false
+  },
+  {
+   "sym": "FIL",
+   "id": "filecoin",
+   "name": "Filecoin",
+   "price": 0.4617,
+   "ts": 1797773197.2773523,
+   "grade": "A",
+   "score": 0.8888888888888888,
+   "inv": 0.45015299999999997,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

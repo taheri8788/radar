@@ -237,6 +237,13 @@
    "name": "Filecoin",
    "price": 0.4617,
    "ts": 1797773197.2816088
+  },
+  {
+   "sym": "ICP",
+   "id": "internet-computer",
+   "name": "Internet Computer",
+   "price": 1.531,
+   "ts": 1797773200.3206623
   }
  ],
  "last_report": "2026-12-20"

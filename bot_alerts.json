@@ -265,6 +265,13 @@
    "name": "Celestia",
    "price": 0.2544,
    "ts": 1797774398.7825763
+  },
+  {
+   "sym": "FRAX",
+   "id": "frax-share",
+   "name": "Frax (prev. FXS)",
+   "price": 0.3127,
+   "ts": 1797774999.8786821
   }
  ],
  "last_report": "2026-12-20"

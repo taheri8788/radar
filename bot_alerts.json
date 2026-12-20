@@ -251,6 +251,13 @@
    "name": "Filecoin",
    "price": 0.466,
    "ts": 1797773797.70847
+  },
+  {
+   "sym": "BIGTIME",
+   "id": "big-time",
+   "name": "Big Time",
+   "price": 0.00415,
+   "ts": 1797773800.7955465
   }
  ],
  "last_report": "2026-12-20"

@@ -286,6 +286,13 @@
    "name": "Terra",
    "price": 0.02903,
    "ts": 1797782802.460775
+  },
+  {
+   "sym": "ACM",
+   "id": "ac-milan-fan-token",
+   "name": "AC Milan Fan Token",
+   "price": 0.172,
+   "ts": 1797796938.4425035
   }
  ],
  "last_report": "2026-12-20"

@@ -5152,6 +5152,34 @@
    "max_gain": 0.0,
    "max_dd": -0.046875,
    "final": false
+  },
+  {
+   "sym": "SNX",
+   "id": "havven",
+   "name": "Synthetix",
+   "price": 0.1158,
+   "ts": 1797885236.6872041,
+   "grade": "B",
+   "score": 0.6363636363636364,
+   "inv": 0.113751,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

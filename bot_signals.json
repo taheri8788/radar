@@ -5096,6 +5096,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "ETHFI",
+   "id": "ether-fi",
+   "name": "Ether.fi",
+   "price": 0.3677,
+   "ts": 1797863307.283041,
+   "grade": "A",
+   "score": 0.8181818181818182,
+   "inv": 0.363429,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

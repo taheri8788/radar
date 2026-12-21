@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ATM",
-   "id": "atletico-madrid",
-   "name": "Atletico Madrid Fan Token",
-   "price": 0.703,
-   "ts": 1797443357.8455124
-  },
-  {
-   "sym": "S",
-   "id": "sonic-3",
-   "name": "Sonic",
-   "price": 0.02364,
-   "ts": 1797450555.8809485
-  },
-  {
    "sym": "SC",
    "id": "siacoin",
    "name": "Siacoin",
@@ -328,6 +314,13 @@
    "name": "World Liberty Financial",
    "price": 0.0064,
    "ts": 1797865708.3207211
+  },
+  {
+   "sym": "SNX",
+   "id": "havven",
+   "name": "Synthetix",
+   "price": 0.1158,
+   "ts": 1797885236.6925883
   }
  ],
  "last_report": "2026-12-21"

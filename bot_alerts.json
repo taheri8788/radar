@@ -300,6 +300,13 @@
    "name": "Portal",
    "price": 0.01519,
    "ts": 1797841385.4155102
+  },
+  {
+   "sym": "BCH",
+   "id": "bitcoin-cash",
+   "name": "Bitcoin Cash",
+   "price": 177.9,
+   "ts": 1797844383.92069
   }
  ],
  "last_report": "2026-12-21"

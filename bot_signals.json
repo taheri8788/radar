@@ -4956,6 +4956,34 @@
    "max_gain": 0.0,
    "max_dd": -0.013490725126475533,
    "final": false
+  },
+  {
+   "sym": "SHIB",
+   "id": "shiba-inu",
+   "name": "Shiba Inu",
+   "price": 3.14e-06,
+   "ts": 1797856725.8091156,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 3.0987e-06,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

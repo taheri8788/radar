@@ -5040,6 +5040,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "LAYER",
+   "id": "solayer",
+   "name": "Solayer",
+   "price": 0.034,
+   "ts": 1797860308.0513542,
+   "grade": "C",
+   "score": 0.3333333333333333,
+   "inv": 0.033462,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

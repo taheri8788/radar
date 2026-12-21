@@ -300,6 +300,13 @@
    "name": "Kava",
    "price": 0.02722,
    "ts": 1797826073.4986303
+  },
+  {
+   "sym": "CAKE",
+   "id": "pancakeswap-token",
+   "name": "PancakeSwap",
+   "price": 1.442,
+   "ts": 1797838444.169444
   }
  ],
  "last_report": "2026-12-21"

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ACT",
-   "id": "act-i-the-ai-prophecy",
-   "name": "Act I The AI Prophecy",
-   "price": 0.00775,
-   "ts": 1797395344.466843
-  },
-  {
    "sym": "BARD",
    "id": "lombard-protocol",
    "name": "Lombard",
@@ -309,5 +302,5 @@
    "ts": 1797826073.4986303
   }
  ],
- "last_report": "2026-12-20"
+ "last_report": "2026-12-21"
 }

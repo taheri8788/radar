@@ -307,6 +307,13 @@
    "name": "Bitcoin Cash",
    "price": 177.9,
    "ts": 1797844383.92069
+  },
+  {
+   "sym": "SHIB",
+   "id": "shiba-inu",
+   "name": "Shiba Inu",
+   "price": 3.14e-06,
+   "ts": 1797856725.8157458
   }
  ],
  "last_report": "2026-12-21"

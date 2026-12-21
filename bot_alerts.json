@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "VTHO",
-   "id": "vethor-token",
-   "name": "VeThor",
-   "price": 0.000321,
-   "ts": 1797380967.74946
-  },
-  {
    "sym": "ACT",
    "id": "act-i-the-ai-prophecy",
    "name": "Act I The AI Prophecy",
@@ -293,6 +286,13 @@
    "name": "AC Milan Fan Token",
    "price": 0.172,
    "ts": 1797796938.4425035
+  },
+  {
+   "sym": "KAVA",
+   "id": "kava",
+   "name": "Kava",
+   "price": 0.02739,
+   "ts": 1797814659.3989487
   }
  ],
  "last_report": "2026-12-20"

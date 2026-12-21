@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "PORTO",
-   "id": "fc-porto",
-   "name": "FC Porto",
-   "price": 0.307,
-   "ts": 1797428022.2550447
-  },
-  {
    "sym": "ATM",
    "id": "atletico-madrid",
    "name": "Atletico Madrid Fan Token",
@@ -321,6 +314,13 @@
    "name": "Sahara AI",
    "price": 0.00377,
    "ts": 1797859727.0282974
+  },
+  {
+   "sym": "ETHFI",
+   "id": "ether-fi",
+   "name": "Ether.fi",
+   "price": 0.3677,
+   "ts": 1797863307.2885094
   }
  ],
  "last_report": "2026-12-21"

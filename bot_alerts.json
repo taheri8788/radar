@@ -314,6 +314,13 @@
    "name": "Resolv",
    "price": 0.00958,
    "ts": 1797858526.9287105
+  },
+  {
+   "sym": "SAHARA",
+   "id": "sahara-ai",
+   "name": "Sahara AI",
+   "price": 0.00377,
+   "ts": 1797859727.0282974
   }
  ],
  "last_report": "2026-12-21"

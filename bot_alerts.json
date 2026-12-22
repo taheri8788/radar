@@ -314,6 +314,13 @@
    "name": "StakeStone",
    "price": 0.016,
    "ts": 1797927917.561832
+  },
+  {
+   "sym": "RAD",
+   "id": "radicle",
+   "name": "Radworks",
+   "price": 0.128,
+   "ts": 1797941440.1656916
   }
  ],
  "last_report": "2026-12-22"

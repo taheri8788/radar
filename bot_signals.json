@@ -5208,6 +5208,34 @@
    "max_gain": 0.0,
    "max_dd": -0.05101058710298356,
    "final": false
+  },
+  {
+   "sym": "SCR",
+   "id": "scroll",
+   "name": "Scroll",
+   "price": 0.01674,
+   "ts": 1797918910.0578449,
+   "grade": "C",
+   "score": 0.1111111111111111,
+   "inv": 0.016137,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": false,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

@@ -5180,6 +5180,34 @@
    "max_gain": 0.012953367875647714,
    "max_dd": -0.021588946459412783,
    "final": false
+  },
+  {
+   "sym": "AIXBT",
+   "id": "aixbt",
+   "name": "aixbt",
+   "price": 0.01039,
+   "ts": 1797898886.3396022,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 0.0100386,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

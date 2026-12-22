@@ -321,6 +321,13 @@
    "name": "Solayer",
    "price": 0.0348,
    "ts": 1797948639.2549076
+  },
+  {
+   "sym": "LAYER",
+   "id": "solayer",
+   "name": "Solayer",
+   "price": 0.0361,
+   "ts": 1797949239.4075346
   }
  ],
  "last_report": "2026-12-22"

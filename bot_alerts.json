@@ -307,6 +307,13 @@
    "name": "aixbt",
    "price": 0.01039,
    "ts": 1797898886.3450558
+  },
+  {
+   "sym": "STO",
+   "id": "stakestone",
+   "name": "StakeStone",
+   "price": 0.016,
+   "ts": 1797927917.561832
   }
  ],
  "last_report": "2026-12-22"

@@ -328,6 +328,13 @@
    "name": "Solayer",
    "price": 0.0361,
    "ts": 1797949239.4075346
+  },
+  {
+   "sym": "CTSI",
+   "id": "cartesi",
+   "name": "Cartesi",
+   "price": 0.01642,
+   "ts": 1797951040.4760497
   }
  ],
  "last_report": "2026-12-22"

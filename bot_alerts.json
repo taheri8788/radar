@@ -321,6 +321,13 @@
    "name": "Horizen",
    "price": 3.178,
    "ts": 1797971296.5083413
+  },
+  {
+   "sym": "DYDX",
+   "id": "dydx-chain",
+   "name": "dYdX",
+   "price": 0.0531,
+   "ts": 1797971896.0500193
   }
  ],
  "last_report": "2026-12-22"

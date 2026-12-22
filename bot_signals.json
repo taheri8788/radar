@@ -5628,6 +5628,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "CAKE",
+   "id": "pancakeswap-token",
+   "name": "PancakeSwap",
+   "price": 1.455,
+   "ts": 1797974524.981062,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 1.43946,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

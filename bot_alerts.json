@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "BIO",
-   "id": "bio-protocol",
-   "name": "Bio Protocol",
-   "price": 0.01203,
-   "ts": 1797509723.6846726
-  },
-  {
    "sym": "FLOKI",
    "id": "floki",
    "name": "FLOKI",
@@ -321,6 +314,13 @@
    "name": "Radworks",
    "price": 0.128,
    "ts": 1797941440.1656916
+  },
+  {
+   "sym": "MITO",
+   "id": "mitosis",
+   "name": "Mitosis",
+   "price": 0.00341,
+   "ts": 1797942039.1181405
   }
  ],
  "last_report": "2026-12-22"

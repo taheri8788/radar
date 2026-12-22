@@ -5460,6 +5460,34 @@
    "max_gain": 0.00877192982456143,
    "max_dd": -0.009868421052631637,
    "final": false
+  },
+  {
+   "sym": "ZEN",
+   "id": "zencash",
+   "name": "Horizen",
+   "price": 3.142,
+   "ts": 1797969975.7103648,
+   "grade": "B",
+   "score": 0.5454545454545454,
+   "inv": 3.09375,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

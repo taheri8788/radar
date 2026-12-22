@@ -356,6 +356,13 @@
    "name": "PancakeSwap",
    "price": 1.455,
    "ts": 1797974524.9864092
+  },
+  {
+   "sym": "CFX",
+   "id": "conflux-token",
+   "name": "Conflux",
+   "price": 0.02916,
+   "ts": 1797975106.0946765
   }
  ],
  "last_report": "2026-12-22"

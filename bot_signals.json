@@ -5236,6 +5236,34 @@
    "max_gain": 0.0,
    "max_dd": -0.054958183990442055,
    "final": false
+  },
+  {
+   "sym": "STO",
+   "id": "stakestone",
+   "name": "StakeStone",
+   "price": 0.016,
+   "ts": 1797927917.556234,
+   "grade": "B",
+   "score": 0.5454545454545454,
+   "inv": 0.015542999999999998,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

@@ -328,6 +328,13 @@
    "name": "dYdX",
    "price": 0.0531,
    "ts": 1797971896.0500193
+  },
+  {
+   "sym": "ORDI",
+   "id": "ordinals",
+   "name": "ORDI",
+   "price": 2.2,
+   "ts": 1797972018.2618968
   }
  ],
  "last_report": "2026-12-22"

@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "TRB",
-   "id": "tellor",
-   "name": "Tellor Tributes",
-   "price": 11.9,
-   "ts": 1797520228.6714733
-  },
-  {
-   "sym": "HEMI",
-   "id": "hemi",
-   "name": "Hemi",
-   "price": 0.00199,
-   "ts": 1797522035.7051501
-  },
-  {
    "sym": "LAT",
    "id": "platon-network",
    "name": "PlatON Network",
@@ -335,6 +321,13 @@
    "name": "Cartesi",
    "price": 0.01642,
    "ts": 1797951040.4760497
+  },
+  {
+   "sym": "ATOM",
+   "id": "cosmos",
+   "name": "Cosmos Hub",
+   "price": 0.912,
+   "ts": 1797956890.384269
   }
  ],
  "last_report": "2026-12-22"

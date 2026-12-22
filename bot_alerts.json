@@ -321,6 +321,13 @@
    "name": "Synthetix",
    "price": 0.1158,
    "ts": 1797885236.6925883
+  },
+  {
+   "sym": "AIXBT",
+   "id": "aixbt",
+   "name": "aixbt",
+   "price": 0.01039,
+   "ts": 1797898886.3450558
   }
  ],
  "last_report": "2026-12-21"

@@ -335,6 +335,13 @@
    "name": "ORDI",
    "price": 2.2,
    "ts": 1797972018.2618968
+  },
+  {
+   "sym": "SHIB",
+   "id": "shiba-inu",
+   "name": "Shiba Inu",
+   "price": 3.18e-06,
+   "ts": 1797972716.3020952
   }
  ],
  "last_report": "2026-12-22"

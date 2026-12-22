@@ -342,6 +342,13 @@
    "name": "Shiba Inu",
    "price": 3.18e-06,
    "ts": 1797972716.3020952
+  },
+  {
+   "sym": "WLFI",
+   "id": "world-liberty-financial",
+   "name": "World Liberty Financial",
+   "price": 0.0064,
+   "ts": 1797972937.603436
   }
  ],
  "last_report": "2026-12-22"

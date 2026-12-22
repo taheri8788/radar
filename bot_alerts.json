@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "FLOKI",
-   "id": "floki",
-   "name": "FLOKI",
-   "price": 1.503e-05,
-   "ts": 1797510322.0282617
-  },
-  {
-   "sym": "BIO",
-   "id": "bio-protocol",
-   "name": "Bio Protocol",
-   "price": 0.01231,
-   "ts": 1797510325.3948016
-  },
-  {
    "sym": "TRB",
    "id": "tellor",
    "name": "Tellor Tributes",
@@ -328,6 +314,13 @@
    "name": "Scroll",
    "price": 0.01665,
    "ts": 1797942102.0172238
+  },
+  {
+   "sym": "LAYER",
+   "id": "solayer",
+   "name": "Solayer",
+   "price": 0.0348,
+   "ts": 1797948639.2549076
   }
  ],
  "last_report": "2026-12-22"

@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "SC",
-   "id": "siacoin",
-   "name": "Siacoin",
-   "price": 0.000506,
-   "ts": 1797468870.6253452
-  },
-  {
-   "sym": "PEOPLE",
-   "id": "constitutiondao",
-   "name": "ConstitutionDAO",
-   "price": 0.004,
-   "ts": 1797483012.1455874
-  },
-  {
-   "sym": "ZEN",
-   "id": "zencash",
-   "name": "Horizen",
-   "price": 3.208,
-   "ts": 1797484796.7403636
-  },
-  {
    "sym": "BIO",
    "id": "bio-protocol",
    "name": "Bio Protocol",
@@ -330,5 +309,5 @@
    "ts": 1797898886.3450558
   }
  ],
- "last_report": "2026-12-21"
+ "last_report": "2026-12-22"
 }

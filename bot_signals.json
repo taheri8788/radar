@@ -5768,6 +5768,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "SHELL",
+   "id": "myshell",
+   "name": "MyShell",
+   "price": 0.0272,
+   "ts": 1797987725.6296926,
+   "grade": "C",
+   "score": 0.36363636363636365,
+   "inv": 0.0268785,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": false,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "WCT",
-   "id": "connect-token-wct",
-   "name": "WalletConnect Token",
-   "price": 0.02229,
-   "ts": 1797593324.506454
-  },
-  {
    "sym": "LINEA",
    "id": "linea",
    "name": "Linea",
@@ -370,6 +363,13 @@
    "name": "Fabric Protocol",
    "price": 0.0025,
    "ts": 1798022599.4571443
+  },
+  {
+   "sym": "SLP",
+   "id": "smooth-love-potion",
+   "name": "Smooth Love Potion",
+   "price": 0.000369,
+   "ts": 1798027381.2224605
   }
  ],
  "last_report": "2026-12-23"

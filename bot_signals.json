@@ -5824,6 +5824,34 @@
    "max_gain": 0.02786377708978316,
    "max_dd": -0.02244582043343668,
    "final": false
+  },
+  {
+   "sym": "FLUX",
+   "id": "zelcash",
+   "name": "Flux",
+   "price": 0.0372,
+   "ts": 1798022596.9228811,
+   "grade": "C",
+   "score": 0.3333333333333333,
+   "inv": 0.036729,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

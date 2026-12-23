@@ -370,6 +370,13 @@
    "name": "CYBER",
    "price": 0.161,
    "ts": 1798051702.3579783
+  },
+  {
+   "sym": "CYBER",
+   "id": "cyberconnect",
+   "name": "CYBER",
+   "price": 0.159,
+   "ts": 1798054101.8099535
   }
  ],
  "last_report": "2026-12-23"

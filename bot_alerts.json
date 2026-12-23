@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "LINEA",
-   "id": "linea",
-   "name": "Linea",
-   "price": 0.001706,
-   "ts": 1797615152.1459703
-  },
-  {
-   "sym": "RVN",
-   "id": "ravencoin",
-   "name": "Ravencoin",
-   "price": 0.000599,
-   "ts": 1797616354.6192977
-  },
-  {
    "sym": "ARKM",
    "id": "arkham",
    "name": "Arkham",
@@ -377,6 +363,13 @@
    "name": "SuperRare",
    "price": 0.00932,
    "ts": 1798041517.419684
+  },
+  {
+   "sym": "CYBER",
+   "id": "cyberconnect",
+   "name": "CYBER",
+   "price": 0.161,
+   "ts": 1798051702.3579783
   }
  ],
  "last_report": "2026-12-23"

@@ -363,6 +363,13 @@
    "name": "Conflux",
    "price": 0.02916,
    "ts": 1797975106.0946765
+  },
+  {
+   "sym": "LAYER",
+   "id": "solayer",
+   "name": "Solayer",
+   "price": 0.036,
+   "ts": 1797985324.4619546
   }
  ],
  "last_report": "2026-12-22"

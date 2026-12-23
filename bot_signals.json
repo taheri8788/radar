@@ -5151,7 +5151,7 @@
    "r48": null,
    "max_gain": 0.171875,
    "max_dd": -0.09375000000000011,
-   "final": false
+   "final": true
   },
   {
    "sym": "SNX",

@@ -5880,6 +5880,34 @@
    "max_gain": 0.008000000000000007,
    "max_dd": -0.02400000000000002,
    "final": false
+  },
+  {
+   "sym": "SLP",
+   "id": "smooth-love-potion",
+   "name": "Smooth Love Potion",
+   "price": 0.000369,
+   "ts": 1798027381.2171183,
+   "grade": "B",
+   "score": 0.6363636363636364,
+   "inv": 0.00036432,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

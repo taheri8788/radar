@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "GUN",
-   "id": "gunz",
-   "name": "Gunz",
-   "price": 0.001059,
-   "ts": 1797557161.6194787
-  },
-  {
    "sym": "WCT",
    "id": "connect-token-wct",
    "name": "WalletConnect Token",
@@ -372,5 +365,5 @@
    "ts": 1797987124.636596
   }
  ],
- "last_report": "2026-12-22"
+ "last_report": "2026-12-23"
 }

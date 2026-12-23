@@ -5936,6 +5936,34 @@
    "max_gain": 0.0021459227467810482,
    "max_dd": -0.01716738197424894,
    "final": false
+  },
+  {
+   "sym": "CYBER",
+   "id": "cyberconnect",
+   "name": "CYBER",
+   "price": 0.161,
+   "ts": 1798051702.3526006,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 0.15345,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

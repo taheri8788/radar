@@ -363,6 +363,13 @@
    "name": "ZKsync",
    "price": 0.00624,
    "ts": 1797987124.636596
+  },
+  {
+   "sym": "ROBO",
+   "id": "robo-token-2",
+   "name": "Fabric Protocol",
+   "price": 0.0025,
+   "ts": 1798022599.4571443
   }
  ],
  "last_report": "2026-12-23"

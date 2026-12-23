@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
-   "price": 0.02362,
-   "ts": 1797554161.8297985
-  },
-  {
    "sym": "GUN",
    "id": "gunz",
    "name": "Gunz",
@@ -370,6 +363,13 @@
    "name": "Solayer",
    "price": 0.036,
    "ts": 1797985324.4619546
+  },
+  {
+   "sym": "ZK",
+   "id": "zksync",
+   "name": "ZKsync",
+   "price": 0.00624,
+   "ts": 1797987124.636596
   }
  ],
  "last_report": "2026-12-22"

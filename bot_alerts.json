@@ -370,6 +370,13 @@
    "name": "Smooth Love Potion",
    "price": 0.000369,
    "ts": 1798027381.2224605
+  },
+  {
+   "sym": "RARE",
+   "id": "superrare",
+   "name": "SuperRare",
+   "price": 0.00932,
+   "ts": 1798041517.419684
   }
  ],
  "last_report": "2026-12-23"

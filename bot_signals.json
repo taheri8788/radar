@@ -5123,7 +5123,7 @@
    "r48": null,
    "max_gain": 0.01876529779711711,
    "max_dd": -0.10252923579004625,
-   "final": false
+   "final": true
   },
   {
    "sym": "WLFI",

@@ -5796,6 +5796,34 @@
    "max_gain": 0.026838235294117663,
    "max_dd": -0.010661764705882315,
    "final": false
+  },
+  {
+   "sym": "BAND",
+   "id": "band-protocol",
+   "name": "Band",
+   "price": 0.1292,
+   "ts": 1798010255.6141372,
+   "grade": "C",
+   "score": 0.2727272727272727,
+   "inv": 0.12711599999999998,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": false,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

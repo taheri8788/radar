@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "BANANA",
-   "id": "banana-gun",
-   "name": "Banana Gun",
-   "price": 2.485,
-   "ts": 1797671345.914282
-  },
-  {
    "sym": "DODO",
    "id": "dodo",
    "name": "DODO",
@@ -391,6 +384,13 @@
    "name": "Maverick Protocol",
    "price": 0.00609,
    "ts": 1798102495.7910683
+  },
+  {
+   "sym": "ARPA",
+   "id": "arpa",
+   "name": "ARPA",
+   "price": 0.00773,
+   "ts": 1798107306.801628
   }
  ],
  "last_report": "2026-12-24"

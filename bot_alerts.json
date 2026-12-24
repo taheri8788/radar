@@ -405,6 +405,13 @@
    "name": "GoPlus Security",
    "price": 0.007,
    "ts": 1798109088.0407786
+  },
+  {
+   "sym": "CELO",
+   "id": "celo",
+   "name": "Celo",
+   "price": 0.05364,
+   "ts": 1798123320.3810177
   }
  ],
  "last_report": "2026-12-24"

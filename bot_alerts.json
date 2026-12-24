@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ARKM",
-   "id": "arkham",
-   "name": "Arkham",
-   "price": 0.06,
-   "ts": 1797631732.3660433
-  },
-  {
    "sym": "NIL",
    "id": "nillion",
    "name": "Nillion",
@@ -379,5 +372,5 @@
    "ts": 1798054101.8099535
   }
  ],
- "last_report": "2026-12-23"
+ "last_report": "2026-12-24"
 }

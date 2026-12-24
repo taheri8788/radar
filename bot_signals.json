@@ -5263,7 +5263,7 @@
    "r48": null,
    "max_gain": 0.08749999999999991,
    "max_dd": -0.06874999999999998,
-   "final": false
+   "final": true
   },
   {
    "sym": "RAD",

@@ -384,6 +384,13 @@
    "name": "PancakeSwap",
    "price": 1.462,
    "ts": 1798091962.5489547
+  },
+  {
+   "sym": "CHZ",
+   "id": "chiliz",
+   "name": "Chiliz",
+   "price": 0.00647,
+   "ts": 1798093759.496297
   }
  ],
  "last_report": "2026-12-24"

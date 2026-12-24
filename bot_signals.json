@@ -6188,6 +6188,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "GPS",
+   "id": "goplus-security",
+   "name": "GoPlus Security",
+   "price": 0.007,
+   "ts": 1798109087.8624206,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 0.0068804999999999995,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

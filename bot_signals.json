@@ -5291,7 +5291,7 @@
    "r48": null,
    "max_gain": 0.015625,
    "max_dd": -0.0625,
-   "final": false
+   "final": true
   },
   {
    "sym": "MITO",
@@ -5319,7 +5319,7 @@
    "r48": null,
    "max_gain": 0.07038123167155441,
    "max_dd": -0.05278592375366575,
-   "final": false
+   "final": true
   },
   {
    "sym": "SCR",
@@ -5347,7 +5347,7 @@
    "r48": null,
    "max_gain": 0.05525525525525499,
    "max_dd": -0.0462462462462464,
-   "final": false
+   "final": true
   },
   {
    "sym": "LAYER",
@@ -6152,12 +6152,12 @@
     "liq": true
    },
    "sent": true,
-   "t_hit": null,
+   "t_hit": 3.7481121558613246,
    "s_hit": 1.7481121558613246,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": 0.028460543337645694,
+   "max_gain": 0.1513583441138422,
    "max_dd": -0.10090556274256146,
    "final": false
   },
@@ -6185,7 +6185,7 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": 0.09053497942386834,
+   "max_gain": 0.2208504801097395,
    "max_dd": -0.04663923182441698,
    "final": false
   },

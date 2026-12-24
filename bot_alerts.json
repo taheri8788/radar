@@ -398,6 +398,13 @@
    "name": "ARPA",
    "price": 0.00729,
    "ts": 1798109085.0042417
+  },
+  {
+   "sym": "GPS",
+   "id": "goplus-security",
+   "name": "GoPlus Security",
+   "price": 0.007,
+   "ts": 1798109088.0407786
   }
  ],
  "last_report": "2026-12-24"

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "NIL",
-   "id": "nillion",
-   "name": "Nillion",
-   "price": 0.0361,
-   "ts": 1797665934.9144886
-  },
-  {
    "sym": "BANANA",
    "id": "banana-gun",
    "name": "Banana Gun",
@@ -391,6 +384,13 @@
    "name": "Chiliz",
    "price": 0.00647,
    "ts": 1798093759.496297
+  },
+  {
+   "sym": "MAV",
+   "id": "maverick-protocol",
+   "name": "Maverick Protocol",
+   "price": 0.00609,
+   "ts": 1798102495.7910683
   }
  ],
  "last_report": "2026-12-24"

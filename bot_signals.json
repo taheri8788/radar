@@ -6216,6 +6216,34 @@
    "max_gain": 0.011428571428571566,
    "max_dd": -0.008571428571428563,
    "final": false
+  },
+  {
+   "sym": "CELO",
+   "id": "celo",
+   "name": "Celo",
+   "price": 0.05364,
+   "ts": 1798123320.3750548,
+   "grade": "A",
+   "score": 0.7777777777777778,
+   "inv": 0.0512325,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

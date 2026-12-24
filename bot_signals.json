@@ -6132,6 +6132,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "ARPA",
+   "id": "arpa",
+   "name": "ARPA",
+   "price": 0.00773,
+   "ts": 1798107306.796239,
+   "grade": "B",
+   "score": 0.5454545454545454,
+   "inv": 0.0072666,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": false,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

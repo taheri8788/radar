@@ -6020,6 +6020,34 @@
    "max_gain": 0.00679117147707986,
    "max_dd": -0.04414261460101876,
    "final": false
+  },
+  {
+   "sym": "ARB",
+   "id": "arbitrum",
+   "name": "Arbitrum",
+   "price": 0.1074,
+   "ts": 1798091959.7078266,
+   "grade": "A",
+   "score": 0.8181818181818182,
+   "inv": 0.106227,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-18",

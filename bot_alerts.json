@@ -377,6 +377,13 @@
    "name": "Arbitrum",
    "price": 0.1074,
    "ts": 1798091959.712905
+  },
+  {
+   "sym": "CAKE",
+   "id": "pancakeswap-token",
+   "name": "PancakeSwap",
+   "price": 1.462,
+   "ts": 1798091962.5489547
   }
  ],
  "last_report": "2026-12-24"

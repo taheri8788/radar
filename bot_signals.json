@@ -6545,13 +6545,13 @@
     "liq": true
    },
    "sent": true,
-   "t_hit": null,
+   "t_hit": 1.0189029503530926,
    "s_hit": null,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.12745098039215685,
+   "max_dd": -0.019607843137254943,
    "final": false
   },
   {

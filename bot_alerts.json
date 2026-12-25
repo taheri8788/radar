@@ -356,6 +356,13 @@
    "name": "Xai",
    "price": 0.00455,
    "ts": 1798218153.711847
+  },
+  {
+   "sym": "AI",
+   "id": "sleepless-ai",
+   "name": "Sleepless AI",
+   "price": 0.0102,
+   "ts": 1798225131.9547632
   }
  ],
  "last_report": "2026-12-25"

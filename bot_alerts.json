@@ -363,6 +363,13 @@
    "name": "Sleepless AI",
    "price": 0.0102,
    "ts": 1798225131.9547632
+  },
+  {
+   "sym": "AI",
+   "id": "sleepless-ai",
+   "name": "Sleepless AI",
+   "price": 0.0105,
+   "ts": 1798227495.6293693
   }
  ],
  "last_report": "2026-12-25"

@@ -1,34 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
-   "price": 0.02735,
-   "ts": 1797748327.787044
-  },
-  {
-   "sym": "RUNE",
-   "id": "thorchain",
-   "name": "THORChain",
-   "price": 0.465,
-   "ts": 1797754296.7908194
-  },
-  {
-   "sym": "PROM",
-   "id": "prometeus",
-   "name": "Prom",
-   "price": 4.029,
-   "ts": 1797756101.4467373
-  },
-  {
-   "sym": "FORM",
-   "id": "four",
-   "name": "Four",
-   "price": 0.1315,
-   "ts": 1797757281.0903802
-  },
-  {
    "sym": "CATI",
    "id": "catizen",
    "name": "Catizen",
@@ -426,6 +398,13 @@
    "name": "Basic Attention",
    "price": 0.0655,
    "ts": 1798160211.608917
+  },
+  {
+   "sym": "BERA",
+   "id": "berachain-bera",
+   "name": "Berachain",
+   "price": 0.07,
+   "ts": 1798192614.4568098
   }
  ],
  "last_report": "2026-12-25"

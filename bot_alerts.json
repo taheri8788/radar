@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ACM",
-   "id": "ac-milan-fan-token",
-   "name": "AC Milan Fan Token",
-   "price": 0.172,
-   "ts": 1797796938.4425035
-  },
-  {
    "sym": "KAVA",
    "id": "kava",
    "name": "Kava",
@@ -370,6 +363,13 @@
    "name": "Sleepless AI",
    "price": 0.0105,
    "ts": 1798227495.6293693
+  },
+  {
+   "sym": "BCH",
+   "id": "bitcoin-cash",
+   "name": "Bitcoin Cash",
+   "price": 188.5,
+   "ts": 1798236483.5616884
   }
  ],
  "last_report": "2026-12-25"

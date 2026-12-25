@@ -6382,7 +6382,7 @@
    "r24": null,
    "r48": null,
    "max_gain": 0.007783417935702142,
-   "max_dd": -0.009137055837563413,
+   "max_dd": -0.010829103214890057,
    "final": false,
    "rejected": "security"
   },
@@ -6434,12 +6434,12 @@
    },
    "sent": true,
    "t_hit": null,
-   "s_hit": null,
+   "s_hit": 2.0515414463149177,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0,
+   "max_dd": -0.021428571428571463,
    "final": false
   }
  ],

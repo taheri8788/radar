@@ -6356,6 +6356,35 @@
    "max_gain": 0.10687022900763354,
    "max_dd": -0.025954198473282508,
    "final": false
+  },
+  {
+   "sym": "SAND",
+   "id": "the-sandbox",
+   "name": "The Sandbox",
+   "price": 0.02955,
+   "ts": 1798180228.1366968,
+   "grade": "B",
+   "score": 0.6363636363636364,
+   "inv": 0.029175299999999998,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": false,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false,
+   "rejected": "security"
   }
  ],
  "last_weekly": "2026-12-25",

@@ -5711,7 +5711,7 @@
    "r48": null,
    "max_gain": 0.03055555555555567,
    "max_dd": -0.07222222222222219,
-   "final": false
+   "final": true
   },
   {
    "sym": "KAVA",
@@ -6325,8 +6325,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0036755697133057375,
+   "max_dd": -0.013232050967900033,
    "final": false
   },
   {

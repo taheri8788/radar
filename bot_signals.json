@@ -6497,6 +6497,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "DODO",
+   "id": "dodo",
+   "name": "DODO",
+   "price": 0.03648,
+   "ts": 1798220554.2243214,
+   "grade": "C",
+   "score": 0.45454545454545453,
+   "inv": 0.035946900000000004,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "DODO",
-   "id": "dodo",
-   "name": "DODO",
-   "price": 0.04251,
-   "ts": 1797702276.9793162
-  },
-  {
    "sym": "KAVA",
    "id": "kava",
    "name": "Kava",
@@ -426,6 +419,13 @@
    "name": "DODO",
    "price": 0.03689,
    "ts": 1798131612.0766277
+  },
+  {
+   "sym": "BAT",
+   "id": "basic-attention-token",
+   "name": "Basic Attention",
+   "price": 0.0655,
+   "ts": 1798160211.608917
   }
  ],
  "last_report": "2026-12-24"

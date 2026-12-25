@@ -1,62 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "FIL",
-   "id": "filecoin",
-   "name": "Filecoin",
-   "price": 0.4617,
-   "ts": 1797773197.2816088
-  },
-  {
-   "sym": "ICP",
-   "id": "internet-computer",
-   "name": "Internet Computer",
-   "price": 1.531,
-   "ts": 1797773200.3206623
-  },
-  {
-   "sym": "FIL",
-   "id": "filecoin",
-   "name": "Filecoin",
-   "price": 0.466,
-   "ts": 1797773797.70847
-  },
-  {
-   "sym": "BIGTIME",
-   "id": "big-time",
-   "name": "Big Time",
-   "price": 0.00415,
-   "ts": 1797773800.7955465
-  },
-  {
-   "sym": "TIA",
-   "id": "celestia",
-   "name": "Celestia",
-   "price": 0.2544,
-   "ts": 1797774398.7825763
-  },
-  {
-   "sym": "FRAX",
-   "id": "frax-share",
-   "name": "Frax (prev. FXS)",
-   "price": 0.3127,
-   "ts": 1797774999.8786821
-  },
-  {
-   "sym": "USTC",
-   "id": "terrausd",
-   "name": "TerraClassicUSD",
-   "price": 0.0032,
-   "ts": 1797775002.968599
-  },
-  {
-   "sym": "LUNA",
-   "id": "terra-luna-2",
-   "name": "Terra",
-   "price": 0.02903,
-   "ts": 1797782802.460775
-  },
-  {
    "sym": "ACM",
    "id": "ac-milan-fan-token",
    "name": "AC Milan Fan Token",
@@ -405,6 +349,13 @@
    "name": "WOO",
    "price": 0.00917,
    "ts": 1798204942.236264
+  },
+  {
+   "sym": "XAI",
+   "id": "xai-blockchain",
+   "name": "Xai",
+   "price": 0.00455,
+   "ts": 1798218153.711847
   }
  ],
  "last_report": "2026-12-25"

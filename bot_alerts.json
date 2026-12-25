@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "CATI",
-   "id": "catizen",
-   "name": "Catizen",
-   "price": 0.03301,
-   "ts": 1797767808.2252514
-  },
-  {
    "sym": "FIL",
    "id": "filecoin",
    "name": "Filecoin",
@@ -405,6 +398,13 @@
    "name": "Berachain",
    "price": 0.07,
    "ts": 1798192614.4568098
+  },
+  {
+   "sym": "WOO",
+   "id": "woo-network",
+   "name": "WOO",
+   "price": 0.00917,
+   "ts": 1798204942.236264
   }
  ],
  "last_report": "2026-12-25"

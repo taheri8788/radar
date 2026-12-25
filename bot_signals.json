@@ -5795,7 +5795,7 @@
    "r48": null,
    "max_gain": 0.08419117647058827,
    "max_dd": -0.02132352941176463,
-   "final": false
+   "final": true
   },
   {
    "sym": "BAND",
@@ -6348,13 +6348,13 @@
     "liq": true
    },
    "sent": true,
-   "t_hit": null,
+   "t_hit": 1.0523322869009442,
    "s_hit": null,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.10687022900763354,
+   "max_dd": -0.025954198473282508,
    "final": false
   }
  ],

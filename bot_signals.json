@@ -6385,6 +6385,34 @@
    "max_dd": -0.009137055837563413,
    "final": false,
    "rejected": "security"
+  },
+  {
+   "sym": "HMSTR",
+   "id": "hamster-kombat",
+   "name": "Hamster Kombat",
+   "price": 0.0001017,
+   "ts": 1798191414.3979087,
+   "grade": "C",
+   "score": 0.4444444444444444,
+   "inv": 0.000100287,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

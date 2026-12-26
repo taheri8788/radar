@@ -6693,6 +6693,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "ASTR",
+   "id": "astar",
+   "name": "Astar",
+   "price": 0.003815,
+   "ts": 1798248813.9859896,
+   "grade": "B",
+   "score": 0.6363636363636364,
+   "inv": 0.0037313100000000003,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

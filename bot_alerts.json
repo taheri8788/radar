@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "CAKE",
-   "id": "pancakeswap-token",
-   "name": "PancakeSwap",
-   "price": 1.442,
-   "ts": 1797838444.169444
-  },
-  {
-   "sym": "PORTAL",
-   "id": "portal-2",
-   "name": "Portal",
-   "price": 0.01519,
-   "ts": 1797841385.4155102
-  },
-  {
    "sym": "BCH",
    "id": "bitcoin-cash",
    "name": "Bitcoin Cash",
@@ -384,6 +370,13 @@
    "name": "Adventure Gold",
    "price": 0.1088,
    "ts": 1798270131.646403
+  },
+  {
+   "sym": "KAVA",
+   "id": "kava",
+   "name": "Kava",
+   "price": 0.02806,
+   "ts": 1798274398.6096091
   }
  ],
  "last_report": "2026-12-26"

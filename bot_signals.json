@@ -6889,6 +6889,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "BCH",
+   "id": "bitcoin-cash",
+   "name": "Bitcoin Cash",
+   "price": 186.0,
+   "ts": 1798276737.549536,
+   "grade": "A",
+   "score": 0.7777777777777778,
+   "inv": 183.447,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

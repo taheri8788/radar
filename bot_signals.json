@@ -6609,6 +6609,34 @@
    "max_gain": 0.0,
    "max_dd": -0.006896551724137945,
    "final": false
+  },
+  {
+   "sym": "MOVE",
+   "id": "movement",
+   "name": "Movement",
+   "price": 0.003938,
+   "ts": 1798245219.1743805,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 0.00379764,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

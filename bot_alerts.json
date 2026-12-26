@@ -370,6 +370,13 @@
    "name": "Astar",
    "price": 0.003815,
    "ts": 1798248813.9912946
+  },
+  {
+   "sym": "ANIME",
+   "id": "anime",
+   "name": "Animecoin",
+   "price": 0.002076,
+   "ts": 1798251212.5424721
   }
  ],
  "last_report": "2026-12-25"

@@ -377,6 +377,13 @@
    "name": "Wormhole",
    "price": 0.00651,
    "ts": 1798254239.133916
+  },
+  {
+   "sym": "AGLD",
+   "id": "adventure-gold",
+   "name": "Adventure Gold",
+   "price": 0.1088,
+   "ts": 1798270131.646403
   }
  ],
  "last_report": "2026-12-26"

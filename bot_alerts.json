@@ -377,6 +377,13 @@
    "name": "Animecoin",
    "price": 0.002076,
    "ts": 1798251212.5424721
+  },
+  {
+   "sym": "W",
+   "id": "wormhole",
+   "name": "Wormhole",
+   "price": 0.00651,
+   "ts": 1798254239.133916
   }
  ],
  "last_report": "2026-12-25"

@@ -6466,7 +6466,7 @@
    "r6": 0.02399127589967298,
    "r24": null,
    "r48": null,
-   "max_gain": 0.0403489640130863,
+   "max_gain": 0.04143947655398028,
    "max_dd": -0.009814612868047967,
    "final": false
   },
@@ -7026,7 +7026,7 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": 0.019230769230769162,
+   "max_gain": 0.020299145299145227,
    "max_dd": 0.0,
    "final": false
   },
@@ -7054,8 +7054,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.00950226244343888,
+   "max_dd": 0.0,
    "final": false
   }
  ],

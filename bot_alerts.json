@@ -370,6 +370,13 @@
    "name": "Bitcoin Cash",
    "price": 188.5,
    "ts": 1798236483.5616884
+  },
+  {
+   "sym": "MOVE",
+   "id": "movement",
+   "name": "Movement",
+   "price": 0.003938,
+   "ts": 1798245219.179678
   }
  ],
  "last_report": "2026-12-25"

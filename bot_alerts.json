@@ -4,20 +4,6 @@
    "sym": "KAVA",
    "id": "kava",
    "name": "Kava",
-   "price": 0.02739,
-   "ts": 1797814659.3989487
-  },
-  {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
-   "price": 0.02744,
-   "ts": 1797815260.1366973
-  },
-  {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
    "price": 0.02722,
    "ts": 1797826073.4986303
   },
@@ -377,6 +363,13 @@
    "name": "Movement",
    "price": 0.003938,
    "ts": 1798245219.179678
+  },
+  {
+   "sym": "ASTR",
+   "id": "astar",
+   "name": "Astar",
+   "price": 0.003815,
+   "ts": 1798248813.9912946
   }
  ],
  "last_report": "2026-12-25"

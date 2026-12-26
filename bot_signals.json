@@ -6665,6 +6665,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "ORCA",
+   "id": "orca",
+   "name": "Orca",
+   "price": 1.032,
+   "ts": 1798248810.6800222,
+   "grade": "C",
+   "score": 0.4444444444444444,
+   "inv": 1.01178,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

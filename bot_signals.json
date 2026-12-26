@@ -6777,6 +6777,34 @@
    "max_gain": 0.019969278033794113,
    "max_dd": -0.007680491551459334,
    "final": false
+  },
+  {
+   "sym": "AGLD",
+   "id": "adventure-gold",
+   "name": "Adventure Gold",
+   "price": 0.1088,
+   "ts": 1798270131.6407886,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 0.107415,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

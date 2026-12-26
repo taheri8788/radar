@@ -384,6 +384,13 @@
    "name": "Bitcoin Cash",
    "price": 186.0,
    "ts": 1798276737.5549054
+  },
+  {
+   "sym": "OGN",
+   "id": "origin-protocol",
+   "name": "Origin Token",
+   "price": 0.01725,
+   "ts": 1798278538.6249528
   }
  ],
  "last_report": "2026-12-26"

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
-   "price": 0.02722,
-   "ts": 1797826073.4986303
-  },
-  {
    "sym": "CAKE",
    "id": "pancakeswap-token",
    "name": "PancakeSwap",
@@ -386,5 +379,5 @@
    "ts": 1798254239.133916
   }
  ],
- "last_report": "2026-12-25"
+ "last_report": "2026-12-26"
 }

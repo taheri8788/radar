@@ -391,6 +391,13 @@
    "name": "Origin Token",
    "price": 0.01725,
    "ts": 1798278538.6249528
+  },
+  {
+   "sym": "WOO",
+   "id": "woo-network",
+   "name": "WOO",
+   "price": 0.00936,
+   "ts": 1798280338.5013533
   }
  ],
  "last_report": "2026-12-26"

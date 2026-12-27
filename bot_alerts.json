@@ -1,48 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "SHIB",
-   "id": "shiba-inu",
-   "name": "Shiba Inu",
-   "price": 3.14e-06,
-   "ts": 1797856725.8157458
-  },
-  {
-   "sym": "RESOLV",
-   "id": "resolv",
-   "name": "Resolv",
-   "price": 0.00958,
-   "ts": 1797858526.9287105
-  },
-  {
-   "sym": "SAHARA",
-   "id": "sahara-ai",
-   "name": "Sahara AI",
-   "price": 0.00377,
-   "ts": 1797859727.0282974
-  },
-  {
-   "sym": "ETHFI",
-   "id": "ether-fi",
-   "name": "Ether.fi",
-   "price": 0.3677,
-   "ts": 1797863307.2885094
-  },
-  {
-   "sym": "WLFI",
-   "id": "world-liberty-financial",
-   "name": "World Liberty Financial",
-   "price": 0.0064,
-   "ts": 1797865708.3207211
-  },
-  {
-   "sym": "SNX",
-   "id": "havven",
-   "name": "Synthetix",
-   "price": 0.1158,
-   "ts": 1797885236.6925883
-  },
-  {
    "sym": "AIXBT",
    "id": "aixbt",
    "name": "aixbt",
@@ -405,6 +363,13 @@
    "name": "ORDI",
    "price": 2.21,
    "ts": 1798282138.646112
+  },
+  {
+   "sym": "LPT",
+   "id": "livepeer",
+   "name": "Livepeer",
+   "price": 0.733,
+   "ts": 1798329923.5605779
   }
  ],
  "last_report": "2026-12-26"

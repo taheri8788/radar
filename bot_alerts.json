@@ -405,6 +405,13 @@
    "name": "Animecoin",
    "price": 0.0021,
    "ts": 1798338933.60483
+  },
+  {
+   "sym": "ANIME",
+   "id": "anime",
+   "name": "Animecoin",
+   "price": 0.002137,
+   "ts": 1798340135.4141827
   }
  ],
  "last_report": "2026-12-26"

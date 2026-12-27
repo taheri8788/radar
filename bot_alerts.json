@@ -1,62 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "STO",
-   "id": "stakestone",
-   "name": "StakeStone",
-   "price": 0.016,
-   "ts": 1797927917.561832
-  },
-  {
-   "sym": "RAD",
-   "id": "radicle",
-   "name": "Radworks",
-   "price": 0.128,
-   "ts": 1797941440.1656916
-  },
-  {
-   "sym": "MITO",
-   "id": "mitosis",
-   "name": "Mitosis",
-   "price": 0.00341,
-   "ts": 1797942039.1181405
-  },
-  {
-   "sym": "SCR",
-   "id": "scroll",
-   "name": "Scroll",
-   "price": 0.01665,
-   "ts": 1797942102.0172238
-  },
-  {
-   "sym": "LAYER",
-   "id": "solayer",
-   "name": "Solayer",
-   "price": 0.0348,
-   "ts": 1797948639.2549076
-  },
-  {
-   "sym": "LAYER",
-   "id": "solayer",
-   "name": "Solayer",
-   "price": 0.0361,
-   "ts": 1797949239.4075346
-  },
-  {
-   "sym": "CTSI",
-   "id": "cartesi",
-   "name": "Cartesi",
-   "price": 0.01642,
-   "ts": 1797951040.4760497
-  },
-  {
-   "sym": "ATOM",
-   "id": "cosmos",
-   "name": "Cosmos Hub",
-   "price": 0.912,
-   "ts": 1797956890.384269
-  },
-  {
    "sym": "ZEN",
    "id": "zencash",
    "name": "Horizen",
@@ -419,6 +363,13 @@
    "name": "Fogo",
    "price": 0.00129,
    "ts": 1798357871.7530217
+  },
+  {
+   "sym": "WAL",
+   "id": "walrus-2",
+   "name": "Walrus",
+   "price": 0.01926,
+   "ts": 1798394517.7154853
   }
  ],
  "last_report": "2026-12-27"

@@ -6468,7 +6468,7 @@
    "r48": null,
    "max_gain": 0.04143947655398028,
    "max_dd": -0.010905125408942173,
-   "final": false
+   "final": true
   },
   {
    "sym": "XAI",

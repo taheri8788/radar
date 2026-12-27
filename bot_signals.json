@@ -7113,6 +7113,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "KAVA",
+   "id": "kava",
+   "name": "Kava",
+   "price": 0.02799,
+   "ts": 1798332927.467365,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 0.027680399999999997,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "AIXBT",
-   "id": "aixbt",
-   "name": "aixbt",
-   "price": 0.01039,
-   "ts": 1797898886.3450558
-  },
-  {
    "sym": "STO",
    "id": "stakestone",
    "name": "StakeStone",
@@ -370,6 +363,13 @@
    "name": "Livepeer",
    "price": 0.733,
    "ts": 1798329923.5605779
+  },
+  {
+   "sym": "KAVA",
+   "id": "kava",
+   "name": "Kava",
+   "price": 0.02799,
+   "ts": 1798332927.4726942
   }
  ],
  "last_report": "2026-12-26"

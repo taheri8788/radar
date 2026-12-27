@@ -398,6 +398,13 @@
    "name": "ZKsync",
    "price": 0.00603,
    "ts": 1798335391.3880727
+  },
+  {
+   "sym": "ANIME",
+   "id": "anime",
+   "name": "Animecoin",
+   "price": 0.0021,
+   "ts": 1798338933.60483
   }
  ],
  "last_report": "2026-12-26"

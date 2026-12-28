@@ -314,6 +314,13 @@
    "name": "BOOK OF MEME",
    "price": 0.0004068,
    "ts": 1798442586.918691
+  },
+  {
+   "sym": "RUNE",
+   "id": "thorchain",
+   "name": "THORChain",
+   "price": 0.48,
+   "ts": 1798444987.9811492
   }
  ],
  "last_report": "2026-12-28"

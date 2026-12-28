@@ -1,41 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ROBO",
-   "id": "robo-token-2",
-   "name": "Fabric Protocol",
-   "price": 0.0025,
-   "ts": 1798022599.4571443
-  },
-  {
-   "sym": "SLP",
-   "id": "smooth-love-potion",
-   "name": "Smooth Love Potion",
-   "price": 0.000369,
-   "ts": 1798027381.2224605
-  },
-  {
-   "sym": "RARE",
-   "id": "superrare",
-   "name": "SuperRare",
-   "price": 0.00932,
-   "ts": 1798041517.419684
-  },
-  {
-   "sym": "CYBER",
-   "id": "cyberconnect",
-   "name": "CYBER",
-   "price": 0.161,
-   "ts": 1798051702.3579783
-  },
-  {
-   "sym": "CYBER",
-   "id": "cyberconnect",
-   "name": "CYBER",
-   "price": 0.159,
-   "ts": 1798054101.8099535
-  },
-  {
    "sym": "ARB",
    "id": "arbitrum",
    "name": "Arbitrum",
@@ -328,6 +293,13 @@
    "name": "FC Barcelona Fan Token",
    "price": 0.167,
    "ts": 1798444991.417779
+  },
+  {
+   "sym": "CFX",
+   "id": "conflux-token",
+   "name": "Conflux",
+   "price": 0.02913,
+   "ts": 1798499916.082782
   }
  ],
  "last_report": "2026-12-28"

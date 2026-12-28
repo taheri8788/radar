@@ -321,6 +321,13 @@
    "name": "THORChain",
    "price": 0.48,
    "ts": 1798444987.9811492
+  },
+  {
+   "sym": "BAR",
+   "id": "fc-barcelona-fan-token",
+   "name": "FC Barcelona Fan Token",
+   "price": 0.167,
+   "ts": 1798444991.417779
   }
  ],
  "last_report": "2026-12-28"

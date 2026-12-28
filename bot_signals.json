@@ -7028,7 +7028,7 @@
    "r48": null,
    "max_gain": 0.020299145299145227,
    "max_dd": -0.03418803418803429,
-   "final": false
+   "final": true
   },
   {
    "sym": "ORDI",

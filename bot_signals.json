@@ -6776,7 +6776,7 @@
    "r48": null,
    "max_gain": 0.019969278033794113,
    "max_dd": -0.06912442396313367,
-   "final": false
+   "final": true
   },
   {
    "sym": "AGLD",

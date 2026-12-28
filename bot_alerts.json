@@ -1,76 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ZEN",
-   "id": "zencash",
-   "name": "Horizen",
-   "price": 3.142,
-   "ts": 1797969975.715702
-  },
-  {
-   "sym": "ZEN",
-   "id": "zencash",
-   "name": "Horizen",
-   "price": 3.178,
-   "ts": 1797971296.5083413
-  },
-  {
-   "sym": "DYDX",
-   "id": "dydx-chain",
-   "name": "dYdX",
-   "price": 0.0531,
-   "ts": 1797971896.0500193
-  },
-  {
-   "sym": "ORDI",
-   "id": "ordinals",
-   "name": "ORDI",
-   "price": 2.2,
-   "ts": 1797972018.2618968
-  },
-  {
-   "sym": "SHIB",
-   "id": "shiba-inu",
-   "name": "Shiba Inu",
-   "price": 3.18e-06,
-   "ts": 1797972716.3020952
-  },
-  {
-   "sym": "WLFI",
-   "id": "world-liberty-financial",
-   "name": "World Liberty Financial",
-   "price": 0.0064,
-   "ts": 1797972937.603436
-  },
-  {
-   "sym": "CAKE",
-   "id": "pancakeswap-token",
-   "name": "PancakeSwap",
-   "price": 1.455,
-   "ts": 1797974524.9864092
-  },
-  {
-   "sym": "CFX",
-   "id": "conflux-token",
-   "name": "Conflux",
-   "price": 0.02916,
-   "ts": 1797975106.0946765
-  },
-  {
-   "sym": "LAYER",
-   "id": "solayer",
-   "name": "Solayer",
-   "price": 0.036,
-   "ts": 1797985324.4619546
-  },
-  {
-   "sym": "ZK",
-   "id": "zksync",
-   "name": "ZKsync",
-   "price": 0.00624,
-   "ts": 1797987124.636596
-  },
-  {
    "sym": "ROBO",
    "id": "robo-token-2",
    "name": "Fabric Protocol",
@@ -370,6 +300,13 @@
    "name": "Walrus",
    "price": 0.01926,
    "ts": 1798394517.7154853
+  },
+  {
+   "sym": "NIL",
+   "id": "nillion",
+   "name": "Nillion",
+   "price": 0.03352,
+   "ts": 1798432493.436032
   }
  ],
  "last_report": "2026-12-27"

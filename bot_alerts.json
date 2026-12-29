@@ -1,62 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ARB",
-   "id": "arbitrum",
-   "name": "Arbitrum",
-   "price": 0.1074,
-   "ts": 1798091959.712905
-  },
-  {
-   "sym": "CAKE",
-   "id": "pancakeswap-token",
-   "name": "PancakeSwap",
-   "price": 1.462,
-   "ts": 1798091962.5489547
-  },
-  {
-   "sym": "CHZ",
-   "id": "chiliz",
-   "name": "Chiliz",
-   "price": 0.00647,
-   "ts": 1798093759.496297
-  },
-  {
-   "sym": "MAV",
-   "id": "maverick-protocol",
-   "name": "Maverick Protocol",
-   "price": 0.00609,
-   "ts": 1798102495.7910683
-  },
-  {
-   "sym": "ARPA",
-   "id": "arpa",
-   "name": "ARPA",
-   "price": 0.00773,
-   "ts": 1798107306.801628
-  },
-  {
-   "sym": "ARPA",
-   "id": "arpa",
-   "name": "ARPA",
-   "price": 0.00729,
-   "ts": 1798109085.0042417
-  },
-  {
-   "sym": "GPS",
-   "id": "goplus-security",
-   "name": "GoPlus Security",
-   "price": 0.007,
-   "ts": 1798109088.0407786
-  },
-  {
-   "sym": "CELO",
-   "id": "celo",
-   "name": "Celo",
-   "price": 0.05364,
-   "ts": 1798123320.3810177
-  },
-  {
    "sym": "DODO",
    "id": "dodo",
    "name": "DODO",
@@ -314,6 +258,13 @@
    "name": "0x Protocol",
    "price": 0.0633,
    "ts": 1798505260.5589898
+  },
+  {
+   "sym": "FLOKI",
+   "id": "floki",
+   "name": "FLOKI",
+   "price": 1.451e-05,
+   "ts": 1798560327.9852376
   }
  ],
  "last_report": "2026-12-29"

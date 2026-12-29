@@ -7505,6 +7505,34 @@
    "max_gain": 0.007552351527634782,
    "max_dd": -0.005149330587023715,
    "final": false
+  },
+  {
+   "sym": "REQ",
+   "id": "request-network",
+   "name": "Request",
+   "price": 0.0319,
+   "ts": 1798504661.25811,
+   "grade": "B",
+   "score": 0.7272727272727273,
+   "inv": 0.031482,
+   "flags": {
+    "multi_ex": true,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

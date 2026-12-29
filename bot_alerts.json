@@ -300,6 +300,13 @@
    "name": "Conflux",
    "price": 0.02913,
    "ts": 1798499916.082782
+  },
+  {
+   "sym": "REQ",
+   "id": "request-network",
+   "name": "Request",
+   "price": 0.0319,
+   "ts": 1798504661.2634375
   }
  ],
  "last_report": "2026-12-28"

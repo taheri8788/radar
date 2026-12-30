@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "XAI",
-   "id": "xai-blockchain",
-   "name": "Xai",
-   "price": 0.00455,
-   "ts": 1798218153.711847
-  },
-  {
    "sym": "AI",
    "id": "sleepless-ai",
    "name": "Sleepless AI",
@@ -237,6 +230,13 @@
    "name": "WOO",
    "price": 0.00926,
    "ts": 1798649864.9051855
+  },
+  {
+   "sym": "ENJ",
+   "id": "enjincoin",
+   "name": "Enjin Coin",
+   "price": 0.01595,
+   "ts": 1798655211.9675577
   }
  ],
  "last_report": "2026-12-30"

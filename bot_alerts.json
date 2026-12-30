@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "DODO",
-   "id": "dodo",
-   "name": "DODO",
-   "price": 0.0364,
-   "ts": 1798131125.8398657
-  },
-  {
-   "sym": "DODO",
-   "id": "dodo",
-   "name": "DODO",
-   "price": 0.03689,
-   "ts": 1798131612.0766277
-  },
-  {
-   "sym": "BAT",
-   "id": "basic-attention-token",
-   "name": "Basic Attention",
-   "price": 0.0655,
-   "ts": 1798160211.608917
-  },
-  {
    "sym": "BERA",
    "id": "berachain-bera",
    "name": "Berachain",
@@ -267,5 +246,5 @@
    "ts": 1798560327.9852376
   }
  ],
- "last_report": "2026-12-29"
+ "last_report": "2026-12-30"
 }

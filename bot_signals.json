@@ -7589,6 +7589,34 @@
    "max_gain": 0.02136457615437637,
    "max_dd": -0.01447277739490005,
    "final": false
+  },
+  {
+   "sym": "BERA",
+   "id": "berachain-bera",
+   "name": "Berachain",
+   "price": 0.0707,
+   "ts": 1798630963.3928714,
+   "grade": "C",
+   "score": 0.4444444444444444,
+   "inv": 0.069201,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": false,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

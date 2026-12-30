@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "AI",
-   "id": "sleepless-ai",
-   "name": "Sleepless AI",
-   "price": 0.0102,
-   "ts": 1798225131.9547632
-  },
-  {
-   "sym": "AI",
-   "id": "sleepless-ai",
-   "name": "Sleepless AI",
-   "price": 0.0105,
-   "ts": 1798227495.6293693
-  },
-  {
-   "sym": "BCH",
-   "id": "bitcoin-cash",
-   "name": "Bitcoin Cash",
-   "price": 188.5,
-   "ts": 1798236483.5616884
-  },
-  {
    "sym": "MOVE",
    "id": "movement",
    "name": "Movement",
@@ -237,6 +216,13 @@
    "name": "Enjin Coin",
    "price": 0.01595,
    "ts": 1798655211.9675577
+  },
+  {
+   "sym": "STO",
+   "id": "stakestone",
+   "name": "StakeStone",
+   "price": 0.0155,
+   "ts": 1798669830.533392
   }
  ],
  "last_report": "2026-12-30"

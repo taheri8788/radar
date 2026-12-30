@@ -7645,6 +7645,34 @@
    "max_gain": 0.0,
    "max_dd": -0.010799136069114423,
    "final": false
+  },
+  {
+   "sym": "ENJ",
+   "id": "enjincoin",
+   "name": "Enjin Coin",
+   "price": 0.01595,
+   "ts": 1798655211.9621537,
+   "grade": "A",
+   "score": 0.8181818181818182,
+   "inv": 0.0156816,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

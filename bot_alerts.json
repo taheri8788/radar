@@ -1,34 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "AGLD",
-   "id": "adventure-gold",
-   "name": "Adventure Gold",
-   "price": 0.1088,
-   "ts": 1798270131.646403
-  },
-  {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
-   "price": 0.02806,
-   "ts": 1798274398.6096091
-  },
-  {
-   "sym": "KAVA",
-   "id": "kava",
-   "name": "Kava",
-   "price": 0.02805,
-   "ts": 1798275599.4265802
-  },
-  {
-   "sym": "BCH",
-   "id": "bitcoin-cash",
-   "name": "Bitcoin Cash",
-   "price": 186.0,
-   "ts": 1798276737.5549054
-  },
-  {
    "sym": "OGN",
    "id": "origin-protocol",
    "name": "Origin Token",
@@ -251,6 +223,13 @@
    "name": "Immutable",
    "price": 0.0747,
    "ts": 1798700699.84615
+  },
+  {
+   "sym": "BLUR",
+   "id": "blur",
+   "name": "Blur",
+   "price": 0.00304,
+   "ts": 1798709365.3359885
   }
  ],
  "last_report": "2026-12-31"

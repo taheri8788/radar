@@ -7727,7 +7727,7 @@
    "r24": null,
    "r48": null,
    "max_gain": 0.014705882352941124,
-   "max_dd": -0.02941176470588236,
+   "max_dd": -0.044117647058823484,
    "final": false
   },
   {
@@ -7783,7 +7783,7 @@
    "r24": null,
    "r48": null,
    "max_gain": 0.14416881443298957,
-   "max_dd": -0.061855670103092786,
+   "max_dd": -0.07168170103092786,
    "final": false
   },
   {
@@ -7894,8 +7894,8 @@
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.019159911569639032,
+   "max_dd": -0.0066322770817979215,
    "final": false
   },
   {
@@ -7918,12 +7918,12 @@
    },
    "sent": true,
    "t_hit": null,
-   "s_hit": null,
+   "s_hit": 1.9167108945714102,
    "r6": null,
    "r24": null,
    "r48": null,
-   "max_gain": null,
-   "max_dd": null,
+   "max_gain": 0.0,
+   "max_dd": -0.014725568942436484,
    "final": false
   }
  ],

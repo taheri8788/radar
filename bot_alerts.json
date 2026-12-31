@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "ASTR",
-   "id": "astar",
-   "name": "Astar",
-   "price": 0.003815,
-   "ts": 1798248813.9912946
-  },
-  {
-   "sym": "ANIME",
-   "id": "anime",
-   "name": "Animecoin",
-   "price": 0.002076,
-   "ts": 1798251212.5424721
-  },
-  {
-   "sym": "W",
-   "id": "wormhole",
-   "name": "Wormhole",
-   "price": 0.00651,
-   "ts": 1798254239.133916
-  },
-  {
    "sym": "AGLD",
    "id": "adventure-gold",
    "name": "Adventure Gold",
@@ -237,6 +216,13 @@
    "name": "Safe",
    "price": 0.06208,
    "ts": 1798680581.7557416
+  },
+  {
+   "sym": "ROSE",
+   "id": "oasis-network",
+   "name": "Oasis",
+   "price": 0.00323,
+   "ts": 1798691113.9292731
   }
  ],
  "last_report": "2026-12-30"

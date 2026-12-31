@@ -244,6 +244,13 @@
    "name": "Sushi",
    "price": 0.1357,
    "ts": 1798700102.936591
+  },
+  {
+   "sym": "IMX",
+   "id": "immutable-x",
+   "name": "Immutable",
+   "price": 0.0747,
+   "ts": 1798700699.84615
   }
  ],
  "last_report": "2026-12-31"

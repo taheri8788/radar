@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "OGN",
-   "id": "origin-protocol",
-   "name": "Origin Token",
-   "price": 0.01725,
-   "ts": 1798278538.6249528
-  },
-  {
-   "sym": "WOO",
-   "id": "woo-network",
-   "name": "WOO",
-   "price": 0.00936,
-   "ts": 1798280338.5013533
-  },
-  {
-   "sym": "ORDI",
-   "id": "ordinals",
-   "name": "ORDI",
-   "price": 2.21,
-   "ts": 1798282138.646112
-  },
-  {
    "sym": "LPT",
    "id": "livepeer",
    "name": "Livepeer",
@@ -230,6 +209,13 @@
    "name": "Blur",
    "price": 0.00304,
    "ts": 1798709365.3359885
+  },
+  {
+   "sym": "COTI",
+   "id": "coti",
+   "name": "COTI",
+   "price": 0.00544,
+   "ts": 1798753823.1757555
   }
  ],
  "last_report": "2026-12-31"

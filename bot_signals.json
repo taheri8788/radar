@@ -7729,6 +7729,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "PHA",
+   "id": "pha",
+   "name": "PHALA",
+   "price": 0.0298,
+   "ts": 1798680578.6651874,
+   "grade": "A",
+   "score": 0.8181818181818182,
+   "inv": 0.029006999999999998,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

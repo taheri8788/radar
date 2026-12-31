@@ -237,6 +237,13 @@
    "name": "Mina Protocol",
    "price": 0.04047,
    "ts": 1798698300.5910203
+  },
+  {
+   "sym": "SUSHI",
+   "id": "sushi",
+   "name": "Sushi",
+   "price": 0.1357,
+   "ts": 1798700102.936591
   }
  ],
  "last_report": "2026-12-31"

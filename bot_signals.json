@@ -7785,6 +7785,34 @@
    "max_gain": 0.14416881443298957,
    "max_dd": -0.02561211340206182,
    "final": false
+  },
+  {
+   "sym": "ROSE",
+   "id": "oasis-network",
+   "name": "Oasis",
+   "price": 0.00323,
+   "ts": 1798691113.9239666,
+   "grade": "B",
+   "score": 0.5454545454545454,
+   "inv": 0.0032075999999999997,
+   "flags": {
+    "multi_ex": false,
+    "trades": false,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

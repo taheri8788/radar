@@ -223,6 +223,13 @@
    "name": "World Liberty Financial",
    "price": 0.0068,
    "ts": 1798679379.1919513
+  },
+  {
+   "sym": "PHA",
+   "id": "pha",
+   "name": "PHALA",
+   "price": 0.0298,
+   "ts": 1798680578.6705055
   }
  ],
  "last_report": "2026-12-30"

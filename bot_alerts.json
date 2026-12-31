@@ -230,6 +230,13 @@
    "name": "PHALA",
    "price": 0.0307,
    "ts": 1798691696.655141
+  },
+  {
+   "sym": "MINA",
+   "id": "mina-protocol",
+   "name": "Mina Protocol",
+   "price": 0.04047,
+   "ts": 1798698300.5910203
   }
  ],
  "last_report": "2026-12-31"

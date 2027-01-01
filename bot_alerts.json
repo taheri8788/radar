@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "LPT",
-   "id": "livepeer",
-   "name": "Livepeer",
-   "price": 0.733,
-   "ts": 1798329923.5605779
-  },
-  {
    "sym": "KAVA",
    "id": "kava",
    "name": "Kava",
@@ -216,6 +209,13 @@
    "name": "COTI",
    "price": 0.00544,
    "ts": 1798753823.1757555
+  },
+  {
+   "sym": "ALT",
+   "id": "altlayer",
+   "name": "AltLayer",
+   "price": 0.00393,
+   "ts": 1798762441.6070602
   }
  ],
  "last_report": "2026-12-31"

@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "WAL",
-   "id": "walrus-2",
-   "name": "Walrus",
-   "price": 0.01926,
-   "ts": 1798394517.7154853
-  },
-  {
    "sym": "NIL",
    "id": "nillion",
    "name": "Nillion",
@@ -181,6 +174,13 @@
    "name": "DODO",
    "price": 0.03328,
    "ts": 1798807680.2937493
+  },
+  {
+   "sym": "EIGEN",
+   "id": "eigenlayer",
+   "name": "EigenCloud (prev. EigenLayer)",
+   "price": 0.0648,
+   "ts": 1798841433.729841
   }
  ],
  "last_report": "2027-01-01"

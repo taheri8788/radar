@@ -8009,6 +8009,34 @@
    "max_gain": 0.0,
    "max_dd": -0.022900763358778664,
    "final": false
+  },
+  {
+   "sym": "DOT",
+   "id": "polkadot",
+   "name": "Polkadot",
+   "price": 0.532,
+   "ts": 1798793995.6459105,
+   "grade": "A",
+   "score": 0.7777777777777778,
+   "inv": 0.52569,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2027-01-01",

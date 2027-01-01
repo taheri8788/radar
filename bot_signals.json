@@ -7981,6 +7981,34 @@
    "max_gain": 0.014705882352941124,
    "max_dd": -0.012867647058823595,
    "final": false
+  },
+  {
+   "sym": "ALT",
+   "id": "altlayer",
+   "name": "AltLayer",
+   "price": 0.00393,
+   "ts": 1798762441.6012623,
+   "grade": "B",
+   "score": 0.6363636363636364,
+   "inv": 0.003861,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2026-12-25",

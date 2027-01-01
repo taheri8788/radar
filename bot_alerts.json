@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "FOGO",
-   "id": "fogo",
-   "name": "Fogo",
-   "price": 0.00129,
-   "ts": 1798357871.7530217
-  },
-  {
    "sym": "WAL",
    "id": "walrus-2",
    "name": "Walrus",
@@ -167,6 +160,13 @@
    "name": "AltLayer",
    "price": 0.00393,
    "ts": 1798762441.6070602
+  },
+  {
+   "sym": "DOT",
+   "id": "polkadot",
+   "name": "Polkadot",
+   "price": 0.532,
+   "ts": 1798793995.6512368
   }
  ],
  "last_report": "2027-01-01"

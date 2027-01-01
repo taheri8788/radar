@@ -167,6 +167,13 @@
    "name": "Polkadot",
    "price": 0.532,
    "ts": 1798793995.6512368
+  },
+  {
+   "sym": "YFI",
+   "id": "yearn-finance",
+   "name": "yearn.finance",
+   "price": 1453.0,
+   "ts": 1798804678.2346554
   }
  ],
  "last_report": "2027-01-01"

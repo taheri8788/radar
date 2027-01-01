@@ -8037,6 +8037,34 @@
    "max_gain": 0.022556390977443552,
    "max_dd": -0.003759398496240629,
    "final": false
+  },
+  {
+   "sym": "YFI",
+   "id": "yearn-finance",
+   "name": "yearn.finance",
+   "price": 1453.0,
+   "ts": 1798804678.228837,
+   "grade": "B",
+   "score": 0.6666666666666666,
+   "inv": 1433.52,
+   "flags": {
+    "multi_ex": false,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2027-01-01",

@@ -195,6 +195,13 @@
    "name": "Algorand",
    "price": 0.1057,
    "ts": 1798888597.8751254
+  },
+  {
+   "sym": "XVS",
+   "id": "venus",
+   "name": "Venus",
+   "price": 2.106,
+   "ts": 1798890398.474995
   }
  ],
  "last_report": "2027-01-02"

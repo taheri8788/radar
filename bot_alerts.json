@@ -202,6 +202,13 @@
    "name": "Venus",
    "price": 2.106,
    "ts": 1798890398.474995
+  },
+  {
+   "sym": "USUAL",
+   "id": "usual",
+   "name": "Usual",
+   "price": 0.00981,
+   "ts": 1798890997.5453386
   }
  ],
  "last_report": "2027-01-02"

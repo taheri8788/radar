@@ -1,13 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "NIL",
-   "id": "nillion",
-   "name": "Nillion",
-   "price": 0.03352,
-   "ts": 1798432493.436032
-  },
-  {
    "sym": "BOME",
    "id": "book-of-meme",
    "name": "BOOK OF MEME",
@@ -195,6 +188,13 @@
    "name": "Resolv",
    "price": 0.00658,
    "ts": 1798863896.1109147
+  },
+  {
+   "sym": "FOGO",
+   "id": "fogo",
+   "name": "Fogo",
+   "price": 0.00125,
+   "ts": 1798866893.865399
   }
  ],
  "last_report": "2027-01-01"

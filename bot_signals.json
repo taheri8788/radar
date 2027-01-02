@@ -8233,6 +8233,34 @@
    "max_gain": null,
    "max_dd": null,
    "final": false
+  },
+  {
+   "sym": "SEI",
+   "id": "sei-network",
+   "name": "Sei",
+   "price": 0.02828,
+   "ts": 1798868094.164153,
+   "grade": "A",
+   "score": 0.7777777777777778,
+   "inv": 0.0281556,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": false,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": null,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2027-01-01",

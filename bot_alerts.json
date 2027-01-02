@@ -1,27 +1,6 @@
 {
  "alerts": [
   {
-   "sym": "BOME",
-   "id": "book-of-meme",
-   "name": "BOOK OF MEME",
-   "price": 0.0004068,
-   "ts": 1798442586.918691
-  },
-  {
-   "sym": "RUNE",
-   "id": "thorchain",
-   "name": "THORChain",
-   "price": 0.48,
-   "ts": 1798444987.9811492
-  },
-  {
-   "sym": "BAR",
-   "id": "fc-barcelona-fan-token",
-   "name": "FC Barcelona Fan Token",
-   "price": 0.167,
-   "ts": 1798444991.417779
-  },
-  {
    "sym": "CFX",
    "id": "conflux-token",
    "name": "Conflux",
@@ -209,6 +188,13 @@
    "name": "ORDI",
    "price": 2.057,
    "ts": 1798869295.4964442
+  },
+  {
+   "sym": "ALGO",
+   "id": "algorand",
+   "name": "Algorand",
+   "price": 0.1057,
+   "ts": 1798888597.8751254
   }
  ],
  "last_report": "2027-01-02"

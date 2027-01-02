@@ -8177,6 +8177,34 @@
    "max_gain": 0.0,
    "max_dd": -0.02680331099724087,
    "final": false
+  },
+  {
+   "sym": "RESOLV",
+   "id": "resolv",
+   "name": "Resolv",
+   "price": 0.00658,
+   "ts": 1798863896.1056385,
+   "grade": "A",
+   "score": 0.9090909090909091,
+   "inv": 0.0062766,
+   "flags": {
+    "multi_ex": true,
+    "trades": true,
+    "close_high": true,
+    "btc_calm": true,
+    "fear_ok": false,
+    "sec_ok": true,
+    "liq": true
+   },
+   "sent": true,
+   "t_hit": null,
+   "s_hit": null,
+   "r6": null,
+   "r24": null,
+   "r48": null,
+   "max_gain": null,
+   "max_dd": null,
+   "final": false
   }
  ],
  "last_weekly": "2027-01-01",

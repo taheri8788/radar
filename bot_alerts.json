@@ -188,6 +188,13 @@
    "name": "Kava",
    "price": 0.02537,
    "ts": 1798849173.621618
+  },
+  {
+   "sym": "RESOLV",
+   "id": "resolv",
+   "name": "Resolv",
+   "price": 0.00658,
+   "ts": 1798863896.1109147
   }
  ],
  "last_report": "2027-01-01"

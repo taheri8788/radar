@@ -181,6 +181,13 @@
    "name": "EigenCloud (prev. EigenLayer)",
    "price": 0.0648,
    "ts": 1798841433.729841
+  },
+  {
+   "sym": "KAVA",
+   "id": "kava",
+   "name": "Kava",
+   "price": 0.02537,
+   "ts": 1798849173.621618
   }
  ],
  "last_report": "2027-01-01"
